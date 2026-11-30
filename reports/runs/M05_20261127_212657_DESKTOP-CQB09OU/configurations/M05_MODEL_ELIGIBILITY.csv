@@ -1,0 +1,33 @@
+model_id,name,category,environment,m05_role,m05_max_trials,m05_method,m05_execution_status
+ML01,Extra Trees,classical_boosting,.venv,HPO_CANDIDATE,15,optuna_tpe,BASELINE_RUNNING_TPE_BLOCKED_OPTUNA
+ML02,Random Forest,classical_boosting,.venv,HPO_CANDIDATE,10,optuna_tpe,BASELINE_RUNNING_TPE_BLOCKED_OPTUNA
+ML03,HistGradientBoosting,classical_boosting,.venv,DEFERRED,0,none,DEFERRED_D011I
+ML04,XGBoost,classical_boosting,.venv-boost,HPO_CANDIDATE,15,optuna_tpe,BASELINE_RUNNING_TPE_BLOCKED_OPTUNA
+ML05,LightGBM,classical_boosting,.venv-boost,HPO_CANDIDATE,15,optuna_tpe,BASELINE_RUNNING_TPE_BLOCKED_OPTUNA
+ML06,CatBoost,classical_boosting,.venv-boost,HPO_CANDIDATE,15,optuna_tpe,BASELINE_RUNNING_TPE_BLOCKED_OPTUNA
+ML07,SVR RBF,classical_boosting,.venv,DEFERRED,0,none,DEFERRED_D011I
+DL01,MLP,tabular_deep_learning,.venv-deep,DEFERRED,0,none,DEFERRED_D011I
+DL02,FT-Transformer,tabular_deep_learning,.venv-deep,HPO_CANDIDATE,8,optuna_tpe,BASELINE_RUNNING_TPE_BLOCKED_OPTUNA
+DL03,RealMLP,tabular_deep_learning,.venv-deep,HPO_CANDIDATE,10,optuna_tpe,BASELINE_RUNNING_TPE_BLOCKED_OPTUNA
+DL04,TabR,tabular_deep_learning,.venv-tabr,DEFERRED,0,none,DEFERRED_D011I
+DL05,TabM,tabular_deep_learning,.venv-deep,DEFERRED,0,none,DEFERRED_D011I
+FM01,TabPFN-3.5,tabular_foundation_models,.venv-foundation,BLOCKED_LICENSE,0,none,BLOCKED_LICENSE
+FM02,TabPFN-3.5-Fast,tabular_foundation_models,.venv-foundation,BLOCKED_LICENSE,0,none,BLOCKED_LICENSE
+FM03,TabICLv2,tabular_foundation_models,.venv-foundation,HPO_CANDIDATE,3,discrete_inference_search,AUTHORIZED_NO_OPTUNA
+FM04,TabDPT,tabular_foundation_models,.venv-foundation,DEFERRED,0,none,DEFERRED_D011I
+SG01,Vanilla 1D-CNN,spatial_signal_regression,.venv-deep,DEFERRED,0,none,DEFERRED_D011I
+SG02,ResNet-1D,spatial_signal_regression,.venv-signal-tf,DEFERRED,0,none,DEFERRED_D011I
+SG03,InceptionTime Regression,spatial_signal_regression,.venv-signal-tf,DEFERRED,0,none,DEFERRED_D011I
+SG04,LITETime Regression,spatial_signal_regression,.venv-signal-tf,DEFERRED,0,none,DEFERRED_D011I
+SG05,ROCKET Regression,spatial_signal_regression,.venv-signal-cpu,DEFERRED,0,none,DEFERRED_D011I
+SG06,MultiROCKET-HYDRA Regression,spatial_signal_regression,.venv-signal-hydra,HPO_CANDIDATE,4,optuna_tpe,BASELINE_RUNNING_TPE_BLOCKED_OPTUNA
+HY01,SNV + CatBoost,custom_hybrid_approaches,NOT_INSTALLED,DESIGN_REQUIRED,0,none,DESIGN_REQUIRED
+HY02,Derivative + Extra Trees,custom_hybrid_approaches,.venv,DESIGN_REQUIRED,0,none,DESIGN_REQUIRED
+HY03,Dual-stream multiscale CNN,custom_hybrid_approaches,NOT_INSTALLED,DESIGN_REQUIRED,0,none,DESIGN_REQUIRED
+HY04,CNN + CatBoost,custom_hybrid_approaches,NOT_INSTALLED,DESIGN_REQUIRED,0,none,DESIGN_REQUIRED
+HY05,Robust stacking ensemble,custom_hybrid_approaches,NOT_INSTALLED,DESIGN_REQUIRED,0,none,DESIGN_REQUIRED
+RF01,Dummy Mean,reference_benchmarks,.venv,FIXED_ANCHOR,0,none,FIXED_ANCHOR_INNER_CV
+RF02,Linear Regression,reference_benchmarks,.venv,FIXED_ANCHOR,0,none,FIXED_ANCHOR_INNER_CV
+RF03,AED original,reference_benchmarks,.venv,REFERENCE_PENDING_IMPL,0,none,REFERENCE_PENDING_IMPL
+RF04,DLM pretrained,reference_benchmarks,NOT_INSTALLED,REFERENCE_PENDING_IMPL,0,none,REFERENCE_PENDING_IMPL
+RF05,DLM retrained,reference_benchmarks,.venv-deep,FIXED_ANCHOR,0,none,FIXED_ANCHOR_D011C_REFIT

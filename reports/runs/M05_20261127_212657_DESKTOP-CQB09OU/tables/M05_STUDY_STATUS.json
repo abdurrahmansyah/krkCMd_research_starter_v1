@@ -1,0 +1,12 @@
+{
+  "run_id": "M05_20261127_212657_DESKTOP-CQB09OU",
+  "optuna_available": false,
+  "stage_a_preflight": "PASS",
+  "stage_b_scientific_v1_baselines": "PASS (9/9 complete)",
+  "stage_c_fm03_discrete": "PASS (3/3 complete)",
+  "stage_c_optuna_tpe": "BLOCKED (Optuna not installed in any validated .venv*; awaiting .venv-hpo approval)",
+  "stage_d_fixed_anchors": "PARTIAL (RF01 & RF02 COMPLETE; RF05 FAILED Non-finite refit loss on fold 2)",
+  "stage_e_configuration_freeze": "BLOCKED (awaiting Stage C TPE completion)",
+  "stage_f_final_refit": "BLOCKED",
+  "stage_g_post_hpo_validation": "BLOCKED"
+}

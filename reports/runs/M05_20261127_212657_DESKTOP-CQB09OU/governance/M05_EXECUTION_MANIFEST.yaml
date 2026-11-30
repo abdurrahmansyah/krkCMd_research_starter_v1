@@ -1,0 +1,25 @@
+manifest_version: "1.0"
+run_id: "M05_20261127_212657_DESKTOP-CQB09OU"
+milestone: "M05"
+preceding_run_id: "M04B_20261127_164911_DESKTOP-CQB09OU"
+authorized_phase: "M05_INNER_CV_TRAIN_ONLY"
+seed: 42
+global_hpo_worker_budget_sec: 43200
+max_total_hpo_trials: 95
+baseline_included_in_trial_cap: true
+optuna_status: "BLOCKED_NOT_INSTALLED"
+
+trial_allocations:
+  ML01: { max_trials: 15, method: "optuna_tpe", status: "BASELINE_ONLY_TPE_BLOCKED" }
+  ML02: { max_trials: 10, method: "optuna_tpe", status: "BASELINE_ONLY_TPE_BLOCKED" }
+  ML04: { max_trials: 15, method: "optuna_tpe", status: "BASELINE_ONLY_TPE_BLOCKED" }
+  ML05: { max_trials: 15, method: "optuna_tpe", status: "BASELINE_ONLY_TPE_BLOCKED" }
+  ML06: { max_trials: 15, method: "optuna_tpe", status: "BASELINE_ONLY_TPE_BLOCKED" }
+  DL02: { max_trials: 8,  method: "optuna_tpe", status: "BASELINE_ONLY_TPE_BLOCKED" }
+  DL03: { max_trials: 10, method: "optuna_tpe", status: "BASELINE_ONLY_TPE_BLOCKED" }
+  FM03: { max_trials: 3,  method: "discrete_inference_search", status: "AUTHORIZED_NO_OPTUNA" }
+  SG06: { max_trials: 4,  method: "optuna_tpe", status: "BASELINE_ONLY_TPE_BLOCKED" }
+
+fixed_anchors: ["RF01", "RF02", "RF05"]
+deferred_models: ["ML03", "ML07", "DL01", "DL04", "DL05", "FM04", "SG01", "SG02", "SG03", "SG04", "SG05"]
+non_screening_registry: ["FM01", "FM02", "RF03", "RF04", "HY01", "HY02", "HY03", "HY04", "HY05"]

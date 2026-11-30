@@ -1,0 +1,14 @@
+{
+  "returncode": 0,
+  "timed_out": false,
+  "suspend_detected": false,
+  "max_poll_gap_sec": 0.234,
+  "violation_reason": null,
+  "elapsed_sec": 10.359,
+  "peak_rss_bytes": 373723136,
+  "peak_rss_mb": 356.41,
+  "peak_vram_delta_bytes": 0,
+  "peak_vram_delta_mib": 0.0,
+  "stdout": "M05_FOLD_PASS ML05_t00_scientific_v1_r2 fold=2 mae=15.4845 wall=9.17s\n",
+  "stderr": ""
+}

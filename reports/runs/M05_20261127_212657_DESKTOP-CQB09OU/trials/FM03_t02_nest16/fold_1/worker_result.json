@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "model_id": "FM03",
+  "trial_id": "FM03_t02_nest16",
+  "fold_id": 1,
+  "attempt_id": "FM03_t02_nest16_f1",
+  "config_id": "FM03_t02_nest16",
+  "config_sha256": "94B783979AB2DDDE54EAC65B983D72F1AAC5F8545C037FE4475694AB793E70D6",
+  "procedure_id": "PRETRAINED_IN_CONTEXT_FOLD_DB",
+  "n_eval": 4074,
+  "fold_raw_mae_um": 12.229390252998662,
+  "fold_raw_rmse_um": 25.402807375424523,
+  "epoch_select_sec": 0.0,
+  "train_or_refit_sec": 5.3367,
+  "predict_sec": 62.0149,
+  "total_elapsed_sec": 70.6085,
+  "best_epoch": null,
+  "param_count": null,
+  "device": "cuda:0",
+  "peak_cuda_alloc_mb": 11818.379,
+  "peak_cuda_res_mb": 15788.0,
+  "data_audit": {
+    "fold_id": 1,
+    "train_full_rows": 8142,
+    "opt_train_rows": 6528,
+    "early_stop_rows": 1614,
+    "eval_rows": 4074,
+    "val_rows_exposed": 0,
+    "test_rows_exposed": 0
+  }
+}

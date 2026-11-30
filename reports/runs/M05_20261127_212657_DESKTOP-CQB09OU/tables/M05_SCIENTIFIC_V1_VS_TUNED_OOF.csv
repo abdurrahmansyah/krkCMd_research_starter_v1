@@ -1,0 +1,2 @@
+model_id,baseline_trial_id,baseline_oof_mae_um,selected_trial_id,selected_oof_mae_um,mae_improvement_um,rel_improvement_pct,note
+FM03,FM03_t00_scientific_v1_r2,14.75658159885494,FM03_t02_nest16,14.702928620807906,0.05365297804703317,0.3635867676237189,FM03 discrete search complete (3/3 trials); TPE models blocked pending Optuna.

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>M05 Static Report (M05_20261127_212657_DESKTOP-CQB09OU)</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif;max-width:1000px;margin:24px auto;line-height:1.5} table{border-collapse:collapse;width:100%} th,td{border:1px solid #ccc;padding:6px 10px;text-align:left} th{background:#f4f4f4}</style>
+</head><body>
+<h1>M05 Static Analysis Report (M05_20261127_212657_DESKTOP-CQB09OU)</h1>
+<p><strong>Notice:</strong> Static generated HTML report from verified M05 artifacts (distinct from an executed-notebook export). Stage C Optuna TPE and Stages E/F/G are <strong>BLOCKED</strong> pending researcher approval of isolated <code>.venv-hpo</code> Optuna installation.</p>
+<h2>Stage B: scientific_v1 Inner CV Baselines (n=12,216 OOF)</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>model_id</th>
+      <th>mae_um</th>
+      <th>rmse_um</th>
+      <th>lins_ccc</th>
+      <th>r2</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ML01</td>
+      <td>14.694975</td>
+      <td>30.464225</td>
+      <td>0.976296</td>
+      <td>0.953623</td>
+    </tr>
+    <tr>
+      <td>ML02</td>
+      <td>14.740606</td>
+      <td>30.708751</td>
+      <td>0.975882</td>
+      <td>0.952876</td>
+    </tr>
+    <tr>
+      <td>FM03</td>
+      <td>14.756582</td>
+      <td>30.837953</td>
+      <td>0.975756</td>
+      <td>0.952478</td>
+    </tr>
+    <tr>
+      <td>ML04</td>
+      <td>15.063974</td>
+      <td>30.754753</td>
+      <td>0.975934</td>
+      <td>0.952734</td>
+    </tr>
+    <tr>
+      <td>ML06</td>
+      <td>15.478454</td>
+      <td>30.371999</td>
+      <td>0.976472</td>
+      <td>0.953903</td>
+    </tr>
+    <tr>
+      <td>ML05</td>
+      <td>15.503976</td>
+      <td>31.372797</td>
+      <td>0.974983</td>
+      <td>0.950816</td>
+    </tr>
+    <tr>
+      <td>DL02</td>
+      <td>16.525106</td>
+      <td>31.152469</td>
+      <td>0.975361</td>
+      <td>0.951504</td>
+    </tr>
+    <tr>
+      <td>DL03</td>
+      <td>17.079540</td>
+      <td>33.496196</td>
+      <td>0.971500</td>
+      <td>0.943932</td>
+    </tr>
+    <tr>
+      <td>SG06</td>
+      <td>22.749119</td>
+      <td>34.795230</td>
+      <td>0.968970</td>
+      <td>0.939499</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Stage C (Discrete): FM03 TabICLv2 Inference Search</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>trial_id</th>
+      <th>mae_um</th>
+      <th>rmse_um</th>
+      <th>lins_ccc</th>
+      <th>r2</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>FM03_t02_nest16</td>
+      <td>14.702929</td>
+      <td>30.697129</td>
+      <td>0.975970</td>
+      <td>0.952911</td>
+    </tr>
+    <tr>
+      <td>FM03_t00_scientific_v1_r2</td>
+      <td>14.756582</td>
+      <td>30.837953</td>
+      <td>0.975756</td>
+      <td>0.952478</td>
+    </tr>
+    <tr>
+      <td>FM03_t01_nest4</td>
+      <td>14.810785</td>
+      <td>30.916395</td>
+      <td>0.975634</td>
+      <td>0.952236</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Budget Summary</h2>
+<p>Cumulative HPO worker seconds used: <strong>2407.67s / 43,200s</strong> (5.57%).</p>
+</body></html>

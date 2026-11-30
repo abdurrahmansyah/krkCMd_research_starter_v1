@@ -1,0 +1,95 @@
+{
+  "run_id": "M05_20261127_212657_DESKTOP-CQB09OU",
+  "environments": {
+    "baseline": {
+      "python": "c:\\PROJECT\\krkCMd_research_starter_v1\\.venv\\Scripts\\python.exe",
+      "exists": true,
+      "freeze_sha256": "C9BEBFE1B8950B4AC6730DB68E349ED1C1BC447DA5DF8C0B9D693C829A975EDA",
+      "pkg_count": 112
+    },
+    "boost": {
+      "python": "c:\\PROJECT\\krkCMd_research_starter_v1\\.venv-boost\\Scripts\\python.exe",
+      "exists": true,
+      "freeze_sha256": "771E95964EAD47F8C6562F879D18D0D90A6E83918EB315D9AB6BB771F89A6297",
+      "pkg_count": 50
+    },
+    "signal_cpu": {
+      "python": "c:\\PROJECT\\krkCMd_research_starter_v1\\.venv-signal-cpu\\Scripts\\python.exe",
+      "exists": true,
+      "freeze_sha256": "C22ADDB782A6B7900C08C0DF3B84A823CC447432178D15756C77FDDB40C9684F",
+      "pkg_count": 42
+    },
+    "deep": {
+      "python": "c:\\PROJECT\\krkCMd_research_starter_v1\\.venv-deep\\Scripts\\python.exe",
+      "exists": true,
+      "freeze_sha256": "3D4B0FC1FD32870D9D537874646CF5EE38394B836975A31CDD736B9EC020E897",
+      "pkg_count": 64
+    },
+    "signal_tf": {
+      "python": "c:\\PROJECT\\krkCMd_research_starter_v1\\.venv-signal-tf\\Scripts\\python.exe",
+      "exists": true,
+      "freeze_sha256": "879AC93DDAEFE1F254648E2F7FA41442D537F7398C049279D8A2E040230EED31",
+      "pkg_count": 67
+    },
+    "signal_hydra": {
+      "python": "c:\\PROJECT\\krkCMd_research_starter_v1\\.venv-signal-hydra\\Scripts\\python.exe",
+      "exists": true,
+      "freeze_sha256": "144E1398313601017853FBEA6979F6A99303680FA6ACBC407C154CB6D4600F8C",
+      "pkg_count": 50
+    },
+    "foundation": {
+      "python": "c:\\PROJECT\\krkCMd_research_starter_v1\\.venv-foundation\\Scripts\\python.exe",
+      "exists": true,
+      "freeze_sha256": "A5DDBB7189C28B7AD1AFE107D9F595CE43A6C7AECD128BC36BF55FE44055F756",
+      "pkg_count": 81
+    },
+    "tabr": {
+      "python": "c:\\PROJECT\\krkCMd_research_starter_v1\\.venv-tabr\\Scripts\\python.exe",
+      "exists": true,
+      "freeze_sha256": "CA1C488D7C150636EF76793C7BF20F5AE99FC753B482558B7C8C9D77299AE789",
+      "pkg_count": 62
+    }
+  },
+  "optuna_availability": {
+    "baseline": {
+      "available": false,
+      "version": null,
+      "error": "ModuleNotFoundError: No module named 'optuna'"
+    },
+    "boost": {
+      "available": false,
+      "version": null,
+      "error": "ModuleNotFoundError: No module named 'optuna'"
+    },
+    "signal_cpu": {
+      "available": false,
+      "version": null,
+      "error": "ModuleNotFoundError: No module named 'optuna'"
+    },
+    "deep": {
+      "available": false,
+      "version": null,
+      "error": "ModuleNotFoundError: No module named 'optuna'"
+    },
+    "signal_tf": {
+      "available": false,
+      "version": null,
+      "error": "ModuleNotFoundError: No module named 'optuna'"
+    },
+    "signal_hydra": {
+      "available": false,
+      "version": null,
+      "error": "ModuleNotFoundError: No module named 'optuna'"
+    },
+    "foundation": {
+      "available": false,
+      "version": null,
+      "error": "ModuleNotFoundError: No module named 'optuna'"
+    },
+    "tabr": {
+      "available": false,
+      "version": null,
+      "error": "ModuleNotFoundError: No module named 'optuna'"
+    }
+  }
+}

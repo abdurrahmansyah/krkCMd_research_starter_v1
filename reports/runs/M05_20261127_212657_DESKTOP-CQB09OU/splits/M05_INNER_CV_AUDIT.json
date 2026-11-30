@@ -1,0 +1,14 @@
+{
+  "run_id": "M05_20261127_212657_DESKTOP-CQB09OU",
+  "total_train_rows": 12216,
+  "unique_source_row_ids": 12216,
+  "distinct_image_groups": 36,
+  "distinct_gridline_groups": 2036,
+  "fold_loads": {
+    "0": 4056,
+    "1": 4074,
+    "2": 4086
+  },
+  "pairwise_image_group_overlap": 0,
+  "inner_cv_manifest_sha256": "3FCD0D9AFA4A9DE4B6A17842254055D8BA2740DF32D3892C64306E0FB4C1E527"
+}

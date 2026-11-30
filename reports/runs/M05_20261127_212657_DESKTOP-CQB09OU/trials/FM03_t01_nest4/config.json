@@ -1,0 +1,8 @@
+{
+  "n_estimators": 4,
+  "batch_size": 1,
+  "offload_mode": "cpu",
+  "use_amp": "auto",
+  "use_fa3": false,
+  "random_state": 42
+}

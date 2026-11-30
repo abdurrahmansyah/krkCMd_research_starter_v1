@@ -1,0 +1,5 @@
+model_id,role,d011c_supported,procedure_id,epoch_selection_method,refit_membership,notes
+DL02,HPO_CANDIDATE,true,D011C_REINIT_FULL_INNER_REFIT,Group-aware ~20% image_group early_stop split,Full inner train fold (opt_train + early_stop),Reinitialized from seed=42 and refit for best_epoch
+DL03,HPO_CANDIDATE,false_native_fixed_epochs,REALMLP_FULL_INNER_TRAIN_FIXED_EPOCHS,Fixed n_epochs hyperparameter (use_early_stopping=False; val_fraction=0.0),Full inner train fold,Prevents pytabkit random row-level internal split
+RF05,FIXED_ANCHOR,true,D011C_REINIT_FULL_INNER_REFIT,Group-aware ~20% image_group early_stop split,Full inner train fold (opt_train + early_stop),Reinitialized from seed=42 and refit for best_epoch with train zero-center + pi2mi=3.96875
+FM03,HPO_CANDIDATE,not_applicable_pretrained,PRETRAINED_IN_CONTEXT_FOLD_DB,None (no gradient training),Complete inner train fold context,Zero weight fine-tuning

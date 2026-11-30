@@ -1,0 +1,4 @@
+inner_fold,eval_rows,eval_image_groups,eval_gridline_groups,eval_zero_width,train_rows,opt_train_rows,early_stop_rows,series_count_in_eval
+0,4056,12,676,1000,8160,6582,1578,4
+1,4074,11,679,1030,8142,6528,1614,4
+2,4086,13,681,1137,8130,6468,1662,4

@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "model_id": "DL02",
+  "trial_id": "DL02_t00_scientific_v1_r2",
+  "fold_id": 1,
+  "attempt_id": "DL02_t00_scientific_v1_r2_f1",
+  "config_id": "scientific_v1",
+  "config_sha256": "FA7750F4885F9EB97F0BC3B3FC3B966D9747B2EFB0FD617E49683A04B04401BD",
+  "procedure_id": "D011C_REINIT_FULL_INNER_REFIT",
+  "n_eval": 4074,
+  "fold_raw_mae_um": 15.040771600695386,
+  "fold_raw_rmse_um": 27.006894118070008,
+  "epoch_select_sec": 156.547,
+  "train_or_refit_sec": 119.9399,
+  "predict_sec": 0.8276,
+  "total_elapsed_sec": 280.7267,
+  "best_epoch": 24,
+  "param_count": 164607,
+  "device": "cuda:0",
+  "peak_cuda_alloc_mb": 2273.936,
+  "peak_cuda_res_mb": 5116.0,
+  "data_audit": {
+    "fold_id": 1,
+    "train_full_rows": 8142,
+    "opt_train_rows": 6528,
+    "early_stop_rows": 1614,
+    "eval_rows": 4074,
+    "val_rows_exposed": 0,
+    "test_rows_exposed": 0
+  }
+}

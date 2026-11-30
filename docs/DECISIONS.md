@@ -119,3 +119,43 @@
 ## D-010E — Raw Validation MAE Ranking Policy (2026-11-27)
 - Status: APPROVED BY RESEARCHER
 - Decision: Raw validation MAE (`y_pred_raw_um`) is the primary screening ranking criterion (tie-broken by raw RMSE and Lin's CCC); nonnegative-clipped prediction metrics (`y_pred_nonnegative_um = max(0, y_pred_raw_um)`) must be reported separately.
+
+## D-011A — M05 Balanced Optimization Roster (2026-11-27)
+- Status: APPROVED BY RESEARCHER
+- Decision: Authorize HPO or discrete foundation inference configuration optimization for nine candidates (`ML01`, `ML02`, `ML04`, `ML05`, `ML06`, `DL02`, `DL03`, `FM03`, `SG06`), with three fixed scientific anchors (`RF05`, `RF02`, `RF01`). All 32 registered model IDs remain preserved.
+
+## D-011B — M05 Three-Fold Inner Cross-Validation (2026-11-27)
+- Status: APPROVED BY RESEARCHER
+- Decision: Use three-fold `Series + Image` grouped cross-validation exclusively within the historical Protocol A training partition (`12,216` rows). Historical validation (`3,060` rows) and historical test (`3,822` rows) must not contribute to the HPO objective.
+
+## D-011C — M05 Neural Refit Policy (2026-11-27)
+- Status: APPROVED BY RESEARCHER
+- Decision: Determine the best training epoch using a permitted group-aware early-stopping subset, then reinitialize and refit on the complete authorized training membership where supported by the actual implementation.
+
+## D-011D — M05 Optimization Objective & Tie-Breaks (2026-11-27)
+- Status: APPROVED BY RESEARCHER
+- Decision: Minimize pooled out-of-fold raw MAE (`y_pred_raw_um`). Use pooled raw RMSE and Lin's CCC as secondary tie-break criteria. Preserve nonnegative-clipped prediction metrics separately.
+
+## D-011E — M05 Optimization Method (2026-11-27)
+- Status: APPROVED BY RESEARCHER
+- Decision: Use Optuna TPE with `seed=42` for suitable search spaces (`ML01`, `ML02`, `ML04`, `ML05`, `ML06`, `DL02`, `DL03`, `SG06`), and discrete inference configuration search for `FM03` (`TabICLv2`). No gradient-based fine-tuning of foundation checkpoint weights.
+
+## D-011F — M05 Compute Budget & Trial Caps (2026-11-27)
+- Status: APPROVED BY RESEARCHER
+- Decision: Maximum `95` trials across the nine candidates (`ML01`: 15, `ML02`: 10, `ML04`: 15, `ML05`: 15, `ML06`: 15, `DL02`: 8, `DL03`: 10, `FM03`: 3, `SG06`: 4), including `scientific_v1` as 1 baseline trial per model. Enforce a cumulative HPO worker wall-clock budget of `43,200` seconds (12 hours) with no automatic budget extension.
+
+## D-011G — M05 Baseline Configuration Inclusion (2026-11-27)
+- Status: APPROVED BY RESEARCHER
+- Decision: Evaluate `scientific_v1` using the exact same inner folds as optimization trials and include it as the initial comparison configuration.
+
+## D-011H — M05 Post-HPO Evaluation & Freeze (2026-11-27)
+- Status: APPROVED BY RESEARCHER
+- Decision: Freeze selected configurations before accessing Protocol A validation (`3,060` rows) for post-HPO evaluation. Refit on permitted training observations and evaluate Protocol A validation once per selected configuration; no retuning based on validation results.
+
+## D-011I — M05 Deferred Model Policy (2026-11-27)
+- Status: APPROVED BY RESEARCHER
+- Decision: Deferred candidates (`ML03`, `ML07`, `DL01`, `DL04`, `DL05`, `FM04`, `SG01–SG05`) do not receive HPO in M05; preserve their registry IDs, technical evidence, and M04B screening results.
+
+## D-011J — M05 Stop Gate (2026-11-27)
+- Status: APPROVED BY RESEARCHER
+- Decision: Do not execute Protocol B outer evaluation, five-fold sensitivity, LOSO, full robustness experiments, custom `HY01–HY05` development, or Reference Track (`RF03`, `RF04`). Stop after M05 and await researcher review.

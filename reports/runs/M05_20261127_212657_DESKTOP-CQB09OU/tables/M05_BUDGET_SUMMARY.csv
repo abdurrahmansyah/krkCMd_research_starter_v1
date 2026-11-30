@@ -1,0 +1,2 @@
+global_hpo_budget_sec,cumulative_hpo_worker_sec,remaining_hpo_budget_sec,budget_utilization_pct,completed_hpo_trials,max_approved_hpo_trials,optuna_tpe_status
+43200.0,2407.667,40792.333,5.57,11,95,BLOCKED_OPTUNA_NOT_INSTALLED

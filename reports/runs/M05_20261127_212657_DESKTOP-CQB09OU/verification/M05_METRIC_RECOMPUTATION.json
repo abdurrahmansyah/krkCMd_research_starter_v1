@@ -1,0 +1,125 @@
+{
+  "run_id": "M05_20261127_212657_DESKTOP-CQB09OU",
+  "n_oof_trials_recomputed": 13,
+  "max_mae_diff": 3.552713678800501e-15,
+  "max_rmse_diff": 3.552713678800501e-15,
+  "per_trial": {
+    "ML01_t00_scientific_v1_r2": {
+      "n_oof_rows": 12216,
+      "reported_mae_um": 14.6949751697637,
+      "recomputed_mae_um": 14.6949751697637,
+      "mae_diff": 0.0,
+      "reported_rmse_um": 30.4642246100248,
+      "recomputed_rmse_um": 30.4642246100248,
+      "rmse_diff": 0.0
+    },
+    "ML02_t00_scientific_v1_r2": {
+      "n_oof_rows": 12216,
+      "reported_mae_um": 14.740605656434187,
+      "recomputed_mae_um": 14.740605656434187,
+      "mae_diff": 0.0,
+      "reported_rmse_um": 30.708751487904184,
+      "recomputed_rmse_um": 30.708751487904188,
+      "rmse_diff": 3.552713678800501e-15
+    },
+    "ML04_t00_scientific_v1_r2": {
+      "n_oof_rows": 12216,
+      "reported_mae_um": 15.06397425492836,
+      "recomputed_mae_um": 15.063974254928361,
+      "mae_diff": 1.7763568394002505e-15,
+      "reported_rmse_um": 30.754753399008926,
+      "recomputed_rmse_um": 30.754753399008926,
+      "rmse_diff": 0.0
+    },
+    "ML05_t00_scientific_v1_r2": {
+      "n_oof_rows": 12216,
+      "reported_mae_um": 15.503976406191212,
+      "recomputed_mae_um": 15.503976406191212,
+      "mae_diff": 0.0,
+      "reported_rmse_um": 31.37279663714072,
+      "recomputed_rmse_um": 31.37279663714072,
+      "rmse_diff": 0.0
+    },
+    "ML06_t00_scientific_v1_r2": {
+      "n_oof_rows": 12216,
+      "reported_mae_um": 15.478454419140956,
+      "recomputed_mae_um": 15.478454419140958,
+      "mae_diff": 1.7763568394002505e-15,
+      "reported_rmse_um": 30.371998874312823,
+      "recomputed_rmse_um": 30.371998874312823,
+      "rmse_diff": 0.0
+    },
+    "DL02_t00_scientific_v1_r2": {
+      "n_oof_rows": 12216,
+      "reported_mae_um": 16.525105516627494,
+      "recomputed_mae_um": 16.525105516627494,
+      "mae_diff": 0.0,
+      "reported_rmse_um": 31.152469346672117,
+      "recomputed_rmse_um": 31.152469346672117,
+      "rmse_diff": 0.0
+    },
+    "DL03_t00_scientific_v1_r2": {
+      "n_oof_rows": 12216,
+      "reported_mae_um": 17.079539819186046,
+      "recomputed_mae_um": 17.07953981918605,
+      "mae_diff": 3.552713678800501e-15,
+      "reported_rmse_um": 33.496195847919886,
+      "recomputed_rmse_um": 33.496195847919886,
+      "rmse_diff": 0.0
+    },
+    "FM03_t00_scientific_v1_r2": {
+      "n_oof_rows": 12216,
+      "reported_mae_um": 14.75658159885494,
+      "recomputed_mae_um": 14.75658159885494,
+      "mae_diff": 0.0,
+      "reported_rmse_um": 30.837952577186282,
+      "recomputed_rmse_um": 30.837952577186282,
+      "rmse_diff": 0.0
+    },
+    "SG06_t00_scientific_v1_r2": {
+      "n_oof_rows": 12216,
+      "reported_mae_um": 22.749119153871266,
+      "recomputed_mae_um": 22.749119153871266,
+      "mae_diff": 0.0,
+      "reported_rmse_um": 34.79522961853426,
+      "recomputed_rmse_um": 34.79522961853426,
+      "rmse_diff": 0.0
+    },
+    "FM03_t01_nest4": {
+      "n_oof_rows": 12216,
+      "reported_mae_um": 14.810784528360074,
+      "recomputed_mae_um": 14.810784528360074,
+      "mae_diff": 0.0,
+      "reported_rmse_um": 30.916395089404855,
+      "recomputed_rmse_um": 30.916395089404855,
+      "rmse_diff": 0.0
+    },
+    "FM03_t02_nest16": {
+      "n_oof_rows": 12216,
+      "reported_mae_um": 14.702928620807906,
+      "recomputed_mae_um": 14.702928620807906,
+      "mae_diff": 0.0,
+      "reported_rmse_um": 30.69712887715698,
+      "recomputed_rmse_um": 30.69712887715698,
+      "rmse_diff": 0.0
+    },
+    "RF01_fixed_scientific_v1": {
+      "n_oof_rows": 12216,
+      "reported_mae_um": 116.79018733823071,
+      "recomputed_mae_um": 116.79018733823071,
+      "mae_diff": 0.0,
+      "reported_rmse_um": 141.65007422533648,
+      "recomputed_rmse_um": 141.65007422533648,
+      "rmse_diff": 0.0
+    },
+    "RF02_fixed_scientific_v1": {
+      "n_oof_rows": 12216,
+      "reported_mae_um": 51.97886583521455,
+      "recomputed_mae_um": 51.97886583521455,
+      "mae_diff": 0.0,
+      "reported_rmse_um": 68.34692659995552,
+      "recomputed_rmse_um": 68.34692659995552,
+      "rmse_diff": 0.0
+    }
+  }
+}

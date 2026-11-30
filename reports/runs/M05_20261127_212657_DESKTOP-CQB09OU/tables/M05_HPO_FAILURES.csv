@@ -1,0 +1,2 @@
+model_id,trial_id,is_hpo_ledger,status
+RF05,RF05_fixed_scientific_v1,False,FAILED

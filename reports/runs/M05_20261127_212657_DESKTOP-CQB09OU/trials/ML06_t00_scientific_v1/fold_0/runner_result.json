@@ -1,0 +1,14 @@
+{
+  "returncode": 1,
+  "timed_out": false,
+  "suspend_detected": false,
+  "max_poll_gap_sec": 0.219,
+  "violation_reason": null,
+  "elapsed_sec": 1.047,
+  "peak_rss_bytes": 234311680,
+  "peak_rss_mb": 223.457,
+  "peak_vram_delta_bytes": 0,
+  "peak_vram_delta_mib": 0.0,
+  "stdout": "",
+  "stderr": "Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"C:\\PROJECT\\krkCMd_research_starter_v1\\src\\evaluation\\m05_inner_cv_worker.py\", line 517, in <module>\n    main()\n  File \"C:\\PROJECT\\krkCMd_research_starter_v1\\src\\evaluation\\m05_inner_cv_worker.py\", line 458, in main\n    fdata = load_inner_fold_arrays(Path(args.inner_cv_manifest), Path(args.es_manifest), args.fold_id)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\PROJECT\\krkCMd_research_starter_v1\\src\\evaluation\\m05_inner_cv_worker.py\", line 93, in load_inner_fold_arrays\n    \"eval_meta\": eval_df[\n                 ^^^^^^^^\n  File \"C:\\PROJECT\\krkCMd_research_starter_v1\\.venv-boost\\Lib\\site-packages\\pandas\\core\\frame.py\", line 4336, in __getitem__\n    indexer = self.columns._get_indexer_strict(key, \"columns\")[1]\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\PROJECT\\krkCMd_research_starter_v1\\.venv-boost\\Lib\\site-packages\\pandas\\core\\indexes\\base.py\", line 6557, in _get_indexer_strict\n    self._raise_if_missing(keyarr, indexer, axis_name)\n  File \"C:\\PROJECT\\krkCMd_research_starter_v1\\.venv-boost\\Lib\\site-packages\\pandas\\core\\indexes\\base.py\", line 6609, in _raise_if_missing\n    raise KeyError(f\"{not_found} not in index\")\nKeyError: \"['Series', 'Image', 'Gridline', 'Stage'] not in index\"\n"
+}

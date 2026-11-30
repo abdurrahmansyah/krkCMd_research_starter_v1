@@ -1,0 +1,11 @@
+{
+  "n_estimators": 500,
+  "max_depth": 6,
+  "learning_rate": 0.05,
+  "subsample": 0.8,
+  "colsample_bytree": 0.8,
+  "tree_method": "hist",
+  "device": "cpu",
+  "n_jobs": 16,
+  "random_state": 42
+}

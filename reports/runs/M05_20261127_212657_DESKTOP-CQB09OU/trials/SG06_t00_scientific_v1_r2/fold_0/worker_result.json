@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "model_id": "SG06",
+  "trial_id": "SG06_t00_scientific_v1_r2",
+  "fold_id": 0,
+  "attempt_id": "SG06_t00_scientific_v1_r2_f0",
+  "config_id": "scientific_v1",
+  "config_sha256": "F6FB1F7B8A56BF4CDA05EBC267481FDBC5F57A89215641AF8959C3A7F48AFBE6",
+  "procedure_id": "FULL_INNER_TRAIN_FIT",
+  "n_eval": 4056,
+  "fold_raw_mae_um": 24.37010923967531,
+  "fold_raw_rmse_um": 37.77464490115181,
+  "epoch_select_sec": 0.0,
+  "train_or_refit_sec": 130.1392,
+  "predict_sec": 17.6514,
+  "total_elapsed_sec": 156.9315,
+  "best_epoch": null,
+  "param_count": null,
+  "device": "cpu",
+  "peak_cuda_alloc_mb": null,
+  "peak_cuda_res_mb": null,
+  "data_audit": {
+    "fold_id": 0,
+    "train_full_rows": 8160,
+    "opt_train_rows": 6582,
+    "early_stop_rows": 1578,
+    "eval_rows": 4056,
+    "val_rows_exposed": 0,
+    "test_rows_exposed": 0
+  }
+}

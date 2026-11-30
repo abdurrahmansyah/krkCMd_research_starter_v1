@@ -1,0 +1,74 @@
+[
+  {
+    "name": "optuna",
+    "version": "5.1.0",
+    "license": "See PyPI metadata",
+    "size_bytes": null
+  },
+  {
+    "name": "alembic",
+    "version": "1.20.1",
+    "license": "See PyPI metadata",
+    "size_bytes": null
+  },
+  {
+    "name": "packaging",
+    "version": "26.4",
+    "license": "See PyPI metadata",
+    "size_bytes": null
+  },
+  {
+    "name": "SQLAlchemy",
+    "version": "2.1.9",
+    "license": "See PyPI metadata",
+    "size_bytes": null
+  },
+  {
+    "name": "colorlog",
+    "version": "6.12.0",
+    "license": "MIT License",
+    "size_bytes": null
+  },
+  {
+    "name": "numpy",
+    "version": "2.4.6",
+    "license": "See PyPI metadata",
+    "size_bytes": null
+  },
+  {
+    "name": "PyYAML",
+    "version": "6.0.4",
+    "license": "MIT",
+    "size_bytes": null
+  },
+  {
+    "name": "tqdm",
+    "version": "4.70.1",
+    "license": "MPL-2.0 AND MIT",
+    "size_bytes": null
+  },
+  {
+    "name": "typing_extensions",
+    "version": "4.16.0",
+    "license": "See PyPI metadata",
+    "size_bytes": null
+  },
+  {
+    "name": "colorama",
+    "version": "0.4.6",
+    "license": "See PyPI metadata",
+    "size_bytes": null
+  },
+  {
+    "name": "Mako",
+    "version": "1.4.3",
+    "license": "See PyPI metadata",
+    "size_bytes": null
+  },
+  {
+    "name": "MarkupSafe",
+    "version": "3.0.4",
+    "license": "See PyPI metadata",
+    "size_bytes": null
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "iterations": 1000,
+  "depth": 6,
+  "learning_rate": 0.05,
+  "task_type": "CPU",
+  "thread_count": 16,
+  "random_seed": 42,
+  "verbose": 0,
+  "allow_writing_files": false
+}

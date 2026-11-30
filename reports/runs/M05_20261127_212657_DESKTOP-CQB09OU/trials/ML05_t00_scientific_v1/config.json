@@ -1,0 +1,13 @@
+{
+  "n_estimators": 500,
+  "max_depth": -1,
+  "num_leaves": 63,
+  "learning_rate": 0.05,
+  "subsample": 0.8,
+  "subsample_freq": 1,
+  "colsample_bytree": 0.8,
+  "device": "cpu",
+  "n_jobs": 16,
+  "random_state": 42,
+  "verbose": -1
+}

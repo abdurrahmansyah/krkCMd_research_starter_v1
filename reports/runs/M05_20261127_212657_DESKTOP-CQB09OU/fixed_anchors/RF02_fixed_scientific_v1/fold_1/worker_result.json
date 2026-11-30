@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "model_id": "RF02",
+  "trial_id": "RF02_fixed_scientific_v1",
+  "fold_id": 1,
+  "attempt_id": "RF02_fixed_scientific_v1_f1",
+  "config_id": "scientific_v1",
+  "config_sha256": "E834586732A70DFEB5F4B54A69278C7B67DAFDCA1D091E4BCACAC1B569DDFF97",
+  "procedure_id": "FULL_INNER_TRAIN_FIT",
+  "n_eval": 4074,
+  "fold_raw_mae_um": 49.81503287588128,
+  "fold_raw_rmse_um": 66.21931926578709,
+  "epoch_select_sec": 0.0,
+  "train_or_refit_sec": 0.1644,
+  "predict_sec": 0.0065,
+  "total_elapsed_sec": 1.4625,
+  "best_epoch": null,
+  "param_count": null,
+  "device": "cpu",
+  "peak_cuda_alloc_mb": null,
+  "peak_cuda_res_mb": null,
+  "data_audit": {
+    "fold_id": 1,
+    "train_full_rows": 8142,
+    "opt_train_rows": 6528,
+    "early_stop_rows": 1614,
+    "eval_rows": 4074,
+    "val_rows_exposed": 0,
+    "test_rows_exposed": 0
+  }
+}

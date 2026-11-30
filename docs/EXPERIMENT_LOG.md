@@ -151,3 +151,14 @@ Append-only log. Do not rewrite old results.
   - Exploratory paired `ΔMAE` vs `ML01` 95% CI: `FM03` `+0.1396 [-0.4787, +0.8771]`.
   - Notebook `02_M04B_screening_completion_analysis.ipynb` created; `nbconvert --execute` blocked by Windows App Control on `_zmq` (`M04B_NOTEBOOK_EXECUTION_LOG.txt`); 8 figures rendered via `matplotlib`; `44` unit tests `OK`; independent MAE/RMSE recomputation `max_diff=0.0`.
 - Next: Stop after M04B and await researcher review of `for_review/result_run_12_M04B.md` and `M04B_review_package.zip`.
+
+## EXP-010 — Milestone M05: Budget-Controlled HPO (Partial — Optuna TPE Blocked Pending `.venv-hpo` Approval)
+- Date: 2026-11-27
+- Run ID: `M05_20261127_212657_DESKTOP-CQB09OU`
+- Status: PARTIAL / BLOCKED (Stage A preflight, Stage B 9/9 `scientific_v1` inner-CV baselines, Stage C `FM03` 3/3 discrete trials, and Stage D `RF01`/`RF02` anchors COMPLETE; Stage C Optuna TPE and Stages E/F/G BLOCKED because `optuna` is not installed in any of the 8 `.venv*` environments).
+- Approved Governance: `D-009A`–`D-009J` + `D-010A`–`D-010E` + `D-011A`–`D-011J` (`docs/DECISIONS.md`).
+- Inner CV (`12,216` train rows, 3-fold `Series + Image`: `4,056 / 4,074 / 4,086`, zero val/test exposure):
+  - `ML01` (`14.6950`), `ML02` (`14.7406`), `FM03` (`14.7566` -> `14.7029` at `n_estimators=16`), `ML04` (`15.0640`), `ML06` (`15.4785`), `ML05` (`15.5040`), `DL02` (`16.5251`, D-011C refit), `DL03` (`17.0795`), `SG06` (`22.7491`).
+  - Anchors: `RF01` (`116.7902`), `RF02` (`51.9789`), `RF05` (`FAILED` non-finite refit loss on fold 2).
+- HPO Budget Used: `2,407.67 s / 43,200.0 s` (`5.57%`).
+- Next: Await researcher approval of isolated `.venv-hpo` (`optuna==5.1.0`) installation per `M05_OPTUNA_INSTALLATION_PROPOSAL.md`.
