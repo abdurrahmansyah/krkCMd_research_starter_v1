@@ -1,0 +1,37 @@
+{
+  "model_id": "DL04",
+  "source_run": "M04A",
+  "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M04A_20261126_145808_DESKTOP-CQB09OU\\artifacts\\DL04_M04A_DL04_scientific_v1_s42.pt",
+  "artifact_exists": true,
+  "artifact_size_bytes": 361247,
+  "artifact_sha256": "E6FEDAB6087CC528958361CE4053674CB86F2464386057337CE5AC1499F5EB9C",
+  "state_fingerprint": "E6FEDAB6087CC528958361CE4053674CB86F2464386057337CE5AC1499F5EB9C",
+  "synthetic_ok": true,
+  "synthetic_shape": [
+    16
+  ],
+  "load_sec": 0.0365,
+  "context_sec": 0.0421,
+  "clean_predict_sec": 0.424,
+  "device": "cpu (faiss-cpu)",
+  "peak_cuda_alloc_mb": 0.0,
+  "peak_cuda_res_mb": 0.0,
+  "effective_params": {
+    "class": "bin.tabr.Model",
+    "d_main": 64,
+    "context_size": 32,
+    "candidate_rows": 9774,
+    "param_count": 86529,
+    "eval_mode": true
+  },
+  "preprocessing_state": {
+    "type": "train_only_zscore",
+    "candidate_rows": 9774
+  },
+  "target_transform": {
+    "type": "zscore_unscale",
+    "y_mean": 145.21913655105382,
+    "y_std": 141.96874741554453
+  },
+  "readiness_status": "READY_EXACT_CONTEXT_RECONSTRUCTION"
+}

@@ -1,0 +1,35 @@
+{
+  "model_id": "FM04",
+  "source_run": "M04B",
+  "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M04B_20261127_164911_DESKTOP-CQB09OU\\artifacts\\FM04_M04B_FM04_scientific_v1_s42_recovery1_context_meta.json",
+  "artifact_exists": true,
+  "artifact_size_bytes": 419,
+  "artifact_sha256": "3BBEBD68FB233272837FB93EDF70D448399F5CCC700390D756C3CF3F430D6A3C",
+  "state_fingerprint": "3D7D51288F4BE32B8974B3F75412FC182FF6FD45DF5FAE58199299D5CB819174",
+  "synthetic_ok": true,
+  "synthetic_shape": [
+    16
+  ],
+  "load_sec": 2.038,
+  "context_sec": 0.2836,
+  "clean_predict_sec": 1856.8175,
+  "device": "cuda:0",
+  "peak_cuda_alloc_mb": 8169.26,
+  "peak_cuda_res_mb": 11610.0,
+  "effective_params": {
+    "class": "TabDPTRegressor",
+    "normalizer": "standard",
+    "feature_reduction": "pca",
+    "context_reduction": "retrieval",
+    "n_ensembles": 8,
+    "context_size": 2048,
+    "batch_size": 128,
+    "seed": 42,
+    "context_rows": 12216
+  },
+  "preprocessing_state": {},
+  "target_transform": {
+    "type": "identity_micrometers"
+  },
+  "readiness_status": "READY_EXACT_CONTEXT_RECONSTRUCTION"
+}

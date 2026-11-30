@@ -1,0 +1,37 @@
+{
+  "model_id": "ML06",
+  "source_run": "M05C",
+  "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M05C_20261130_113526_DESKTOP-CQB09OU\\refit\\artifacts\\ML06_m05c_final.pkl",
+  "artifact_exists": true,
+  "artifact_size_bytes": 628647,
+  "artifact_sha256": "C2C27A0CA00A00DE4D3328589DEC0FFAEF2E6314B9E4FB0FAEB0CEA96E351B7E",
+  "state_fingerprint": "C2C27A0CA00A00DE4D3328589DEC0FFAEF2E6314B9E4FB0FAEB0CEA96E351B7E",
+  "synthetic_ok": true,
+  "synthetic_shape": [
+    16
+  ],
+  "load_sec": 0.712,
+  "context_sec": 0.0,
+  "clean_predict_sec": 0.0091,
+  "device": "cpu",
+  "peak_cuda_alloc_mb": null,
+  "peak_cuda_res_mb": null,
+  "effective_params": {
+    "iterations": "1000",
+    "learning_rate": "0.021458276598471618",
+    "depth": "5",
+    "l2_leaf_reg": "1.0",
+    "loss_function": "RMSE",
+    "thread_count": "16",
+    "random_seed": "42",
+    "verbose": "0",
+    "allow_writing_files": "False",
+    "task_type": "CPU",
+    "estimator_class": "CatBoostRegressor"
+  },
+  "preprocessing_state": {},
+  "target_transform": {
+    "type": "identity_micrometers"
+  },
+  "readiness_status": "READY_EXACT_RELOAD"
+}

@@ -1,0 +1,45 @@
+{
+  "model_id": "ML01",
+  "source_run": "M05C",
+  "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M05C_20261130_113526_DESKTOP-CQB09OU\\refit\\artifacts\\ML01_m05c_final.pkl",
+  "artifact_exists": true,
+  "artifact_size_bytes": 116134311,
+  "artifact_sha256": "AA4FAA71D726CC11741AD982EDF1627867A7A7C6F2A425A93242B9FAFE73C135",
+  "state_fingerprint": "AA4FAA71D726CC11741AD982EDF1627867A7A7C6F2A425A93242B9FAFE73C135",
+  "synthetic_ok": true,
+  "synthetic_shape": [
+    16
+  ],
+  "load_sec": 1.8286,
+  "context_sec": 0.0,
+  "clean_predict_sec": 0.0587,
+  "device": "cpu",
+  "peak_cuda_alloc_mb": null,
+  "peak_cuda_res_mb": null,
+  "effective_params": {
+    "bootstrap": "False",
+    "ccp_alpha": "0.0",
+    "criterion": "squared_error",
+    "max_depth": "35",
+    "max_features": "1.0",
+    "max_leaf_nodes": "None",
+    "max_samples": "None",
+    "min_impurity_decrease": "0.0",
+    "min_samples_leaf": "3",
+    "min_samples_split": "2",
+    "min_weight_fraction_leaf": "0.0",
+    "monotonic_cst": "None",
+    "n_estimators": "300",
+    "n_jobs": "16",
+    "oob_score": "False",
+    "random_state": "42",
+    "verbose": "0",
+    "warm_start": "False",
+    "estimator_class": "ExtraTreesRegressor"
+  },
+  "preprocessing_state": {},
+  "target_transform": {
+    "type": "identity_micrometers"
+  },
+  "readiness_status": "READY_EXACT_RELOAD"
+}

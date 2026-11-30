@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "model_id": "RF01",
+  "condition_id": "P12_gamma_15",
+  "condition_sha256": "A2C31175C486E18EF95E89F26945B9BEBB43F1DCDE5B6BEECC14C480392F30B7",
+  "artifact_sha256": "0C2B3889E12B05B40C31A4C819AC7B286F0B120F61E07F2A1B86AAFDC206ED26",
+  "state_fingerprint": "0C2B3889E12B05B40C31A4C819AC7B286F0B120F61E07F2A1B86AAFDC206ED26",
+  "execution_mode": "WARM_IMMUTABLE_REUSE",
+  "load_sec": 1.403,
+  "context_sec": 0.0,
+  "predict_sec": 0.0001,
+  "device": "cpu",
+  "peak_cuda_alloc_mb": null,
+  "peak_cuda_res_mb": null
+}

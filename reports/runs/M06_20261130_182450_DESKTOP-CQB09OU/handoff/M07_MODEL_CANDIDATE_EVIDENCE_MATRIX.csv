@@ -1,0 +1,8 @@
+strategy,family,baseline,leakage_risk,approval_required
+HY01 — SNV + CatBoost,classical_boosting,ML06 M05C,Zero leakage (per-instance transform),Researcher approval for M07
+HY02 — Derivative + Extra Trees,classical_boosting,ML01 M05C,Zero leakage,Researcher approval for M07
+HY03 — Dual-stream Multiscale CNN,spatial_signal_regression,SG04 / SG06,Train-only scaler fit,Researcher approval for M07
+HY04 — CNN + CatBoost,custom_hybrid_approaches,ML06 / HY01,Must fit CNN strictly per inner fold,Researcher approval for M07
+HY05 — Robust Stacking Ensemble,custom_hybrid_approaches,Best single M05C/M07 model,Strict grouped OOF stacking,Researcher approval for M07
+Controlled Multi-Perturbation Augmentation,all_trainable,Clean-trained M05C models,Strictly train-fold only,Researcher approval for M07
+Nonnegative Post-Processing & Calibration,post_processing,Raw predictions,Fit calibration on train only,Researcher approval for M07

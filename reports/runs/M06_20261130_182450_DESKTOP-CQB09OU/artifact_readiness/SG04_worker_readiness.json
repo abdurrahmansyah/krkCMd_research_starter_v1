@@ -1,0 +1,50 @@
+{
+  "model_id": "SG04",
+  "source_run": "M04A",
+  "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M04A_20261126_145808_DESKTOP-CQB09OU\\artifacts\\SG04_M04A_SG04_scientific_v1_s42.pkl",
+  "artifact_exists": true,
+  "artifact_size_bytes": 543946,
+  "artifact_sha256": "0F421C9D7B4ACBB968996763C63B7E3E501B635E4D4C9C9E16FF4FCC91FD1A8E",
+  "state_fingerprint": "0F421C9D7B4ACBB968996763C63B7E3E501B635E4D4C9C9E16FF4FCC91FD1A8E",
+  "synthetic_ok": true,
+  "synthetic_shape": [
+    16
+  ],
+  "load_sec": 14.0129,
+  "context_sec": 0.0,
+  "clean_predict_sec": 0.9508,
+  "device": "cpu (native Windows TF)",
+  "peak_cuda_alloc_mb": null,
+  "peak_cuda_res_mb": null,
+  "effective_params": {
+    "activation": "relu",
+    "batch_size": "64",
+    "best_file_name": "best_model",
+    "callbacks": "None",
+    "file_path": "./",
+    "init_file_name": "init_model",
+    "kernel_size": "40",
+    "last_file_name": "last_model",
+    "loss": "mean_squared_error",
+    "metrics": "mean_squared_error",
+    "n_epochs": "50",
+    "n_filters": "32",
+    "n_regressors": "1",
+    "optimizer": "None",
+    "output_activation": "linear",
+    "random_state": "42",
+    "save_best_model": "False",
+    "save_init_model": "False",
+    "save_last_model": "False",
+    "strides": "1",
+    "use_litemv": "False",
+    "use_mini_batch_size": "False",
+    "verbose": "False",
+    "estimator_class": "LITETimeRegressor"
+  },
+  "preprocessing_state": {},
+  "target_transform": {
+    "type": "identity_micrometers"
+  },
+  "readiness_status": "READY_EXACT_RELOAD"
+}

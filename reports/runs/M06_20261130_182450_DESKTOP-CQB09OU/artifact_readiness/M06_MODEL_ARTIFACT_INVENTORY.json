@@ -1,0 +1,82 @@
+{
+  "RF01": {
+    "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M05C_20261130_113526_DESKTOP-CQB09OU\\refit\\artifacts\\RF01_m05c_final.pkl",
+    "artifact_size_bytes": 317,
+    "artifact_sha256": "0C2B3889E12B05B40C31A4C819AC7B286F0B120F61E07F2A1B86AAFDC206ED26"
+  },
+  "RF02": {
+    "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M05C_20261130_113526_DESKTOP-CQB09OU\\refit\\artifacts\\RF02_m05c_final.pkl",
+    "artifact_size_bytes": 16889,
+    "artifact_sha256": "DF545764E0F1ECE4B374EA4CB9F2D17A48D965B05E9E81E77B9E8ECB54BEE1A8"
+  },
+  "ML01": {
+    "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M05C_20261130_113526_DESKTOP-CQB09OU\\refit\\artifacts\\ML01_m05c_final.pkl",
+    "artifact_size_bytes": 116134311,
+    "artifact_sha256": "AA4FAA71D726CC11741AD982EDF1627867A7A7C6F2A425A93242B9FAFE73C135"
+  },
+  "ML02": {
+    "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M05C_20261130_113526_DESKTOP-CQB09OU\\refit\\artifacts\\ML02_m05c_final.pkl",
+    "artifact_size_bytes": 108721595,
+    "artifact_sha256": "99DC5BC8D99546A9E60A56DDCDB65D2DE25B1257736DC2ACDA7A8DD51182C079"
+  },
+  "ML04": {
+    "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M05C_20261130_113526_DESKTOP-CQB09OU\\refit\\artifacts\\ML04_m05c_final.pkl",
+    "artifact_size_bytes": 5476957,
+    "artifact_sha256": "AC3CC09A71D06D1923B159D7190875A00863B90E4DCF526AA1A33FD842F26436"
+  },
+  "ML05": {
+    "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M05C_20261130_113526_DESKTOP-CQB09OU\\refit\\artifacts\\ML05_m05c_final.pkl",
+    "artifact_size_bytes": 1683196,
+    "artifact_sha256": "1B3B3F4862463652DC159D2F3B9F1B10F7C3C9C1653EEECAE5EA7A0D72B3E0D5"
+  },
+  "ML06": {
+    "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M05C_20261130_113526_DESKTOP-CQB09OU\\refit\\artifacts\\ML06_m05c_final.pkl",
+    "artifact_size_bytes": 628647,
+    "artifact_sha256": "C2C27A0CA00A00DE4D3328589DEC0FFAEF2E6314B9E4FB0FAEB0CEA96E351B7E"
+  },
+  "SG06": {
+    "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M05C_20261130_113526_DESKTOP-CQB09OU\\refit\\artifacts\\SG06_m05c_final.pkl",
+    "artifact_size_bytes": 1663935,
+    "artifact_sha256": "63FCA398B2953A14DBFBF335FF96DECFE2F180299604FA61FE3B06E11F096F34"
+  },
+  "DL03": {
+    "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M05C_20261130_113526_DESKTOP-CQB09OU\\refit\\artifacts\\DL03_m05c_final.pkl",
+    "artifact_size_bytes": 4984134,
+    "artifact_sha256": "6B7E9F05908CD98B3B0F8A1214231CC821B912A098121967FAD7E8E0E14CB07E"
+  },
+  "DL05": {
+    "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M04A_20261126_145808_DESKTOP-CQB09OU\\artifacts\\DL05_M04A_DL05_scientific_v1_s42.pt",
+    "artifact_size_bytes": 373205,
+    "artifact_sha256": "3C9A48A85837C80BB773A7EE1CFD1D33E854A4B721FE8A3294E1CC63C75183F9"
+  },
+  "DL04": {
+    "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M04A_20261126_145808_DESKTOP-CQB09OU\\artifacts\\DL04_M04A_DL04_scientific_v1_s42.pt",
+    "artifact_size_bytes": 361247,
+    "artifact_sha256": "E6FEDAB6087CC528958361CE4053674CB86F2464386057337CE5AC1499F5EB9C"
+  },
+  "SG04": {
+    "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M04A_20261126_145808_DESKTOP-CQB09OU\\artifacts\\SG04_M04A_SG04_scientific_v1_s42.pkl",
+    "artifact_size_bytes": 543946,
+    "artifact_sha256": "0F421C9D7B4ACBB968996763C63B7E3E501B635E4D4C9C9E16FF4FCC91FD1A8E"
+  },
+  "DL02": {
+    "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M05C_20261130_113526_DESKTOP-CQB09OU\\refit\\artifacts\\DL02_m05c_final_meta.json",
+    "artifact_size_bytes": 496,
+    "artifact_sha256": "A41D0DFC3E9BFC85F78DF5AC1B231CB8F1F01CF8632CA199781AC711D210BDE8"
+  },
+  "RF05": {
+    "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M05C_20261130_113526_DESKTOP-CQB09OU\\refit\\artifacts\\RF05_m05c_final_meta.json",
+    "artifact_size_bytes": 341,
+    "artifact_sha256": "C389F1855C9AA2213D346C87D22CCAAC4115BCA42345E3F1B3F0840CC28D0535"
+  },
+  "FM03": {
+    "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M05C_20261130_113526_DESKTOP-CQB09OU\\refit\\artifacts\\FM03_m05c_context_meta.json",
+    "artifact_size_bytes": 219,
+    "artifact_sha256": "5A6260974463ABC4085B8F6958CE39095F9DCA727E446DC3FD04B43BDBECF6FD"
+  },
+  "FM04": {
+    "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M04B_20261127_164911_DESKTOP-CQB09OU\\artifacts\\FM04_M04B_FM04_scientific_v1_s42_recovery1_context_meta.json",
+    "artifact_size_bytes": 419,
+    "artifact_sha256": "3BBEBD68FB233272837FB93EDF70D448399F5CCC700390D756C3CF3F430D6A3C"
+  }
+}

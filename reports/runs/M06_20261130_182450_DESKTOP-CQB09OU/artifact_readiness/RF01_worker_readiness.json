@@ -1,0 +1,31 @@
+{
+  "model_id": "RF01",
+  "source_run": "M05C",
+  "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M05C_20261130_113526_DESKTOP-CQB09OU\\refit\\artifacts\\RF01_m05c_final.pkl",
+  "artifact_exists": true,
+  "artifact_size_bytes": 317,
+  "artifact_sha256": "0C2B3889E12B05B40C31A4C819AC7B286F0B120F61E07F2A1B86AAFDC206ED26",
+  "state_fingerprint": "0C2B3889E12B05B40C31A4C819AC7B286F0B120F61E07F2A1B86AAFDC206ED26",
+  "synthetic_ok": true,
+  "synthetic_shape": [
+    16
+  ],
+  "load_sec": 1.4857,
+  "context_sec": 0.0,
+  "clean_predict_sec": 0.0001,
+  "device": "cpu",
+  "peak_cuda_alloc_mb": null,
+  "peak_cuda_res_mb": null,
+  "effective_params": {
+    "constant": "None",
+    "quantile": "None",
+    "strategy": "mean",
+    "estimator_class": "DummyRegressor",
+    "constant_": 147.19819515798952
+  },
+  "preprocessing_state": {},
+  "target_transform": {
+    "type": "identity_micrometers"
+  },
+  "readiness_status": "READY_EXACT_RELOAD"
+}

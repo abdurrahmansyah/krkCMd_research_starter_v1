@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "model_id": "DL04",
+  "condition_id": "P01_bright_m20",
+  "condition_sha256": "87A488989537D36A12AC03BE89A1C838B7A605BB87B63FE9F01F355CC1308F48",
+  "artifact_sha256": "E6FEDAB6087CC528958361CE4053674CB86F2464386057337CE5AC1499F5EB9C",
+  "state_fingerprint": "E6FEDAB6087CC528958361CE4053674CB86F2464386057337CE5AC1499F5EB9C",
+  "execution_mode": "WARM_IMMUTABLE_REUSE",
+  "load_sec": 0.0077,
+  "context_sec": 0.0378,
+  "predict_sec": 0.4326,
+  "device": "cpu (faiss-cpu)",
+  "peak_cuda_alloc_mb": 0.0,
+  "peak_cuda_res_mb": 0.0
+}

@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "model_id": "SG06",
+  "condition_id": "P11_gamma_07",
+  "condition_sha256": "04E267DA8B4585DE9E73B3BEC4117158E8F4E0D2A203F1A439A2E1CB5F34E2C7",
+  "artifact_sha256": "63FCA398B2953A14DBFBF335FF96DECFE2F180299604FA61FE3B06E11F096F34",
+  "state_fingerprint": "63FCA398B2953A14DBFBF335FF96DECFE2F180299604FA61FE3B06E11F096F34",
+  "execution_mode": "WARM_IMMUTABLE_REUSE",
+  "load_sec": 4.0521,
+  "context_sec": 0.0,
+  "predict_sec": 12.1574,
+  "device": "cpu",
+  "peak_cuda_alloc_mb": 0.0,
+  "peak_cuda_res_mb": 0.0
+}

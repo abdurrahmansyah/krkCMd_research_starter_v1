@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "model_id": "FM03",
+  "condition_id": "P12_gamma_15",
+  "condition_sha256": "A2C31175C486E18EF95E89F26945B9BEBB43F1DCDE5B6BEECC14C480392F30B7",
+  "artifact_sha256": "5A6260974463ABC4085B8F6958CE39095F9DCA727E446DC3FD04B43BDBECF6FD",
+  "state_fingerprint": "3D7D51288F4BE32B8974B3F75412FC182FF6FD45DF5FAE58199299D5CB819174",
+  "execution_mode": "WARM_IMMUTABLE_REUSE",
+  "load_sec": 0.0,
+  "context_sec": 6.431,
+  "predict_sec": 73.405,
+  "device": "cuda:0 (offload=cpu)",
+  "peak_cuda_alloc_mb": 11969.359,
+  "peak_cuda_res_mb": 16926.0
+}

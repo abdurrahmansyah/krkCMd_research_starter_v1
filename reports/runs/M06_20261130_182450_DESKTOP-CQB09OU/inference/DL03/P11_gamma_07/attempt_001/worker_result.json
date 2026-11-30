@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "model_id": "DL03",
+  "condition_id": "P11_gamma_07",
+  "condition_sha256": "04E267DA8B4585DE9E73B3BEC4117158E8F4E0D2A203F1A439A2E1CB5F34E2C7",
+  "artifact_sha256": "6B7E9F05908CD98B3B0F8A1214231CC821B912A098121967FAD7E8E0E14CB07E",
+  "state_fingerprint": "6B7E9F05908CD98B3B0F8A1214231CC821B912A098121967FAD7E8E0E14CB07E",
+  "execution_mode": "WARM_IMMUTABLE_REUSE",
+  "load_sec": 5.6765,
+  "context_sec": 0.0,
+  "predict_sec": 0.0387,
+  "device": "cuda:0",
+  "peak_cuda_alloc_mb": 110.616,
+  "peak_cuda_res_mb": 128.0
+}

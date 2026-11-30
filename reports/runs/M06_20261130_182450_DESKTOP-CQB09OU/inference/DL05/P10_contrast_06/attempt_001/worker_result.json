@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "model_id": "DL05",
+  "condition_id": "P10_contrast_06",
+  "condition_sha256": "4BD2E122EA8CFD7A68C33AA78A9EB80FDAEB2965D1910698D4860B618E72EFFC",
+  "artifact_sha256": "3C9A48A85837C80BB773A7EE1CFD1D33E854A4B721FE8A3294E1CC63C75183F9",
+  "state_fingerprint": "3C9A48A85837C80BB773A7EE1CFD1D33E854A4B721FE8A3294E1CC63C75183F9",
+  "execution_mode": "WARM_IMMUTABLE_REUSE",
+  "load_sec": 0.1536,
+  "context_sec": 0.0,
+  "predict_sec": 0.0209,
+  "device": "cuda:0",
+  "peak_cuda_alloc_mb": 11.418,
+  "peak_cuda_res_mb": 24.0
+}

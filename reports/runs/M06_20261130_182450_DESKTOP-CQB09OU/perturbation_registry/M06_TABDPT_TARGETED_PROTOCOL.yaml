@@ -1,0 +1,14 @@
+model_id: FM04
+model_name: TabDPT
+approval_basis: D-013D
+clean_condition_id: CLEAN
+targeted_conditions:
+- P02_bright_p20
+- P03_contrast_08
+- P06_gnoise_10
+- P16_combined
+rationale: Prespecified 4-condition subset covering brightness (+20), contrast (0.8),
+  stronger Gaussian noise (sigma=10), and combined corruption.
+validation_rows: 3060
+context_rows: 12216
+worker_timeout_sec: 7200

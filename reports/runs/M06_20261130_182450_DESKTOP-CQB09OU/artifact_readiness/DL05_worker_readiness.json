@@ -1,0 +1,39 @@
+{
+  "model_id": "DL05",
+  "source_run": "M04A",
+  "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M04A_20261126_145808_DESKTOP-CQB09OU\\artifacts\\DL05_M04A_DL05_scientific_v1_s42.pt",
+  "artifact_exists": true,
+  "artifact_size_bytes": 373205,
+  "artifact_sha256": "3C9A48A85837C80BB773A7EE1CFD1D33E854A4B721FE8A3294E1CC63C75183F9",
+  "state_fingerprint": "3C9A48A85837C80BB773A7EE1CFD1D33E854A4B721FE8A3294E1CC63C75183F9",
+  "synthetic_ok": true,
+  "synthetic_shape": [
+    16
+  ],
+  "load_sec": 0.1693,
+  "context_sec": 0.0,
+  "clean_predict_sec": 0.0225,
+  "device": "cuda:0",
+  "peak_cuda_alloc_mb": 11.418,
+  "peak_cuda_res_mb": 24.0,
+  "effective_params": {
+    "class": "tabm.TabM",
+    "k": 8,
+    "best_epoch": 42,
+    "param_count": 90672,
+    "eval_mode": true
+  },
+  "preprocessing_state": {
+    "type": "train_only_zscore",
+    "x_mean_shape": [
+      1,
+      501
+    ]
+  },
+  "target_transform": {
+    "type": "zscore_unscale",
+    "y_mean": 145.21913655105382,
+    "y_std": 141.96874741554453
+  },
+  "readiness_status": "READY_EXACT_RELOAD"
+}

@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "model_id": "RF01",
+  "condition_id": "P03_contrast_08",
+  "condition_sha256": "F7D5099FC2C16C266311ABB100B3756B2F8112E963BFA95072E65DCEF125D4F5",
+  "artifact_sha256": "0C2B3889E12B05B40C31A4C819AC7B286F0B120F61E07F2A1B86AAFDC206ED26",
+  "state_fingerprint": "0C2B3889E12B05B40C31A4C819AC7B286F0B120F61E07F2A1B86AAFDC206ED26",
+  "execution_mode": "WARM_IMMUTABLE_REUSE",
+  "load_sec": 1.403,
+  "context_sec": 0.0,
+  "predict_sec": 0.0001,
+  "device": "cpu",
+  "peak_cuda_alloc_mb": null,
+  "peak_cuda_res_mb": null
+}

@@ -183,3 +183,39 @@
 ## D-012F — M05 Continuation & Scientific Closure (2026-11-30)
 - Status: APPROVED BY RESEARCHER
 - Decision: Continue M05 from the Run 13 checkpoint without repeating the 11 complete optimization trials or 2 complete fixed anchors; upon completion or budget exhaustion, freeze selected configurations, perform final refit on Protocol A `train` (`12,216` rows), and execute one post-HPO validation on `3,060` rows (`D-011`).
+
+## D-013A — M05C Closure Acceptance (2026-11-30)
+- Status: APPROVED BY RESEARCHER
+- Decision: Accept the scientific results of M05C without repeating HPO. Complete missing source snapshots, configuration fingerprint reconciliation, and reproducibility documentation during M06 corrective preflight.
+
+## D-013B — M06 Robustness Development Protocol (2026-11-30)
+- Status: APPROVED BY RESEARCHER
+- Decision: Use historical Protocol A validation (`3,060` rows) for exploratory comparative robustness. Historical test (`3,822` rows) remains locked. Protocol B and LOSO remain deferred until method development is complete.
+
+## D-013C — M06 Comparative Robustness Roster (2026-11-30)
+- Status: APPROVED BY RESEARCHER
+- Decision: Use the 12 frozen M05C models (`ML01`, `ML02`, `ML04`, `ML05`, `ML06`, `DL02`, `DL03`, `FM03`, `SG06`, `RF01`, `RF02`, `RF05`) plus 3 M04B fixed-configuration comparators (`DL04` TabR, `DL05` TabM, `SG04` LITETime) retaining their existing M04B scientific configurations and procedures. Preserve all 32 registered model IDs.
+
+## D-013D — TabDPT Targeted Evaluation (2026-11-30)
+- Status: APPROVED BY RESEARCHER
+- Decision: Include `FM04` TabDPT using a prespecified targeted perturbation subset fixed before actual-data robustness execution (`P02_bright_p20`, `P03_contrast_08`, `P06_gnoise_10`, `P16_combined`, plus `CLEAN`). Report TabDPT separately from the aggregate 16-condition full-sweep ranking.
+
+## D-013E — M06 Perturbation Protocol (2026-11-30)
+- Status: APPROVED BY RESEARCHER
+- Decision: Use exactly the 16 registered perturbation conditions across nine families established in M03 (`P01`–`P16`, `seed=42`, intensity bounds `[0, 255]`, length `501`), verifying exact parameters, units, seeds, implementation behavior, and label-preservation assumptions.
+
+## D-013F — M06 Model Artifact Readiness (2026-11-30)
+- Status: APPROVED BY RESEARCHER
+- Decision: Before the corruption sweep, verify actual fitted model artifacts, model reload, preprocessing state, target transformations, foundation context reconstruction, clean-prediction parity, and configuration/artifact fingerprints without altering frozen configurations.
+
+## D-013G — M06 Robustness Metrics (2026-11-30)
+- Status: APPROVED BY RESEARCHER
+- Decision: Use raw MAE (`y_pred_raw_um`) as the primary predictive metric. Report absolute and relative MAE degradation, mean corrupted MAE, worst-condition MAE, Lin's CCC, analytical tolerance retention, prediction consistency, and resource usage; report nonnegative-clipped metrics (`y_pred_nonnegative_um = max(0, y_pred_raw_um)`) separately.
+
+## D-013H — M06 Reference Track Policy (2026-11-30)
+- Status: APPROVED BY RESEARCHER
+- Decision: `RF03` original AED and `RF04` pretrained original DLM remain a separate Reference Track and do not block M06. Historical `AEDwidth` and `DLMwidth` are clean-input historical references only; do not fabricate their predictions under corrupted input conditions.
+
+## D-013I — M06 Stop Gate (2026-11-30)
+- Status: APPROVED BY RESEARCHER
+- Decision: Restrict M06 to comparative robustness evaluation. Do not execute additional HPO, robustness augmentation training, `HY01–HY05` development, Protocol B outer evaluation, five-fold sensitivity evaluation, LOSO, or original AED/DLM reproduction. Stop after M06 and await researcher review before M07.

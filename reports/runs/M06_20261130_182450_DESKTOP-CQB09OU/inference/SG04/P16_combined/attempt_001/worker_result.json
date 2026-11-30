@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "model_id": "SG04",
+  "condition_id": "P16_combined",
+  "condition_sha256": "ABAE17E497857AC180C36F913B86CC7565759565F0A9ACCEEB4A33BAB8AA7FFD",
+  "artifact_sha256": "0F421C9D7B4ACBB968996763C63B7E3E501B635E4D4C9C9E16FF4FCC91FD1A8E",
+  "state_fingerprint": "0F421C9D7B4ACBB968996763C63B7E3E501B635E4D4C9C9E16FF4FCC91FD1A8E",
+  "execution_mode": "WARM_IMMUTABLE_REUSE",
+  "load_sec": 5.7529,
+  "context_sec": 0.0,
+  "predict_sec": 0.7738,
+  "device": "cpu (native Windows TF)",
+  "peak_cuda_alloc_mb": null,
+  "peak_cuda_res_mb": null
+}

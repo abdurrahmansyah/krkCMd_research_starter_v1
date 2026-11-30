@@ -1,0 +1,9 @@
+{
+  "hostname": "DESKTOP-CQB09OU",
+  "os": "Windows-10-10.0.26100-SP0",
+  "cpu_logical": 20,
+  "ram_total_gib": 127.92,
+  "ram_available_gib": 116.49,
+  "disk_free_gib": 1702.25,
+  "gpu_nvidia_smi": "Quadro RTX 6000, 24576 MiB, 23240 MiB, 621.24"
+}

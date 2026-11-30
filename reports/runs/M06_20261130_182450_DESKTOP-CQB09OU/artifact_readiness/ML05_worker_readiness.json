@@ -1,0 +1,48 @@
+{
+  "model_id": "ML05",
+  "source_run": "M05C",
+  "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M05C_20261130_113526_DESKTOP-CQB09OU\\refit\\artifacts\\ML05_m05c_final.pkl",
+  "artifact_exists": true,
+  "artifact_size_bytes": 1683196,
+  "artifact_sha256": "1B3B3F4862463652DC159D2F3B9F1B10F7C3C9C1653EEECAE5EA7A0D72B3E0D5",
+  "state_fingerprint": "1B3B3F4862463652DC159D2F3B9F1B10F7C3C9C1653EEECAE5EA7A0D72B3E0D5",
+  "synthetic_ok": true,
+  "synthetic_shape": [
+    16
+  ],
+  "load_sec": 1.5103,
+  "context_sec": 0.0,
+  "clean_predict_sec": 0.0082,
+  "device": "cpu",
+  "peak_cuda_alloc_mb": null,
+  "peak_cuda_res_mb": null,
+  "effective_params": {
+    "boosting_type": "gbdt",
+    "class_weight": "None",
+    "colsample_bytree": "1.0",
+    "importance_type": "split",
+    "learning_rate": "0.02273554961343805",
+    "max_depth": "-1",
+    "min_child_samples": "40",
+    "min_child_weight": "0.001",
+    "min_split_gain": "0.0",
+    "n_estimators": "300",
+    "n_jobs": "16",
+    "num_leaves": "63",
+    "objective": "None",
+    "random_state": "42",
+    "reg_alpha": "0.0",
+    "reg_lambda": "0.0",
+    "subsample": "0.8",
+    "subsample_for_bin": "200000",
+    "subsample_freq": "1",
+    "device": "cpu",
+    "verbose": "-1",
+    "estimator_class": "LGBMRegressor"
+  },
+  "preprocessing_state": {},
+  "target_transform": {
+    "type": "identity_micrometers"
+  },
+  "readiness_status": "READY_EXACT_RELOAD"
+}

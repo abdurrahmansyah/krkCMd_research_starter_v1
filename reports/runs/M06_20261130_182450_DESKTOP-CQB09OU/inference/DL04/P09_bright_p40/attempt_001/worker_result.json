@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "model_id": "DL04",
+  "condition_id": "P09_bright_p40",
+  "condition_sha256": "ED7902B843D8B67DE03E07DADA4735AA4DE650A8975BA8B41664ECA674CB44AE",
+  "artifact_sha256": "E6FEDAB6087CC528958361CE4053674CB86F2464386057337CE5AC1499F5EB9C",
+  "state_fingerprint": "E6FEDAB6087CC528958361CE4053674CB86F2464386057337CE5AC1499F5EB9C",
+  "execution_mode": "WARM_IMMUTABLE_REUSE",
+  "load_sec": 0.0077,
+  "context_sec": 0.0378,
+  "predict_sec": 0.4239,
+  "device": "cpu (faiss-cpu)",
+  "peak_cuda_alloc_mb": 0.0,
+  "peak_cuda_res_mb": 0.0
+}

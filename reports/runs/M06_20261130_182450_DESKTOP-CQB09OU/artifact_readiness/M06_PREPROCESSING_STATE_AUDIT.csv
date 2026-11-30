@@ -1,0 +1,15 @@
+model_id,target_transform,pipeline_steps,type,x_mean_shape,candidate_rows
+RF01,"{""type"": ""identity_micrometers""}",,,,
+RF02,"{""type"": ""identity_micrometers""}","['StandardScaler', 'LinearRegression']",,,
+ML01,"{""type"": ""identity_micrometers""}",,,,
+ML02,"{""type"": ""identity_micrometers""}",,,,
+ML04,"{""type"": ""identity_micrometers""}",,,,
+ML05,"{""type"": ""identity_micrometers""}",,,,
+ML06,"{""type"": ""identity_micrometers""}",,,,
+SG06,"{""type"": ""identity_micrometers""}",,,,
+DL03,"{""type"": ""identity_micrometers""}",,,,
+DL05,"{""type"": ""zscore_unscale"", ""y_mean"": 145.21913655105382, ""y_std"": 141.96874741554453}",,train_only_zscore,"[1, 501]",
+DL04,"{""type"": ""zscore_unscale"", ""y_mean"": 145.21913655105382, ""y_std"": 141.96874741554453}",,train_only_zscore,,9774.0
+SG04,"{""type"": ""identity_micrometers""}",,,,
+FM03,"{""type"": ""identity_micrometers""}",,,,
+FM04,"{""type"": ""identity_micrometers""}",,,,

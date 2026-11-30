@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "model_id": "ML06",
+  "condition_id": "P14_impulse_002",
+  "condition_sha256": "89750E653590532F1869F47BA823AB0C96C3DC22A9F24FB68BDF4F3495F8A765",
+  "artifact_sha256": "C2C27A0CA00A00DE4D3328589DEC0FFAEF2E6314B9E4FB0FAEB0CEA96E351B7E",
+  "state_fingerprint": "C2C27A0CA00A00DE4D3328589DEC0FFAEF2E6314B9E4FB0FAEB0CEA96E351B7E",
+  "execution_mode": "WARM_IMMUTABLE_REUSE",
+  "load_sec": 0.6093,
+  "context_sec": 0.0,
+  "predict_sec": 0.0081,
+  "device": "cpu",
+  "peak_cuda_alloc_mb": null,
+  "peak_cuda_res_mb": null
+}

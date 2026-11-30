@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "model_id": "DL05",
+  "condition_id": "P01_bright_m20",
+  "condition_sha256": "87A488989537D36A12AC03BE89A1C838B7A605BB87B63FE9F01F355CC1308F48",
+  "artifact_sha256": "3C9A48A85837C80BB773A7EE1CFD1D33E854A4B721FE8A3294E1CC63C75183F9",
+  "state_fingerprint": "3C9A48A85837C80BB773A7EE1CFD1D33E854A4B721FE8A3294E1CC63C75183F9",
+  "execution_mode": "WARM_IMMUTABLE_REUSE",
+  "load_sec": 0.1536,
+  "context_sec": 0.0,
+  "predict_sec": 0.1085,
+  "device": "cuda:0",
+  "peak_cuda_alloc_mb": 11.418,
+  "peak_cuda_res_mb": 24.0
+}

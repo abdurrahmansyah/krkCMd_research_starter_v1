@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "model_id": "RF02",
+  "condition_id": "P11_gamma_07",
+  "condition_sha256": "04E267DA8B4585DE9E73B3BEC4117158E8F4E0D2A203F1A439A2E1CB5F34E2C7",
+  "artifact_sha256": "DF545764E0F1ECE4B374EA4CB9F2D17A48D965B05E9E81E77B9E8ECB54BEE1A8",
+  "state_fingerprint": "DF545764E0F1ECE4B374EA4CB9F2D17A48D965B05E9E81E77B9E8ECB54BEE1A8",
+  "execution_mode": "WARM_IMMUTABLE_REUSE",
+  "load_sec": 1.471,
+  "context_sec": 0.0,
+  "predict_sec": 0.004,
+  "device": "cpu",
+  "peak_cuda_alloc_mb": null,
+  "peak_cuda_res_mb": null
+}

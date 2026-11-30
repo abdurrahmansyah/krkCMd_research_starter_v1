@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "model_id": "ML02",
+  "condition_id": "P12_gamma_15",
+  "condition_sha256": "A2C31175C486E18EF95E89F26945B9BEBB43F1DCDE5B6BEECC14C480392F30B7",
+  "artifact_sha256": "99DC5BC8D99546A9E60A56DDCDB65D2DE25B1257736DC2ACDA7A8DD51182C079",
+  "state_fingerprint": "99DC5BC8D99546A9E60A56DDCDB65D2DE25B1257736DC2ACDA7A8DD51182C079",
+  "execution_mode": "WARM_IMMUTABLE_REUSE",
+  "load_sec": 1.73,
+  "context_sec": 0.0,
+  "predict_sec": 0.0808,
+  "device": "cpu",
+  "peak_cuda_alloc_mb": null,
+  "peak_cuda_res_mb": null
+}

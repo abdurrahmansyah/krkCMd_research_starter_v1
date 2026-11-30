@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "model_id": "RF01",
+  "condition_id": "P01_bright_m20",
+  "condition_sha256": "87A488989537D36A12AC03BE89A1C838B7A605BB87B63FE9F01F355CC1308F48",
+  "artifact_sha256": "0C2B3889E12B05B40C31A4C819AC7B286F0B120F61E07F2A1B86AAFDC206ED26",
+  "state_fingerprint": "0C2B3889E12B05B40C31A4C819AC7B286F0B120F61E07F2A1B86AAFDC206ED26",
+  "execution_mode": "WARM_IMMUTABLE_REUSE",
+  "load_sec": 1.403,
+  "context_sec": 0.0,
+  "predict_sec": 0.0001,
+  "device": "cpu",
+  "peak_cuda_alloc_mb": null,
+  "peak_cuda_res_mb": null
+}

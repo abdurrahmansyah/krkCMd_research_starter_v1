@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "model_id": "DL04",
+  "condition_id": "P12_gamma_15",
+  "condition_sha256": "A2C31175C486E18EF95E89F26945B9BEBB43F1DCDE5B6BEECC14C480392F30B7",
+  "artifact_sha256": "E6FEDAB6087CC528958361CE4053674CB86F2464386057337CE5AC1499F5EB9C",
+  "state_fingerprint": "E6FEDAB6087CC528958361CE4053674CB86F2464386057337CE5AC1499F5EB9C",
+  "execution_mode": "WARM_IMMUTABLE_REUSE",
+  "load_sec": 0.0077,
+  "context_sec": 0.0378,
+  "predict_sec": 0.4236,
+  "device": "cpu (faiss-cpu)",
+  "peak_cuda_alloc_mb": 0.0,
+  "peak_cuda_res_mb": 0.0
+}

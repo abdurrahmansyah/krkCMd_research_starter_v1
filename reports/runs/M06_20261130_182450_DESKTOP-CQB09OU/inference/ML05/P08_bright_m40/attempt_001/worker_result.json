@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "model_id": "ML05",
+  "condition_id": "P08_bright_m40",
+  "condition_sha256": "23B7055988EA4D938D08CEF8635F86F7BA540615737D466F3E314FF7C46C41FF",
+  "artifact_sha256": "1B3B3F4862463652DC159D2F3B9F1B10F7C3C9C1653EEECAE5EA7A0D72B3E0D5",
+  "state_fingerprint": "1B3B3F4862463652DC159D2F3B9F1B10F7C3C9C1653EEECAE5EA7A0D72B3E0D5",
+  "execution_mode": "WARM_IMMUTABLE_REUSE",
+  "load_sec": 1.4588,
+  "context_sec": 0.0,
+  "predict_sec": 0.0081,
+  "device": "cpu",
+  "peak_cuda_alloc_mb": null,
+  "peak_cuda_res_mb": null
+}

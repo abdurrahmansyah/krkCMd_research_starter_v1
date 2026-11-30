@@ -1,0 +1,33 @@
+model_id,name,family,m06_scope,source_run,env
+ML01,Extra Trees,classical_boosting,FULL_SWEEP,M05C,baseline
+ML02,Random Forest,classical_boosting,FULL_SWEEP,M05C,baseline
+ML03,HistGradientBoosting,classical_boosting,DEFERRED_M04B,M04A,baseline
+ML04,XGBoost,classical_boosting,FULL_SWEEP,M05C,boost
+ML05,LightGBM,classical_boosting,FULL_SWEEP,M05C,boost
+ML06,CatBoost,classical_boosting,FULL_SWEEP,M05C,boost
+ML07,SVR RBF,classical_boosting,DEFERRED_M04B,M04A,baseline
+DL01,MLP,tabular_deep_learning,DEFERRED_M04B,M04A,baseline
+DL02,FT-Transformer,tabular_deep_learning,FULL_SWEEP,M05C,deep
+DL03,RealMLP,tabular_deep_learning,FULL_SWEEP,M05C,deep
+DL04,TabR,tabular_deep_learning,FULL_SWEEP,M04A,tabr
+DL05,TabM,tabular_deep_learning,FULL_SWEEP,M04A,deep
+FM01,TabPFN-3.5,tabular_foundation_models,BLOCKED_LICENSE,NONE,foundation
+FM02,TabPFN-3.5-Fast,tabular_foundation_models,BLOCKED_LICENSE,NONE,foundation
+FM03,TabICLv2,tabular_foundation_models,FULL_SWEEP,M05C,foundation
+FM04,TabDPT,tabular_foundation_models,TARGETED_SWEEP,M04B,foundation
+SG01,Vanilla 1D-CNN,spatial_signal_regression,DEFERRED_M04B,M04A,deep
+SG02,ResNet-1D,spatial_signal_regression,DEFERRED_M04B,M04B,signal_tf
+SG03,InceptionTime Regression,spatial_signal_regression,DEFERRED_M04B,M04B,signal_tf
+SG04,LITETime Regression,spatial_signal_regression,FULL_SWEEP,M04A,signal_tf
+SG05,ROCKET Regression,spatial_signal_regression,DEFERRED_M04B,M04A,signal_cpu
+SG06,MultiROCKET-HYDRA Regression,spatial_signal_regression,FULL_SWEEP,M05C,signal_hydra
+HY01,SNV + CatBoost,custom_hybrid_approaches,DESIGN_REQUIRED,NONE,boost
+HY02,Derivative + Extra Trees,custom_hybrid_approaches,DESIGN_REQUIRED,NONE,baseline
+HY03,Dual-stream multiscale CNN,custom_hybrid_approaches,DESIGN_REQUIRED,NONE,deep
+HY04,CNN + CatBoost,custom_hybrid_approaches,DESIGN_REQUIRED,NONE,deep
+HY05,Robust stacking ensemble,custom_hybrid_approaches,DESIGN_REQUIRED,NONE,baseline
+RF01,Dummy Mean,reference_benchmarks,FULL_SWEEP,M05C,baseline
+RF02,Linear Regression,reference_benchmarks,FULL_SWEEP,M05C,baseline
+RF03,AED original,reference_benchmarks,REFERENCE_PENDING_IMPL,HISTORICAL_CLEAN,baseline
+RF04,DLM pretrained,reference_benchmarks,REFERENCE_PENDING_IMPL,HISTORICAL_CLEAN,deep
+RF05,DLM retrained,reference_benchmarks,FULL_SWEEP,M05C,deep

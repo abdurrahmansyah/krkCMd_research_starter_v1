@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "model_id": "SG04",
+  "condition_id": "P05_gnoise_5",
+  "condition_sha256": "E44C0C618D73FB0984F14CC8D00CA44FDE8799F7418A4219F1953D912DBAF15B",
+  "artifact_sha256": "0F421C9D7B4ACBB968996763C63B7E3E501B635E4D4C9C9E16FF4FCC91FD1A8E",
+  "state_fingerprint": "0F421C9D7B4ACBB968996763C63B7E3E501B635E4D4C9C9E16FF4FCC91FD1A8E",
+  "execution_mode": "WARM_IMMUTABLE_REUSE",
+  "load_sec": 5.7529,
+  "context_sec": 0.0,
+  "predict_sec": 0.7887,
+  "device": "cpu (native Windows TF)",
+  "peak_cuda_alloc_mb": null,
+  "peak_cuda_res_mb": null
+}

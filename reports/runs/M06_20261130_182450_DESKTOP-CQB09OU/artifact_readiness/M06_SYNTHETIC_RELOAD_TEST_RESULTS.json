@@ -1,0 +1,86 @@
+{
+  "RF01": {
+    "synthetic_ok": true,
+    "synthetic_shape": [
+      16
+    ]
+  },
+  "RF02": {
+    "synthetic_ok": true,
+    "synthetic_shape": [
+      16
+    ]
+  },
+  "ML01": {
+    "synthetic_ok": true,
+    "synthetic_shape": [
+      16
+    ]
+  },
+  "ML02": {
+    "synthetic_ok": true,
+    "synthetic_shape": [
+      16
+    ]
+  },
+  "ML04": {
+    "synthetic_ok": true,
+    "synthetic_shape": [
+      16
+    ]
+  },
+  "ML05": {
+    "synthetic_ok": true,
+    "synthetic_shape": [
+      16
+    ]
+  },
+  "ML06": {
+    "synthetic_ok": true,
+    "synthetic_shape": [
+      16
+    ]
+  },
+  "SG06": {
+    "synthetic_ok": true,
+    "synthetic_shape": [
+      16
+    ]
+  },
+  "DL03": {
+    "synthetic_ok": true,
+    "synthetic_shape": [
+      16
+    ]
+  },
+  "DL05": {
+    "synthetic_ok": true,
+    "synthetic_shape": [
+      16
+    ]
+  },
+  "DL04": {
+    "synthetic_ok": true,
+    "synthetic_shape": [
+      16
+    ]
+  },
+  "SG04": {
+    "synthetic_ok": true,
+    "synthetic_shape": [
+      16
+    ]
+  },
+  "FM03": {
+    "synthetic_ok": true,
+    "synthetic_shape": [
+      16
+    ]
+  },
+  "FM04": {
+    "synthetic_ok": true,
+    "synthetic_shape": [
+      16
+    ]
+  }
+}

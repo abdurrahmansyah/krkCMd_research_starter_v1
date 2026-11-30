@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "model_id": "ML06",
+  "condition_id": "P01_bright_m20",
+  "condition_sha256": "87A488989537D36A12AC03BE89A1C838B7A605BB87B63FE9F01F355CC1308F48",
+  "artifact_sha256": "C2C27A0CA00A00DE4D3328589DEC0FFAEF2E6314B9E4FB0FAEB0CEA96E351B7E",
+  "state_fingerprint": "C2C27A0CA00A00DE4D3328589DEC0FFAEF2E6314B9E4FB0FAEB0CEA96E351B7E",
+  "execution_mode": "WARM_IMMUTABLE_REUSE",
+  "load_sec": 0.6093,
+  "context_sec": 0.0,
+  "predict_sec": 0.0109,
+  "device": "cpu",
+  "peak_cuda_alloc_mb": null,
+  "peak_cuda_res_mb": null
+}

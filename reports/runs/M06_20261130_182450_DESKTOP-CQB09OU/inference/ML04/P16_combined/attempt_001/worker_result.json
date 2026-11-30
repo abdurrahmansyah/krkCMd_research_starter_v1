@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "model_id": "ML04",
+  "condition_id": "P16_combined",
+  "condition_sha256": "ABAE17E497857AC180C36F913B86CC7565759565F0A9ACCEEB4A33BAB8AA7FFD",
+  "artifact_sha256": "AC3CC09A71D06D1923B159D7190875A00863B90E4DCF526AA1A33FD842F26436",
+  "state_fingerprint": "AC3CC09A71D06D1923B159D7190875A00863B90E4DCF526AA1A33FD842F26436",
+  "execution_mode": "WARM_IMMUTABLE_REUSE",
+  "load_sec": 1.6369,
+  "context_sec": 0.0,
+  "predict_sec": 0.0053,
+  "device": "cpu",
+  "peak_cuda_alloc_mb": null,
+  "peak_cuda_res_mb": null
+}

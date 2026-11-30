@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "model_id": "SG04",
+  "condition_id": "P01_bright_m20",
+  "condition_sha256": "87A488989537D36A12AC03BE89A1C838B7A605BB87B63FE9F01F355CC1308F48",
+  "artifact_sha256": "0F421C9D7B4ACBB968996763C63B7E3E501B635E4D4C9C9E16FF4FCC91FD1A8E",
+  "state_fingerprint": "0F421C9D7B4ACBB968996763C63B7E3E501B635E4D4C9C9E16FF4FCC91FD1A8E",
+  "execution_mode": "WARM_IMMUTABLE_REUSE",
+  "load_sec": 5.7529,
+  "context_sec": 0.0,
+  "predict_sec": 1.1851,
+  "device": "cpu (native Windows TF)",
+  "peak_cuda_alloc_mb": null,
+  "peak_cuda_res_mb": null
+}

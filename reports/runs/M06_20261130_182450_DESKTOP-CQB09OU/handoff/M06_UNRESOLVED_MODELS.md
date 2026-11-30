@@ -1,0 +1,5 @@
+# M06 Unresolved Models & Exact Recovery Proposals
+
+1. **`DL02` FT-Transformer (`BLOCKED_ARTIFACT_MISSING`):** M05C final refit persisted `DL02_m05c_final_meta.json` (496 B) without `.pt` `state_dict` weights. **Proposal:** Authorize 1 exact deterministic M05C refit (`DL02_t00_scientific_v1_r2`, `seed=42`, `best_epoch=17`) persisting `.pt` weights + scalers.
+2. **`RF05` DLM Retrained (`BLOCKED_ARTIFACT_MISSING`):** M05C final refit persisted `RF05_m05c_final_meta.json` (341 B) without `.pt` `state_dict` weights. **Proposal:** Authorize 1 exact deterministic M05C refit (`RF05_fixed_scientific_v1`, `seed=42`, `best_epoch=2`) persisting `.pt` weights.
+3. **`FM04` TabDPT (`BLOCKED_CLEAN_PARITY`):** Clean-validation rerun matched aggregate MAE (`23.89` vs `23.90 µm`) but exhibited `51.74 µm` max per-row drift (`mean_abs_diff=4.75 µm`, `3042/3060` outside `0.01 µm`) due to non-deterministic retrieval/PCA/CUDA execution. **Proposal:** Investigate `TabDPTRegressor` deterministic seeding or authorize statistical multi-seed evaluation.

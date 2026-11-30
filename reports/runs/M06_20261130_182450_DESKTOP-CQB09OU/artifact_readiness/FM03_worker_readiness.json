@@ -1,0 +1,45 @@
+{
+  "model_id": "FM03",
+  "source_run": "M05C",
+  "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M05C_20261130_113526_DESKTOP-CQB09OU\\refit\\artifacts\\FM03_m05c_context_meta.json",
+  "artifact_exists": true,
+  "artifact_size_bytes": 219,
+  "artifact_sha256": "5A6260974463ABC4085B8F6958CE39095F9DCA727E446DC3FD04B43BDBECF6FD",
+  "state_fingerprint": "3D7D51288F4BE32B8974B3F75412FC182FF6FD45DF5FAE58199299D5CB819174",
+  "synthetic_ok": true,
+  "synthetic_shape": [
+    16
+  ],
+  "load_sec": 0.0,
+  "context_sec": 6.4556,
+  "clean_predict_sec": 72.6279,
+  "device": "cuda:0 (offload=cpu)",
+  "peak_cuda_alloc_mb": 12135.227,
+  "peak_cuda_res_mb": 18472.0,
+  "effective_params": {
+    "allow_auto_download": "True",
+    "batch_size": "1",
+    "checkpoint_version": "tabicl-regressor-v2-20260212.ckpt",
+    "device": "None",
+    "disk_offload_dir": "None",
+    "feat_shuffle_method": "latin",
+    "inference_config": "None",
+    "kv_cache": "False",
+    "model_path": "None",
+    "n_estimators": "16",
+    "n_jobs": "None",
+    "norm_methods": "None",
+    "offload_mode": "cpu",
+    "outlier_threshold": "4.0",
+    "random_state": "42",
+    "use_amp": "auto",
+    "use_fa3": "False",
+    "verbose": "False",
+    "context_rows": 12216
+  },
+  "preprocessing_state": {},
+  "target_transform": {
+    "type": "identity_micrometers"
+  },
+  "readiness_status": "READY_EXACT_CONTEXT_RECONSTRUCTION"
+}

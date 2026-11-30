@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "model_id": "DL03",
+  "condition_id": "P05_gnoise_5",
+  "condition_sha256": "E44C0C618D73FB0984F14CC8D00CA44FDE8799F7418A4219F1953D912DBAF15B",
+  "artifact_sha256": "6B7E9F05908CD98B3B0F8A1214231CC821B912A098121967FAD7E8E0E14CB07E",
+  "state_fingerprint": "6B7E9F05908CD98B3B0F8A1214231CC821B912A098121967FAD7E8E0E14CB07E",
+  "execution_mode": "WARM_IMMUTABLE_REUSE",
+  "load_sec": 5.6765,
+  "context_sec": 0.0,
+  "predict_sec": 0.0428,
+  "device": "cuda:0",
+  "peak_cuda_alloc_mb": 104.899,
+  "peak_cuda_res_mb": 108.0
+}

@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "model_id": "SG06",
+  "condition_id": "P16_combined",
+  "condition_sha256": "ABAE17E497857AC180C36F913B86CC7565759565F0A9ACCEEB4A33BAB8AA7FFD",
+  "artifact_sha256": "63FCA398B2953A14DBFBF335FF96DECFE2F180299604FA61FE3B06E11F096F34",
+  "state_fingerprint": "63FCA398B2953A14DBFBF335FF96DECFE2F180299604FA61FE3B06E11F096F34",
+  "execution_mode": "WARM_IMMUTABLE_REUSE",
+  "load_sec": 4.0521,
+  "context_sec": 0.0,
+  "predict_sec": 13.1606,
+  "device": "cpu",
+  "peak_cuda_alloc_mb": 0.0,
+  "peak_cuda_res_mb": 0.0
+}

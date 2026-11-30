@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "model_id": "SG06",
+  "condition_id": "P07_gsmooth_1",
+  "condition_sha256": "E19D78C09BC48C1887C3A9C14A0A6BDBDE12A46207BD6B434FDB2C86DBA574BF",
+  "artifact_sha256": "63FCA398B2953A14DBFBF335FF96DECFE2F180299604FA61FE3B06E11F096F34",
+  "state_fingerprint": "63FCA398B2953A14DBFBF335FF96DECFE2F180299604FA61FE3B06E11F096F34",
+  "execution_mode": "WARM_IMMUTABLE_REUSE",
+  "load_sec": 4.0521,
+  "context_sec": 0.0,
+  "predict_sec": 11.59,
+  "device": "cpu",
+  "peak_cuda_alloc_mb": 0.0,
+  "peak_cuda_res_mb": 0.0
+}

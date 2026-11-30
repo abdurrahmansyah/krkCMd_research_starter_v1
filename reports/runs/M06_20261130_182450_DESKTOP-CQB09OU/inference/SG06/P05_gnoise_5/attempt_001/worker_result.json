@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "model_id": "SG06",
+  "condition_id": "P05_gnoise_5",
+  "condition_sha256": "E44C0C618D73FB0984F14CC8D00CA44FDE8799F7418A4219F1953D912DBAF15B",
+  "artifact_sha256": "63FCA398B2953A14DBFBF335FF96DECFE2F180299604FA61FE3B06E11F096F34",
+  "state_fingerprint": "63FCA398B2953A14DBFBF335FF96DECFE2F180299604FA61FE3B06E11F096F34",
+  "execution_mode": "WARM_IMMUTABLE_REUSE",
+  "load_sec": 4.0521,
+  "context_sec": 0.0,
+  "predict_sec": 13.1224,
+  "device": "cpu",
+  "peak_cuda_alloc_mb": 0.0,
+  "peak_cuda_res_mb": 0.0
+}

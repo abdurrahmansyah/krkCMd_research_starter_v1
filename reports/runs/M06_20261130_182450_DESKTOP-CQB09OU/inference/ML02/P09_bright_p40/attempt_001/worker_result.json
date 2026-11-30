@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "model_id": "ML02",
+  "condition_id": "P09_bright_p40",
+  "condition_sha256": "ED7902B843D8B67DE03E07DADA4735AA4DE650A8975BA8B41664ECA674CB44AE",
+  "artifact_sha256": "99DC5BC8D99546A9E60A56DDCDB65D2DE25B1257736DC2ACDA7A8DD51182C079",
+  "state_fingerprint": "99DC5BC8D99546A9E60A56DDCDB65D2DE25B1257736DC2ACDA7A8DD51182C079",
+  "execution_mode": "WARM_IMMUTABLE_REUSE",
+  "load_sec": 1.73,
+  "context_sec": 0.0,
+  "predict_sec": 0.0685,
+  "device": "cpu",
+  "peak_cuda_alloc_mb": null,
+  "peak_cuda_res_mb": null
+}

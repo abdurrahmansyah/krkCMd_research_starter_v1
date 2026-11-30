@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "model_id": "ML02",
+  "condition_id": "P03_contrast_08",
+  "condition_sha256": "F7D5099FC2C16C266311ABB100B3756B2F8112E963BFA95072E65DCEF125D4F5",
+  "artifact_sha256": "99DC5BC8D99546A9E60A56DDCDB65D2DE25B1257736DC2ACDA7A8DD51182C079",
+  "state_fingerprint": "99DC5BC8D99546A9E60A56DDCDB65D2DE25B1257736DC2ACDA7A8DD51182C079",
+  "execution_mode": "WARM_IMMUTABLE_REUSE",
+  "load_sec": 1.73,
+  "context_sec": 0.0,
+  "predict_sec": 0.0582,
+  "device": "cpu",
+  "peak_cuda_alloc_mb": null,
+  "peak_cuda_res_mb": null
+}

@@ -1,0 +1,36 @@
+{
+  "model_id": "RF02",
+  "source_run": "M05C",
+  "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M05C_20261130_113526_DESKTOP-CQB09OU\\refit\\artifacts\\RF02_m05c_final.pkl",
+  "artifact_exists": true,
+  "artifact_size_bytes": 16889,
+  "artifact_sha256": "DF545764E0F1ECE4B374EA4CB9F2D17A48D965B05E9E81E77B9E8ECB54BEE1A8",
+  "state_fingerprint": "DF545764E0F1ECE4B374EA4CB9F2D17A48D965B05E9E81E77B9E8ECB54BEE1A8",
+  "synthetic_ok": true,
+  "synthetic_shape": [
+    16
+  ],
+  "load_sec": 1.5539,
+  "context_sec": 0.0,
+  "clean_predict_sec": 0.0041,
+  "device": "cpu",
+  "peak_cuda_alloc_mb": null,
+  "peak_cuda_res_mb": null,
+  "effective_params": {
+    "memory": "None",
+    "steps": "[('standardscaler', StandardScaler()), ('linearregression', LinearRegression())]",
+    "transform_input": "None",
+    "verbose": "False",
+    "estimator_class": "Pipeline"
+  },
+  "preprocessing_state": {
+    "pipeline_steps": [
+      "StandardScaler",
+      "LinearRegression"
+    ]
+  },
+  "target_transform": {
+    "type": "identity_micrometers"
+  },
+  "readiness_status": "READY_EXACT_RELOAD"
+}

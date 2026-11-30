@@ -1,0 +1,18 @@
+{
+  "validation_rows": 3060,
+  "gridline_groups": 510,
+  "image_groups": 35,
+  "series_counts": {
+    "CMd_0.23_20mths": 798,
+    "CMd_0.23_2mths": 720,
+    "CMd_0.28_20mths": 390,
+    "CMd_0.28_2mths": 1152
+  },
+  "zero_width_rows": 796,
+  "positive_width_rows": 2264,
+  "test_rows_exposed": 0,
+  "val_source_row_id_sha256": "0E1B83E59F548CEF755EA8340D595C60362016C6949DD4284389AA2E31470DF5",
+  "val_y_true_sha256": "42302CC5608A154C254121F395982282451871D42212A67C626E13FECAE28F96",
+  "train_context_rows": 12216,
+  "dl04_inner_train_rows": 9774
+}

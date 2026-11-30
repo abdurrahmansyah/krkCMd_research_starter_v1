@@ -173,3 +173,19 @@ Append-only log. Do not rewrite old results.
   - #1 `FM03` TabICLv2 (`n_estimators=16`): `14.3711` (`RMSE=29.1121`, `CCC=0.9795`)
   - #2 `ML01` Extra Trees: `14.4145`; #3 `ML02` Random Forest: `14.5027`; #4 `ML05` LightGBM: `14.6393`; #5 `ML04` XGBoost: `14.7391`; #6 `ML06` CatBoost: `15.0955`; #7 `DL03` RealMLP: `15.9708` (`-0.6891` vs M04B).
 - Next: Stop after M05C scientific closure and await researcher review of `for_review/result_run_14_M05C.md` and `M05C_review_package.zip` before M06 or Protocol B/C.
+
+## EXP-012 — Milestone M06: Comparative Robustness Benchmark, Frozen Model Inference & Reliability Analysis
+- Date: 2026-11-30
+- Run ID: `M06_20261130_182450_DESKTOP-CQB09OU`
+- Status: PARTIAL_COMPLETE (13 / 15 full-sweep models READY & COMPLETE across all 16 perturbations + CLEAN = 221 pairs / 676,260 prediction rows, 0 failed conditions; DL02 & RF05 BLOCKED_ARTIFACT_MISSING; FM04 TabDPT BLOCKED_CLEAN_PARITY; zero test-partition exposure; zero `.venv*` modifications)
+- Approved Governance: `D-009A–J`, `D-010A–E`, `D-011A–J`, `D-012A–F`, `D-013A–I` (`docs/DECISIONS.md`).
+- M05C Corrective Preflight: Snapshotted all 48 repo Python files (`src/`, `scripts/`, `tests/`); reconciled all 16 active model configurations (`semantic_config_sha256` 16/16 exact match, confirming the 6 M05C hash discrepancies were raw JSON formatting differences).
+- Comparative Robustness Leaderboard (`n=3,060` Protocol A validation, Raw Mean Corrupted MAE µm across 16 conditions):
+  - #1 `DL04` TabR (M04A): `36.9227` (clean `23.9516`, `+54.16%`, worst `112.3780` on `P10_contrast_06`)
+  - #2 `ML05` LightGBM: `39.4564` (clean `14.6393`, `+169.52%`)
+  - #3 `ML02` Random Forest: `39.5207` (clean `14.5027`, `+172.51%`)
+  - #4 `ML04` XGBoost: `39.7357` (clean `14.7391`, `+169.59%`)
+  - #5 `ML01` Extra Trees: `39.7533` (clean `14.4145`, `+175.79%`)
+  - #6 `DL05` TabM (M04A): `40.3153`; #7 `ML06` CatBoost: `41.2856`; #8 `FM03` TabICLv2: `41.8008`; #9 `DL03` RealMLP: `41.8481`; #10 `SG04` LITETime: `55.0452`; #11 `SG06` MultiROCKET-HYDRA: `55.9962`; #12 `RF02` Linear Regression: `70.8386`; #13 `RF01` Dummy Mean: `120.2711` (`0.0%` deg).
+- Verification: Independent MAE/RMSE recomputation `max_diff=0.0` across all 221 pairs; `04_M06_comparative_robustness_analysis.ipynb` executed & exported to HTML (`exit=0`).
+- Next: Stop after M06 and await researcher review of `for_review/result_run_15_M06.md`, `M06_review_package.zip`, and `M06_prediction_evidence.zip` before M07, recovery refits (`DL02`/`RF05`), or Protocol B/C.

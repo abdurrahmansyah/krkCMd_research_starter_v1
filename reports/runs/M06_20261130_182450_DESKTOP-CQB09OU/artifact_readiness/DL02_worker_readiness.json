@@ -1,0 +1,10 @@
+{
+  "model_id": "DL02",
+  "source_run": "M05C",
+  "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M05C_20261130_113526_DESKTOP-CQB09OU\\refit\\artifacts\\DL02_m05c_final_meta.json",
+  "artifact_exists": true,
+  "artifact_size_bytes": 496,
+  "artifact_sha256": "A41D0DFC3E9BFC85F78DF5AC1B231CB8F1F01CF8632CA199781AC711D210BDE8",
+  "readiness_status": "BLOCKED_ARTIFACT_MISSING",
+  "reason": "Only metadata JSON (DL02_m05c_final_meta.json, 496 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+}

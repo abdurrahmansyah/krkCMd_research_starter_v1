@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "model_id": "DL04",
+  "condition_id": "P16_combined",
+  "condition_sha256": "ABAE17E497857AC180C36F913B86CC7565759565F0A9ACCEEB4A33BAB8AA7FFD",
+  "artifact_sha256": "E6FEDAB6087CC528958361CE4053674CB86F2464386057337CE5AC1499F5EB9C",
+  "state_fingerprint": "E6FEDAB6087CC528958361CE4053674CB86F2464386057337CE5AC1499F5EB9C",
+  "execution_mode": "WARM_IMMUTABLE_REUSE",
+  "load_sec": 0.0077,
+  "context_sec": 0.0378,
+  "predict_sec": 0.428,
+  "device": "cpu (faiss-cpu)",
+  "peak_cuda_alloc_mb": 0.0,
+  "peak_cuda_res_mb": 0.0
+}

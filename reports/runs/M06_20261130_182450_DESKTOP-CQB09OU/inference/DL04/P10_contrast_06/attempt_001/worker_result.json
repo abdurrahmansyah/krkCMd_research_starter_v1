@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "model_id": "DL04",
+  "condition_id": "P10_contrast_06",
+  "condition_sha256": "4BD2E122EA8CFD7A68C33AA78A9EB80FDAEB2965D1910698D4860B618E72EFFC",
+  "artifact_sha256": "E6FEDAB6087CC528958361CE4053674CB86F2464386057337CE5AC1499F5EB9C",
+  "state_fingerprint": "E6FEDAB6087CC528958361CE4053674CB86F2464386057337CE5AC1499F5EB9C",
+  "execution_mode": "WARM_IMMUTABLE_REUSE",
+  "load_sec": 0.0077,
+  "context_sec": 0.0378,
+  "predict_sec": 0.4269,
+  "device": "cpu (faiss-cpu)",
+  "peak_cuda_alloc_mb": 0.0,
+  "peak_cuda_res_mb": 0.0
+}

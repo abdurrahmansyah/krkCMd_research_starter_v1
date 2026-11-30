@@ -1,0 +1,52 @@
+model_id,condition_id,status,reason
+DL02,CLEAN,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (DL02_m05c_final_meta.json, 496 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+DL02,P01_bright_m20,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (DL02_m05c_final_meta.json, 496 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+DL02,P02_bright_p20,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (DL02_m05c_final_meta.json, 496 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+DL02,P03_contrast_08,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (DL02_m05c_final_meta.json, 496 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+DL02,P04_contrast_12,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (DL02_m05c_final_meta.json, 496 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+DL02,P05_gnoise_5,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (DL02_m05c_final_meta.json, 496 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+DL02,P06_gnoise_10,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (DL02_m05c_final_meta.json, 496 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+DL02,P07_gsmooth_1,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (DL02_m05c_final_meta.json, 496 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+DL02,P08_bright_m40,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (DL02_m05c_final_meta.json, 496 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+DL02,P09_bright_p40,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (DL02_m05c_final_meta.json, 496 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+DL02,P10_contrast_06,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (DL02_m05c_final_meta.json, 496 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+DL02,P11_gamma_07,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (DL02_m05c_final_meta.json, 496 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+DL02,P12_gamma_15,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (DL02_m05c_final_meta.json, 496 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+DL02,P13_illum_grad_20,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (DL02_m05c_final_meta.json, 496 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+DL02,P14_impulse_002,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (DL02_m05c_final_meta.json, 496 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+DL02,P15_downsample_4,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (DL02_m05c_final_meta.json, 496 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+DL02,P16_combined,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (DL02_m05c_final_meta.json, 496 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+RF05,CLEAN,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (RF05_m05c_final_meta.json, 341 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+RF05,P01_bright_m20,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (RF05_m05c_final_meta.json, 341 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+RF05,P02_bright_p20,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (RF05_m05c_final_meta.json, 341 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+RF05,P03_contrast_08,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (RF05_m05c_final_meta.json, 341 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+RF05,P04_contrast_12,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (RF05_m05c_final_meta.json, 341 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+RF05,P05_gnoise_5,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (RF05_m05c_final_meta.json, 341 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+RF05,P06_gnoise_10,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (RF05_m05c_final_meta.json, 341 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+RF05,P07_gsmooth_1,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (RF05_m05c_final_meta.json, 341 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+RF05,P08_bright_m40,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (RF05_m05c_final_meta.json, 341 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+RF05,P09_bright_p40,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (RF05_m05c_final_meta.json, 341 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+RF05,P10_contrast_06,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (RF05_m05c_final_meta.json, 341 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+RF05,P11_gamma_07,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (RF05_m05c_final_meta.json, 341 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+RF05,P12_gamma_15,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (RF05_m05c_final_meta.json, 341 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+RF05,P13_illum_grad_20,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (RF05_m05c_final_meta.json, 341 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+RF05,P14_impulse_002,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (RF05_m05c_final_meta.json, 341 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+RF05,P15_downsample_4,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (RF05_m05c_final_meta.json, 341 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+RF05,P16_combined,BLOCKED_ARTIFACT_MISSING,"Only metadata JSON (RF05_m05c_final_meta.json, 341 B) exists; fitted PyTorch state_dict weights were not persisted during M05C final refit."
+FM04,CLEAN,BLOCKED_CLEAN_PARITY,nan
+FM04,P01_bright_m20,BLOCKED_CLEAN_PARITY,nan
+FM04,P02_bright_p20,BLOCKED_CLEAN_PARITY,nan
+FM04,P03_contrast_08,BLOCKED_CLEAN_PARITY,nan
+FM04,P04_contrast_12,BLOCKED_CLEAN_PARITY,nan
+FM04,P05_gnoise_5,BLOCKED_CLEAN_PARITY,nan
+FM04,P06_gnoise_10,BLOCKED_CLEAN_PARITY,nan
+FM04,P07_gsmooth_1,BLOCKED_CLEAN_PARITY,nan
+FM04,P08_bright_m40,BLOCKED_CLEAN_PARITY,nan
+FM04,P09_bright_p40,BLOCKED_CLEAN_PARITY,nan
+FM04,P10_contrast_06,BLOCKED_CLEAN_PARITY,nan
+FM04,P11_gamma_07,BLOCKED_CLEAN_PARITY,nan
+FM04,P12_gamma_15,BLOCKED_CLEAN_PARITY,nan
+FM04,P13_illum_grad_20,BLOCKED_CLEAN_PARITY,nan
+FM04,P14_impulse_002,BLOCKED_CLEAN_PARITY,nan
+FM04,P15_downsample_4,BLOCKED_CLEAN_PARITY,nan
+FM04,P16_combined,BLOCKED_CLEAN_PARITY,nan

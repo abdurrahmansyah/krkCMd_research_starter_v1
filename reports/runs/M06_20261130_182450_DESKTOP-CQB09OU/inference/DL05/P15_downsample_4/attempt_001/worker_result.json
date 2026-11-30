@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "model_id": "DL05",
+  "condition_id": "P15_downsample_4",
+  "condition_sha256": "52C59678C379D352FCBEF2ED511AC920CCCF58533C5B8DC4B08D27B066F17D79",
+  "artifact_sha256": "3C9A48A85837C80BB773A7EE1CFD1D33E854A4B721FE8A3294E1CC63C75183F9",
+  "state_fingerprint": "3C9A48A85837C80BB773A7EE1CFD1D33E854A4B721FE8A3294E1CC63C75183F9",
+  "execution_mode": "WARM_IMMUTABLE_REUSE",
+  "load_sec": 0.1536,
+  "context_sec": 0.0,
+  "predict_sec": 0.0218,
+  "device": "cuda:0",
+  "peak_cuda_alloc_mb": 11.418,
+  "peak_cuda_res_mb": 24.0
+}

@@ -1,0 +1,31 @@
+{
+  "model_id": "SG06",
+  "source_run": "M05C",
+  "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M05C_20261130_113526_DESKTOP-CQB09OU\\refit\\artifacts\\SG06_m05c_final.pkl",
+  "artifact_exists": true,
+  "artifact_size_bytes": 1663935,
+  "artifact_sha256": "63FCA398B2953A14DBFBF335FF96DECFE2F180299604FA61FE3B06E11F096F34",
+  "state_fingerprint": "63FCA398B2953A14DBFBF335FF96DECFE2F180299604FA61FE3B06E11F096F34",
+  "synthetic_ok": true,
+  "synthetic_shape": [
+    16
+  ],
+  "load_sec": 11.6635,
+  "context_sec": 0.0,
+  "clean_predict_sec": 12.8158,
+  "device": "cpu",
+  "peak_cuda_alloc_mb": 0.0,
+  "peak_cuda_res_mb": 0.0,
+  "effective_params": {
+    "n_groups": "64",
+    "n_jobs": "16",
+    "n_kernels": "8",
+    "random_state": "42",
+    "estimator_class": "MultiRocketHydraRegressor"
+  },
+  "preprocessing_state": {},
+  "target_transform": {
+    "type": "identity_micrometers"
+  },
+  "readiness_status": "READY_EXACT_RELOAD"
+}

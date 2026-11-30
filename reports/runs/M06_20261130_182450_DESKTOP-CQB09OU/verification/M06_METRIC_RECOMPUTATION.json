@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "pairs_verified": 221,
+  "total_prediction_rows": 676260,
+  "max_mae_recomp_diff": 0.0,
+  "max_rmse_recomp_diff": 0.0
+}
