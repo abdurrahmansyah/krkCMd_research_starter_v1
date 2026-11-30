@@ -1,0 +1,42 @@
+{
+  "ML01": {
+    "study_name": "m05c_ML01",
+    "n_trials_imported": 1,
+    "best_imported_mae": 14.6949751697637
+  },
+  "ML02": {
+    "study_name": "m05c_ML02",
+    "n_trials_imported": 1,
+    "best_imported_mae": 14.740605656434187
+  },
+  "ML04": {
+    "study_name": "m05c_ML04",
+    "n_trials_imported": 1,
+    "best_imported_mae": 15.06397425492836
+  },
+  "ML05": {
+    "study_name": "m05c_ML05",
+    "n_trials_imported": 1,
+    "best_imported_mae": 15.503976406191212
+  },
+  "ML06": {
+    "study_name": "m05c_ML06",
+    "n_trials_imported": 1,
+    "best_imported_mae": 15.478454419140956
+  },
+  "DL02": {
+    "study_name": "m05c_DL02",
+    "n_trials_imported": 1,
+    "best_imported_mae": 16.525105516627494
+  },
+  "DL03": {
+    "study_name": "m05c_DL03",
+    "n_trials_imported": 1,
+    "best_imported_mae": 17.079539819186046
+  },
+  "SG06": {
+    "study_name": "m05c_SG06",
+    "n_trials_imported": 1,
+    "best_imported_mae": 22.749119153871266
+  }
+}

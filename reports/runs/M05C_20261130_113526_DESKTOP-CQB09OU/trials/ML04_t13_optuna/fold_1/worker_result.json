@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "model_id": "ML04",
+  "trial_id": "ML04_t13_optuna",
+  "fold_id": 1,
+  "attempt_id": "ML04_t13_optuna_f1",
+  "config_id": "ML04_t13_optuna",
+  "config_sha256": "E71F10397CE3476557D15E51609D8621E272BA226E29031F84D22E4223D0A763",
+  "procedure_id": "FULL_INNER_TRAIN_FIT",
+  "n_eval": 4074,
+  "fold_raw_mae_um": 12.894811182846011,
+  "fold_raw_rmse_um": 27.133704230436905,
+  "epoch_select_sec": 0.0,
+  "train_or_refit_sec": 104.6431,
+  "predict_sec": 0.01,
+  "total_elapsed_sec": 105.9868,
+  "best_epoch": null,
+  "param_count": null,
+  "device": "cpu",
+  "peak_cuda_alloc_mb": null,
+  "peak_cuda_res_mb": null,
+  "data_audit": {
+    "fold_id": 1,
+    "train_full_rows": 8142,
+    "opt_train_rows": 6528,
+    "early_stop_rows": 1614,
+    "eval_rows": 4074,
+    "val_rows_exposed": 0,
+    "test_rows_exposed": 0,
+    "isolated_train_npz": true
+  }
+}

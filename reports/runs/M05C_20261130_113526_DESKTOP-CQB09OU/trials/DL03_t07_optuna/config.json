@@ -1,0 +1,14 @@
+{
+  "batch_size": 128,
+  "device": "cuda:0",
+  "hidden_sizes": [
+    512,
+    256,
+    128
+  ],
+  "lr": 0.04,
+  "n_epochs": 140,
+  "random_state": 42,
+  "use_early_stopping": false,
+  "val_fraction": 0.0
+}

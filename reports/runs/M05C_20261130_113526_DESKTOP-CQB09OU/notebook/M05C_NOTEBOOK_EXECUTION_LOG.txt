@@ -1,0 +1,14 @@
+COMMAND: c:\PROJECT\krkCMd_research_starter_v1\.venv\Scripts\python.exe -m jupyter nbconvert --to notebook --execute c:\PROJECT\krkCMd_research_starter_v1\notebooks\03_M05C_hyperparameter_optimization_analysis.ipynb --output 03_M05C_hyperparameter_optimization_analysis.executed.ipynb --output-dir c:\PROJECT\krkCMd_research_starter_v1\reports\runs\M05C_20261130_113526_DESKTOP-CQB09OU\notebook
+RETURNCODE: 0
+
+STDOUT:
+
+
+STDERR:
+[NbConvertApp] Converting notebook c:\PROJECT\krkCMd_research_starter_v1\notebooks\03_M05C_hyperparameter_optimization_analysis.ipynb to notebook
+C:\PROJECT\krkCMd_research_starter_v1\.venv\Lib\site-packages\nbformat\validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+C:\PROJECT\krkCMd_research_starter_v1\.venv\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[NbConvertApp] Writing 9686 bytes to c:\PROJECT\krkCMd_research_starter_v1\reports\runs\M05C_20261130_113526_DESKTOP-CQB09OU\notebook\03_M05C_hyperparameter_optimization_analysis.executed.ipynb
+

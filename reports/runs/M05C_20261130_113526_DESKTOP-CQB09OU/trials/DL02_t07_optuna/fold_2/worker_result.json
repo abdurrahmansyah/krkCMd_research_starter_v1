@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "model_id": "DL02",
+  "trial_id": "DL02_t07_optuna",
+  "fold_id": 2,
+  "attempt_id": "DL02_t07_optuna_f2",
+  "config_id": "DL02_t07_optuna",
+  "config_sha256": "B496FC7864BCBA71C9743537168E8BC589120483E89EAF1C2700BEB283DF5926",
+  "procedure_id": "D011C_REINIT_FULL_INNER_REFIT",
+  "n_eval": 4086,
+  "fold_raw_mae_um": 16.71164311701022,
+  "fold_raw_rmse_um": 32.02551084827532,
+  "epoch_select_sec": 136.6074,
+  "train_or_refit_sec": 96.3904,
+  "predict_sec": 0.852,
+  "total_elapsed_sec": 237.3457,
+  "best_epoch": 19,
+  "param_count": 164607,
+  "device": "cuda:0",
+  "peak_cuda_alloc_mb": 2273.936,
+  "peak_cuda_res_mb": 5128.0,
+  "data_audit": {
+    "fold_id": 2,
+    "train_full_rows": 8130,
+    "opt_train_rows": 6468,
+    "early_stop_rows": 1662,
+    "eval_rows": 4086,
+    "val_rows_exposed": 0,
+    "test_rows_exposed": 0,
+    "isolated_train_npz": true
+  }
+}

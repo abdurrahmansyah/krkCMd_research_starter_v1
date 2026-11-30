@@ -1,0 +1,10 @@
+model_id,original_cap,completed_in_m05,charged_failures_in_m05,exempt_prefit_failures_in_m05,remaining_trials_m05c
+ML01,15,1,0,1,14
+ML02,10,1,0,1,9
+ML04,15,1,0,1,14
+ML05,15,1,0,1,14
+ML06,15,1,0,1,14
+DL02,8,1,0,1,7
+DL03,10,1,0,1,9
+FM03,3,3,0,1,0
+SG06,4,1,0,0,3

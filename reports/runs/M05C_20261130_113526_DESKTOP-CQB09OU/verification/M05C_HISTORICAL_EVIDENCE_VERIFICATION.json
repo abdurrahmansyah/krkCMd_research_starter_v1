@@ -1,0 +1,9 @@
+{
+  "inherited_complete_trials_count": 13,
+  "total_complete_oof_rows": 158808,
+  "expected_complete_oof_rows": 158808,
+  "max_mae_diff": 3.552713678800501e-15,
+  "max_rmse_diff": 3.552713678800501e-15,
+  "rf05_fold0_exists": true,
+  "rf05_fold1_exists": true
+}

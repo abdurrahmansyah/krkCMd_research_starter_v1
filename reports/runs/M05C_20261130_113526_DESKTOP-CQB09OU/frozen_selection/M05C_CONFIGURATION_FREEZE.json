@@ -1,0 +1,157 @@
+{
+  "run_id": "M05C_20261130_113526_DESKTOP-CQB09OU",
+  "freeze_utc": "2026-11-30T08:58:42.007880+00:00",
+  "inner_cv_manifest_sha256": "3FCD0D9AFA4A9DE4B6A17842254055D8BA2740DF32D3892C64306E0FB4C1E527",
+  "selected_models": {
+    "ML01": {
+      "source_run_id": "M05C_20261130_113526_DESKTOP-CQB09OU",
+      "selected_trial_id": "ML01_t15_optuna",
+      "selection_status": "TUNED_SELECTED",
+      "config_sha256": "009A6AB00FA4C3E3B76D537E212348E9D95AD96BAC819688B3EABA0E7FC455FF",
+      "config": {
+        "max_depth": 35,
+        "max_features": 1.0,
+        "min_samples_leaf": 3,
+        "n_estimators": 300,
+        "n_jobs": 16,
+        "random_state": 42
+      }
+    },
+    "ML02": {
+      "source_run_id": "M05C_20261130_113526_DESKTOP-CQB09OU",
+      "selected_trial_id": "ML02_t03_optuna",
+      "selection_status": "TUNED_SELECTED",
+      "config_sha256": "9291F49F9CCFB4453C3BC0E0E602236D05FCD57B4B9D630470D39417FD6DD498",
+      "config": {
+        "max_features": 0.3,
+        "min_samples_leaf": 2,
+        "n_estimators": 300,
+        "n_jobs": 16,
+        "random_state": 42
+      }
+    },
+    "ML04": {
+      "source_run_id": "M05C_20261130_113526_DESKTOP-CQB09OU",
+      "selected_trial_id": "ML04_t09_optuna",
+      "selection_status": "TUNED_SELECTED",
+      "config_sha256": "3D0E838FCC9BD473D71340CEEB08C249A9890F838BB8552B6BC5BC2FA1F47674",
+      "config": {
+        "colsample_bytree": 0.75,
+        "device": "cpu",
+        "learning_rate": 0.0273167691616576,
+        "max_depth": 8,
+        "n_estimators": 500,
+        "n_jobs": 16,
+        "random_state": 42,
+        "reg_lambda": 0.8224423652189125,
+        "subsample": 0.9,
+        "tree_method": "hist"
+      }
+    },
+    "ML05": {
+      "source_run_id": "M05C_20261130_113526_DESKTOP-CQB09OU",
+      "selected_trial_id": "ML05_t11_optuna",
+      "selection_status": "TUNED_SELECTED",
+      "config_sha256": "8531373A07B4D0FF95E3DE13772E4D67719C065289EF87F5D256602BEC682B2F",
+      "config": {
+        "colsample_bytree": 1.0,
+        "device": "cpu",
+        "learning_rate": 0.02273554961343805,
+        "min_child_samples": 40,
+        "n_estimators": 300,
+        "n_jobs": 16,
+        "num_leaves": 63,
+        "random_state": 42,
+        "subsample": 0.8,
+        "subsample_freq": 1,
+        "verbose": -1
+      }
+    },
+    "ML06": {
+      "source_run_id": "M05C_20261130_113526_DESKTOP-CQB09OU",
+      "selected_trial_id": "ML06_t14_optuna",
+      "selection_status": "TUNED_SELECTED",
+      "config_sha256": "78D51259E41A73B2BD73807D0B33862E473509C65856C81DB0B7F11F15E2B56B",
+      "config": {
+        "allow_writing_files": false,
+        "depth": 5,
+        "iterations": 1000,
+        "l2_leaf_reg": 1.0,
+        "learning_rate": 0.021458276598471618,
+        "random_seed": 42,
+        "task_type": "CPU",
+        "thread_count": 16,
+        "verbose": 0
+      }
+    },
+    "DL02": {
+      "source_run_id": "M05_20261127_212657_DESKTOP-CQB09OU",
+      "selected_trial_id": "DL02_t00_scientific_v1_r2",
+      "selection_status": "BASELINE_SELECTED",
+      "config_sha256": "FA7750F4885F9EB97F0BC3B3FC3B966D9747B2EFB0FD617E49683A04B04401BD",
+      "config": {
+        "n_cont_features": 501,
+        "d_out": 1,
+        "n_blocks": 3,
+        "d_block": 64,
+        "attention_n_heads": 4,
+        "ffn_d_hidden_multiplier": 1.333,
+        "attention_dropout": 0.1,
+        "ffn_dropout": 0.1,
+        "residual_dropout": 0.0,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "max_epochs": 80,
+        "early_stopping_patience": 12,
+        "standardization": "train_only_zscore",
+        "seed": 42
+      }
+    },
+    "DL03": {
+      "source_run_id": "M05C_20261130_113526_DESKTOP-CQB09OU",
+      "selected_trial_id": "DL03_t04_optuna",
+      "selection_status": "TUNED_SELECTED",
+      "config_sha256": "A96C29F27493CF4F6E6EF09E0A154662B12FF1A909F498B56657708CCE87AF01",
+      "config": {
+        "batch_size": 128,
+        "device": "cuda:0",
+        "hidden_sizes": [
+          512,
+          256,
+          128
+        ],
+        "lr": 0.08,
+        "n_epochs": 140,
+        "random_state": 42,
+        "use_early_stopping": false,
+        "val_fraction": 0.0
+      }
+    },
+    "FM03": {
+      "source_run_id": "M05_20261127_212657_DESKTOP-CQB09OU",
+      "selected_trial_id": "FM03_t02_nest16",
+      "selection_status": "TUNED_SELECTED",
+      "config_sha256": "94B783979AB2DDDE54EAC65B983D72F1AAC5F8545C037FE4475694AB793E70D6",
+      "config": {
+        "n_estimators": 16,
+        "batch_size": 1,
+        "offload_mode": "cpu",
+        "use_amp": "auto",
+        "use_fa3": false,
+        "random_state": 42
+      }
+    },
+    "SG06": {
+      "source_run_id": "M05_20261127_212657_DESKTOP-CQB09OU",
+      "selected_trial_id": "SG06_t00_scientific_v1_r2",
+      "selection_status": "BASELINE_SELECTED",
+      "config_sha256": "F6FB1F7B8A56BF4CDA05EBC267481FDBC5F57A89215641AF8959C3A7F48AFBE6",
+      "config": {
+        "n_kernels": 8,
+        "n_groups": 64,
+        "n_jobs": 16,
+        "random_state": 42
+      }
+    }
+  }
+}

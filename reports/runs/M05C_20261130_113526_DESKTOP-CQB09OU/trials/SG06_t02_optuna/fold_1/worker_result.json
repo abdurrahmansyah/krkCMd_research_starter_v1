@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "model_id": "SG06",
+  "trial_id": "SG06_t02_optuna",
+  "fold_id": 1,
+  "attempt_id": "SG06_t02_optuna_f1",
+  "config_id": "SG06_t02_optuna",
+  "config_sha256": "F103E0F1A95E0E99ED31997FF121950086BB0C87B0C566D2A00908019AC0D279",
+  "procedure_id": "FULL_INNER_TRAIN_FIT",
+  "n_eval": 4074,
+  "fold_raw_mae_um": 21.08815969087566,
+  "fold_raw_rmse_um": 30.28752112120777,
+  "epoch_select_sec": 0.0,
+  "train_or_refit_sec": 117.5148,
+  "predict_sec": 11.9456,
+  "total_elapsed_sec": 133.7038,
+  "best_epoch": null,
+  "param_count": null,
+  "device": "cpu",
+  "peak_cuda_alloc_mb": null,
+  "peak_cuda_res_mb": null,
+  "data_audit": {
+    "fold_id": 1,
+    "train_full_rows": 8142,
+    "opt_train_rows": 6528,
+    "early_stop_rows": 1614,
+    "eval_rows": 4074,
+    "val_rows_exposed": 0,
+    "test_rows_exposed": 0,
+    "isolated_train_npz": true
+  }
+}

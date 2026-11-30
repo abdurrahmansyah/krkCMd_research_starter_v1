@@ -1,0 +1,13 @@
+{
+  "colsample_bytree": 0.5,
+  "device": "cpu",
+  "learning_rate": 0.06490172201404253,
+  "min_child_samples": 10,
+  "n_estimators": 300,
+  "n_jobs": 16,
+  "num_leaves": 31,
+  "random_state": 42,
+  "subsample": 0.7,
+  "subsample_freq": 1,
+  "verbose": -1
+}

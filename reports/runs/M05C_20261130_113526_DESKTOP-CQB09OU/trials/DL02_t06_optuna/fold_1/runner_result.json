@@ -1,0 +1,14 @@
+{
+  "returncode": 0,
+  "timed_out": false,
+  "suspend_detected": false,
+  "max_poll_gap_sec": 0.343,
+  "violation_reason": null,
+  "elapsed_sec": 387.906,
+  "peak_rss_bytes": 1210642432,
+  "peak_rss_mb": 1154.559,
+  "peak_vram_delta_bytes": 6363807744,
+  "peak_vram_delta_mib": 6069.0,
+  "stdout": "M05_FOLD_PASS DL02_t06_optuna fold=1 mae=22.6065 wall=385.93s\n",
+  "stderr": ""
+}

@@ -159,3 +159,27 @@
 ## D-011J — M05 Stop Gate (2026-11-27)
 - Status: APPROVED BY RESEARCHER
 - Decision: Do not execute Protocol B outer evaluation, five-fold sensitivity, LOSO, full robustness experiments, custom `HY01–HY05` development, or Reference Track (`RF03`, `RF04`). Stop after M05 and await researcher review.
+
+## D-012A — Isolated Optuna Controller Environment (2026-11-30)
+- Status: APPROVED BY RESEARCHER
+- Decision: Authorize creation of a new isolated environment `.venv-hpo` with `optuna==5.1.0` and validated required dependencies (`PyYAML==6.0.4`). All eight existing validated `.venv*` environments must remain unchanged.
+
+## D-012B — Technical-Failure Reconciliation (2026-11-30)
+- Status: APPROVED BY RESEARCHER
+- Decision: Initial failed Run 13 launches may be excluded from scientific trial-slot consumption only when individual evidence proves termination occurred before any estimator/preprocessing fitting, training, inference, or objective calculation (`PRE_FIT_TECHNICAL_FAILURE_EXEMPT`). All worker time remains charged to the `43,200`-second HPO worker budget.
+
+## D-012C — RF05 Numerical Recovery (2026-11-30)
+- Status: APPROVED BY RESEARCHER
+- Decision: Authorize numerical diagnostics and exactly one controlled retry of `RF05` fold 2 preserving the exact scientific configuration, architecture, SGD optimizer, learning rate, momentum, normalization, `pi2mi` scaling, seed, and memberships.
+
+## D-012D — RealMLP Fixed-Epoch Training Procedure (2026-11-30)
+- Status: APPROVED BY RESEARCHER
+- Decision: Preserve `REALMLP_FULL_INNER_TRAIN_FIXED_EPOCHS` (`use_early_stopping=False`, `val_fraction=0.0`), selecting `n_epochs` through approved HPO without random row-level validation.
+
+## D-012E — Optuna Implementation Policy (2026-11-30)
+- Status: APPROVED BY RESEARCHER
+- Decision: Import existing valid `scientific_v1` baseline results into persistent SQLite Optuna studies using `TPESampler(seed=42, n_startup_trials=3)`, `NopPruner`, and no automatic scientific retries.
+
+## D-012F — M05 Continuation & Scientific Closure (2026-11-30)
+- Status: APPROVED BY RESEARCHER
+- Decision: Continue M05 from the Run 13 checkpoint without repeating the 11 complete optimization trials or 2 complete fixed anchors; upon completion or budget exhaustion, freeze selected configurations, perform final refit on Protocol A `train` (`12,216` rows), and execute one post-HPO validation on `3,060` rows (`D-011`).

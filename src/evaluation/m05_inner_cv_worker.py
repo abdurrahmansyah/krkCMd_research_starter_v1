@@ -59,19 +59,59 @@ def load_inner_fold_arrays(
     inner_cv_manifest: Path,
     es_manifest: Path,
     fold_id: int,
+    train_npz: Optional[Path] = None,
+    train_meta_csv: Optional[Path] = None,
 ) -> Dict[str, Any]:
     """
     Load strictly Protocol A train rows (12,216) mapped to inner_fold.
-    Historical validation and test rows are strictly excluded.
+    When train_npz/train_meta_csv are provided (M05C Scope A isolation), the worker
+    never opens data/raw/krkCMd_table.csv.
     """
     man = pd.read_csv(inner_cv_manifest)
     if len(man) != 12216 or not (man["historical_split"] == "train").all():
         raise ValueError("Inner CV manifest must contain exactly 12,216 historical train rows.")
 
     es_df = pd.read_csv(es_manifest)
+    if train_npz is not None and train_meta_csv is not None:
+        npz = np.load(train_npz)
+        row_ids = npz["source_row_id"].astype(np.int64)
+        X_all = npz["X"].astype(np.float32)
+        y_all = npz["y"].astype(np.float64)
+        if len(row_ids) != 12216 or X_all.shape != (12216, 501):
+            raise ValueError(f"Isolated train_npz shape mismatch: {X_all.shape}")
+        id_to_idx = {int(rid): i for i, rid in enumerate(row_ids)}
+        train_sub = man.copy()
+        idx_arr = np.array([id_to_idx[int(r)] for r in train_sub["source_row_id"]], dtype=np.int64)
+        eval_mask = (train_sub["inner_fold"] == fold_id).to_numpy()
+        eval_df = train_sub.loc[eval_mask].reset_index(drop=True)
+        tr_df = train_sub.loc[~eval_mask].reset_index(drop=True)
+        eval_pos = idx_arr[eval_mask]
+        tr_pos = idx_arr[~eval_mask]
+        tr_df = tr_df.merge(es_df[["source_row_id", "es_role"]], on="source_row_id", how="inner")
+        opt_mask = (tr_df["es_role"] == "opt_train").to_numpy()
+        return {
+            "X_tr_full": X_all[tr_pos],
+            "y_tr_full": y_all[tr_pos],
+            "opt_mask": opt_mask,
+            "X_eval": X_all[eval_pos],
+            "y_eval": y_all[eval_pos],
+            "eval_meta": eval_df[
+                ["source_row_id", "Series", "Image", "Gridline", "Stage", "group_id", "image_group", "historical_split"]
+            ].copy(),
+            "audit": {
+                "fold_id": fold_id,
+                "train_full_rows": int(len(tr_df)),
+                "opt_train_rows": int(opt_mask.sum()),
+                "early_stop_rows": int((~opt_mask).sum()),
+                "eval_rows": int(len(eval_df)),
+                "val_rows_exposed": 0,
+                "test_rows_exposed": 0,
+                "isolated_train_npz": True,
+            },
+        }
+
     raw = pd.read_csv(ROOT / "data" / "raw" / "krkCMd_table.csv")
     raw["source_row_id"] = np.arange(len(raw), dtype=np.int64)
-
     train_sub = raw[["source_row_id"] + FEATURE_COLS + [TARGET_COL]].merge(man, on="source_row_id", how="inner")
     if len(train_sub) != 12216:
         raise ValueError(f"Expected 12,216 inner CV rows, got {len(train_sub)}.")
@@ -447,6 +487,8 @@ def main() -> None:
     parser.add_argument("--config-json", required=True)
     parser.add_argument("--out-dir", required=True)
     parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument("--train-npz", default=None)
+    parser.add_argument("--train-meta", default=None)
     args = parser.parse_args()
 
     out_dir = Path(args.out_dir)
@@ -455,7 +497,13 @@ def main() -> None:
     cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
     cfg_hash = _sha256_file(cfg_path)
 
-    fdata = load_inner_fold_arrays(Path(args.inner_cv_manifest), Path(args.es_manifest), args.fold_id)
+    fdata = load_inner_fold_arrays(
+        Path(args.inner_cv_manifest),
+        Path(args.es_manifest),
+        args.fold_id,
+        train_npz=Path(args.train_npz) if args.train_npz else None,
+        train_meta_csv=Path(args.train_meta) if args.train_meta else None,
+    )
     t0 = time.perf_counter()
     res = run_fold(args.model_id, cfg, fdata, args.seed)
     total_sec = time.perf_counter() - t0

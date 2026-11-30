@@ -162,3 +162,14 @@ Append-only log. Do not rewrite old results.
   - Anchors: `RF01` (`116.7902`), `RF02` (`51.9789`), `RF05` (`FAILED` non-finite refit loss on fold 2).
 - HPO Budget Used: `2,407.67 s / 43,200.0 s` (`5.57%`).
 - Next: Await researcher approval of isolated `.venv-hpo` (`optuna==5.1.0`) installation per `M05_OPTUNA_INSTALLATION_PROPOSAL.md`.
+
+## EXP-011 — Milestone M05C: HPO Continuation, RF05 Numerical Recovery & Scientific Closure
+- Date: 2026-11-30
+- Run ID: `M05C_20261130_113526_DESKTOP-CQB09OU` (Continuation of `M05_20261127_212657_DESKTOP-CQB09OU`)
+- Status: COMPLETE (95/95 scientific slots accounted; 84/84 new TPE trials COMPLETE with 0 failures; RF05 fold 2 controlled retry PASS; immutable freeze + final refit + post-HPO validation 12/12 PASS; 0 test-partition exposure)
+- Approved Governance: `D-009A–J`, `D-010A–E`, `D-011A–J`, `D-012A–F` (`docs/DECISIONS.md`).
+- Environment & Reconciliation: Provisioned isolated `.venv-hpo` (`optuna==5.1.0`, `PyYAML==6.0.4`); 8 existing `.venv*` unchanged; reconciled 8 initial Run 13 `KeyError` launches as `PRE_FIT_TECHNICAL_FAILURE_EXEMPT`; cumulative HPO worker budget = `17,858.17 s / 43,200.0 s` (`41.34%`).
+- Post-HPO Validation Top-7 (`n=3,060` Protocol A raw MAE µm):
+  - #1 `FM03` TabICLv2 (`n_estimators=16`): `14.3711` (`RMSE=29.1121`, `CCC=0.9795`)
+  - #2 `ML01` Extra Trees: `14.4145`; #3 `ML02` Random Forest: `14.5027`; #4 `ML05` LightGBM: `14.6393`; #5 `ML04` XGBoost: `14.7391`; #6 `ML06` CatBoost: `15.0955`; #7 `DL03` RealMLP: `15.9708` (`-0.6891` vs M04B).
+- Next: Stop after M05C scientific closure and await researcher review of `for_review/result_run_14_M05C.md` and `M05C_review_package.zip` before M06 or Protocol B/C.

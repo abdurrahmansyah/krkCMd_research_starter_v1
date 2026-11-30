@@ -1,0 +1,8 @@
+{
+  "global_cap_sec": 43200.0,
+  "m05_total_hpo_worker_sec": 2407.667,
+  "remaining_hpo_worker_sec": 40792.333,
+  "n_failed_initial_launches": 8,
+  "n_exempt_prefit_failures": 8,
+  "total_remaining_trials": 84
+}

@@ -1,0 +1,7 @@
+{
+  "max_features": 0.3,
+  "min_samples_leaf": 2,
+  "n_estimators": 300,
+  "n_jobs": 16,
+  "random_state": 42
+}

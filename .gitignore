@@ -42,5 +42,6 @@ reports/logs/*
 !reports/logs/.gitkeep
 reports/runs/*/isolated_workspace
 reports/runs/*/artifacts
+reports/runs/*/refit/artifacts
 papers/*.pdf
 !papers/.gitkeep

@@ -1,0 +1,7 @@
+{
+  "run_id": "M05C_20261130_113526_DESKTOP-CQB09OU",
+  "train_only_artifact_rows": 12216,
+  "val_gated_artifact_rows": 3060,
+  "test_rows_excluded": 3822,
+  "hpo_workers_receive_raw_csv": false
+}

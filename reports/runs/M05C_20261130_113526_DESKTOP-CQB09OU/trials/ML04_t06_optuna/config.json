@@ -1,0 +1,12 @@
+{
+  "colsample_bytree": 0.8,
+  "device": "cpu",
+  "learning_rate": 0.13383350008310357,
+  "max_depth": 10,
+  "n_estimators": 500,
+  "n_jobs": 16,
+  "random_state": 42,
+  "reg_lambda": 0.8995091928774295,
+  "subsample": 1.0,
+  "tree_method": "hist"
+}

@@ -1,0 +1,11 @@
+{
+  "allow_writing_files": false,
+  "depth": 6,
+  "iterations": 1500,
+  "l2_leaf_reg": 1.0,
+  "learning_rate": 0.023169363656462636,
+  "random_seed": 42,
+  "task_type": "CPU",
+  "thread_count": 16,
+  "verbose": 0
+}
