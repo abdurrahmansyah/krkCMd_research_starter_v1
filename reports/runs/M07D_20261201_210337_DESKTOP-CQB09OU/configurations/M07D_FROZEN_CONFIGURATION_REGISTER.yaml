@@ -1,0 +1,37 @@
+ML01:
+  max_depth: 35
+  max_features: 1.0
+  min_samples_leaf: 3
+  n_estimators: 300
+  n_jobs: 16
+  random_state: 42
+ML05:
+  colsample_bytree: 1.0
+  device: cpu
+  learning_rate: 0.02273554961343805
+  min_child_samples: 40
+  n_estimators: 300
+  n_jobs: 16
+  num_leaves: 63
+  random_state: 42
+  subsample: 0.8
+  subsample_freq: 1
+  verbose: -1
+DL03:
+  batch_size: 128
+  device: cuda:0
+  hidden_sizes:
+  - 512
+  - 256
+  - 128
+  lr: 0.08
+  n_epochs: 140
+  random_state: 42
+  use_early_stopping: false
+  val_fraction: 0.0
+HY03:
+  architecture_version: HY03_v1.1_DeterministicEquivalentPooling
+  lr: 0.001
+  weight_decay: 0.0001
+  batch_size: 128
+  seed: 42

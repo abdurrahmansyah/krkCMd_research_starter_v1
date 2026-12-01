@@ -1,0 +1,14 @@
+{
+  "status": "COMPLETE",
+  "variant_id": "ML05__RP05__CD01",
+  "fold_id": 2,
+  "epochs_completed": 0,
+  "optimizer_steps": 0,
+  "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M07D_20261201_210337_DESKTOP-CQB09OU\\artifacts\\ML05__RP05__CD01__fold_2.pkl",
+  "artifact_sha256": "2AA0E01B5E3646EA2A8196A632F1ED1F0569A3B536D3C7C776378E7FDEE77C9D",
+  "reload_max_diff_um": 0.0,
+  "pop_sha256": "4807D4C2FD761741596807D6803B33805D7B939021B484732A87593E29BD2412",
+  "ids_sha256": "03F556D0D1B47D046C2B2EBD3EE9101F04DC1D4770F6CD89BC89C7AAA45C360D",
+  "train_sec": 17.093999999997322,
+  "total_sec": 17.422000000005937
+}

@@ -1,0 +1,3 @@
+# M07D Run 21 Acceptance Addendum
+
+Per `D-020A–C`, Run 21 (`M07CR_20261201_161551_DESKTOP-CQB09OU`) numerical evidence is accepted (`ACCEPTED_EXPLORATORY_NUMERICAL_EVIDENCE`) and procedural closure is `COMPLETE_WITH_DOCUMENTED_LIMITATIONS`.

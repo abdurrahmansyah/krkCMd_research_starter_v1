@@ -1,0 +1,4 @@
+candidate,baseline,cand_updates_per_fold,base_updates_per_fold,effective_schedule,schedule_normalization,eligibility
+HY03_SINGLE_RAW__AU04_UM01,HY03-V01 (AU00),6400,6400,constant (0.001),constant (0.001),ELIGIBLE
+HY03_DUAL_CONCAT__AU04_UM01,HY03-V04 (AU00),6400,6400,constant (0.001),constant (0.001),ELIGIBLE
+DL03__RP05__AU04_UM01,DL03__RP05__AU00,8890,8820,"lr_sched=coslog4, wd_sched=flat_cos",normalized over n_epochs/steps,BLOCKED_UPDATE_COUNT_MISMATCH

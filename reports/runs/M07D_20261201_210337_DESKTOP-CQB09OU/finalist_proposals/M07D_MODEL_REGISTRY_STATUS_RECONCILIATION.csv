@@ -1,0 +1,33 @@
+model_id,category,name,registry_preserved
+ML01,classical_boosting,Extra Trees,True
+ML02,classical_boosting,Random Forest,True
+ML03,classical_boosting,HistGradientBoosting,True
+ML04,classical_boosting,XGBoost,True
+ML05,classical_boosting,LightGBM,True
+ML06,classical_boosting,CatBoost,True
+ML07,classical_boosting,SVR RBF,True
+DL01,tabular_deep_learning,MLP,True
+DL02,tabular_deep_learning,FT-Transformer,True
+DL03,tabular_deep_learning,RealMLP,True
+DL04,tabular_deep_learning,TabR,True
+DL05,tabular_deep_learning,TabM,True
+FM01,tabular_foundation_models,TabPFN-3.5,True
+FM02,tabular_foundation_models,TabPFN-3.5-Fast,True
+FM03,tabular_foundation_models,TabICLv2,True
+FM04,tabular_foundation_models,TabDPT,True
+SG01,spatial_signal_regression,Vanilla 1D-CNN,True
+SG02,spatial_signal_regression,ResNet-1D,True
+SG03,spatial_signal_regression,InceptionTime Regression,True
+SG04,spatial_signal_regression,LITETime Regression,True
+SG05,spatial_signal_regression,ROCKET Regression,True
+SG06,spatial_signal_regression,MultiROCKET-HYDRA Regression,True
+HY01,custom_hybrid_approaches,SNV + CatBoost,True
+HY02,custom_hybrid_approaches,Derivative + Extra Trees,True
+HY03,custom_hybrid_approaches,Dual-stream multiscale CNN,True
+HY04,custom_hybrid_approaches,CNN + CatBoost,True
+HY05,custom_hybrid_approaches,Robust stacking ensemble,True
+RF01,reference_benchmarks,Dummy Mean,True
+RF02,reference_benchmarks,Linear Regression,True
+RF03,reference_benchmarks,AED original,True
+RF04,reference_benchmarks,DLM pretrained,True
+RF05,reference_benchmarks,DLM retrained,True

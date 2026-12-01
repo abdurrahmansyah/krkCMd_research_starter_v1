@@ -1,0 +1,10 @@
+
+test_all_negative_acceptance_cases (tests.test_m07d_governance_and_acceptance.TestM07DGovernanceAndAcceptance.test_all_negative_acceptance_cases) ... ok
+test_sqlite_budget_crash_restart_no_retry_and_corruption (tests.test_m07d_governance_and_acceptance.TestM07DGovernanceAndAcceptance.test_sqlite_budget_crash_restart_no_retry_and_corruption) ... ok
+test_valid_positive_16_point_acceptance (tests.test_m07d_governance_and_acceptance.TestM07DGovernanceAndAcceptance.test_valid_positive_16_point_acceptance) ... ok
+test_worker_matrix_identity_rejection (tests.test_m07d_governance_and_acceptance.TestM07DGovernanceAndAcceptance.test_worker_matrix_identity_rejection) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.038s
+
+OK

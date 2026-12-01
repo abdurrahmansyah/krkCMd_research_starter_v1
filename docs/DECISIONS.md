@@ -467,3 +467,51 @@
 ## D-019L — M07C-R Stop Gate (2026-12-01)
 - Status: APPROVED BY RESEARCHER
 - Decision: If recovery or resource gates fail, stop affected work; if continuation succeeds, stop for M07D review without executing M07D ablations, `HY01/02/04/05`, HPO, refit, Protocol B/C, or Reference Track.
+
+## D-020A — M07C-R Numerical Scientific Acceptance (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Accept the 6 complete HY03 variants, 18 grouped fitting procedures, 306 evaluations, and 1,246,032 verified prediction rows as `ACCEPTED_EXPLORATORY_NUMERICAL_EVIDENCE`. Do not repeat M07C-R fitting or inference.
+
+## D-020B — Deterministic Pooling Recovery Acceptance (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Accept `HY03_v1.1_DeterministicEquivalentPooling` based on recorded equivalence, initialization parity, synthetic determinism, reload, and scientific records, while preserving Run 20 `BLOCKED_DETERMINISM`.
+
+## D-020C — Corrective Reproducibility Closure (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Accept Run 21 as `COMPLETE_WITH_DOCUMENTED_LIMITATIONS` and complete read-only corrective auditing of artifacts, target transforms, AU04/eval identities, baselines, worker/runner records, histories, and historical gate limitations.
+
+## D-020D — Execution Infrastructure Correction (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Before M07D fitting, implement full atomic 16-point acceptance, fail-closed persistent budget accounting, exclusive attempt identities, no-retry enforcement, runner/watchdog mapping, worker-level matrix hash checks, stage isolation, and reusable negative tests.
+
+## D-020E — Bounded Ablation Direction (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Prioritize clean duplication (`CD01`), augmentation diversity, training population size, and optimizer-update exposure (`AU04_UM01`). Do not execute capacity expansion, fusion redesign, branch masking, or zero-aware loss.
+
+## D-020F — Clean-Duplication Control Roster (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Authorize `CD01` (exact 1x clean copy concatenated after original clean block, `MANwidth` preserved) for `ML01__RP05`, `ML05__RP05`, `DL03__RP05`, `HY03_SINGLE_RAW`, and `HY03_DUAL_CONCAT`.
+
+## D-020G — Optimizer-Update-Matched Controls (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Authorize `AU04_UM01` for `HY03_SINGLE_RAW` (50 epochs) and `HY03_DUAL_CONCAT` (50 epochs), and conditionally for `DL03__RP05` (70 epochs) pending prior verification of actual update counts, batch policy, and effective learning-rate schedule.
+
+## D-020H — Matched Development Protocol (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Use the existing M05 3-fold `Series + Image` inner CV, frozen M05C configs, frozen `RP05` contract, frozen `HY03 v1.1` architecture, existing `AU04` matrices, and 51 canonical evaluation matrices without repeating valid historical inference.
+
+## D-020I — Scientific Objectives and Analysis (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Keep pooled raw OOF clean MAE and mean corrupted MAE across 16 conditions separate without composite weighting; report `CD01`, augmentation diversity, update-exposure contrasts, zero/positive-width reliability, CCC, tolerance, resource usage, and Pareto analysis.
+
+## D-020J — Bounded Compute Authorization (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Authorize at most `8` new variants, `24` primary fits, `408` evals, `1,661,376` new rows, `24` artifacts, `1,800 s` per attempt, and `21,600 s` cumulative scientific time, with no automatic retries, no budget extension, and no M07C-R budget transfer.
+
+## D-020K — Final Candidate Selection Preparation (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Authorize preparation of proposed finalist roster, frozen procedure specs, Protocol B, 5-fold sensitivity, Protocol C LOSO, and Reference Track plans without executing outer evaluation or final refits.
+
+## D-020L — M07D Stop Gate (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Stop after M07D and await explicit researcher review before any HPO, `HY01/02/04/05`, stacking, final refit, Protocol A val/test, Protocol B/C, 5-fold sensitivity, LOSO, or Reference Track.

@@ -1,0 +1,15 @@
+run_id: M07D_20261201_210337_DESKTOP-CQB09OU
+eligible_variants:
+- ML01__RP05__CD01
+- ML05__RP05__CD01
+- DL03__RP05__CD01
+- HY03_SINGLE_RAW__CD01
+- HY03_DUAL_CONCAT__CD01
+- HY03_SINGLE_RAW__AU04_UM01
+- HY03_DUAL_CONCAT__AU04_UM01
+blocked_variants:
+- DL03__RP05__AU04_UM01
+max_eligible_fits: 21
+per_attempt_sec: 1800.0
+cumulative_sec: 21600.0
+projected_cum_sec_with_25pct_headroom: 4727.02

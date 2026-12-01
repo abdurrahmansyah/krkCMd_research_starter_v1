@@ -1,0 +1,5 @@
+id,limitation,consequence,status
+L01,Reused 3-fold M05 inner CV,Adaptive selection bias; not confirmatory,Confirmed
+L02,Single seed (42),No multi-seed variance estimate,Confirmed
+L03,RealMLP AU04_UM01 blocked,drop_last=True & coslog4 schedule confounding,Confirmed
+L04,Training/eval family overlap,Photometric disturbances appear in both train aug and eval,Confirmed

@@ -275,3 +275,20 @@ Append-only log. Do not rewrite old results.
   - **Global Pareto Comparison (Frontier B & C):** Zero `HY03` variants enter the global Pareto frontier; conventional augmented baselines (`ML05__RP05__AU04` `20.96 / 24.18`, `ML01__RP05__AU04` `20.93 / 24.27`, `ML01__RP05__AU02` `19.77 / 24.52`, `ML01__RP05__AU01` `18.18 / 26.43`, `ML01__RP00__AU00` `14.68 / 38.97`) dominate `HY03` in accuracy, robustness, and runtime.
 - Verification: Independent NumPy recomputation `PASS` (`1,246,032` rows, `max_mae_diff=1.421e-14 µm`, `max_rmse_diff=1.421e-14 µm`); `08_M07CR_HY03_custom_architecture_analysis.ipynb` executed & exported to HTML (`exit=0`).
 - Next: Stop after Run 21 (`M07C-R`) and await explicit researcher review before M07D ablations, candidate selection, or Protocol B/C.
+
+## EXP-019 — Milestone M07D: Controlled Augmentation Attribution, Reproducibility Closure & Final Candidate Selection
+- Date: 2026-12-01
+- Run ID: `M07D_20261201_210337_DESKTOP-CQB09OU`
+- Parent Runs: `M07A`, `M07B`, `M07B-R`, `M07C` (`BLOCKED`), `M07C-R` (`M07CR_20261201_161551_DESKTOP-CQB09OU`)
+- Status: `COMPLETE` (Eligible Scope: `7 / 7` eligible variants = `21 / 21` grouped fits accepted via explicit 16-point gate, `357 / 357` evals, `1,453,704` new OOF prediction rows, `3,724.84 s` / `21,600.0 s` cumulative time; `DL03__RP05__AU04_UM01` appropriately blocked `BLOCKED_UPDATE_COUNT_MISMATCH`).
+- Approved Governance: `D-009A–J` through `D-020A–L` (`docs/DECISIONS.md`).
+- Corrective Closure & Infrastructure (`D-020C`, `D-020D`):
+  - Verified Run 21 archives (`M07CR_review_package.zip`, `M07CR_prediction_evidence.zip`), `18 / 18` `.pt` artifacts, `18 / 18` target transforms, `18 / 18` reload probes, `10` inherited baseline pipelines, and `9` review findings (`M07D_M07CR_REVIEW_FINDINGS_REGISTER.csv`).
+  - Implemented durable SQLite budget ledger (`m07d_budget.sqlite`), explicit 16-point atomic gate (`m07d_acceptance.py`), worker-level `array_sha256` verification (`m07d_provenance.py`), and `40+` negative acceptance/crash-restart tests (`OK`).
+- RealMLP Schedule Audit (`D-020G`): `pytabkit==1.8.0` enforces `drop_last=True` (`70*127 = 8,890 != 140*63 = 8,820` updates/fold) and `coslog4`/`flat_cos` schedules -> `DL03__RP05__AU04_UM01` blocked.
+- Key Attribution Findings (`n = 12,216` per condition; `3,167` zero-width / `9,049` positive-width):
+  - **Clean Duplication (`CD01 - AU00`):** Negligible/negative robustness effect (`+0.05` `ML01`, `-0.27` `ML05`, `-0.48` `DL03`, `+2.07` `HY03_SINGLE`, `-0.04 µm` `HY03_DUAL` mean corrupted MAE).
+  - **Augmentation Diversity (`AU04 - CD01` at matched `2N` size):** Drives essentially the entire robustness gain (`-14.78` `ML01`, `-15.24` `ML05`, `-13.62` `DL03`, `-16.50` `HY03_SINGLE`, `-14.81 µm` `HY03_DUAL` mean corrupted MAE) alongside clean (`+3.98` to `+6.88 µm`) and zero-width (`+6.18` to `+11.40 µm`) trade-offs.
+  - **Update-Matched Augmentation (`AU04_UM01 - AU00`, `6,400 == 6,400` updates):** `HY03_SINGLE_RAW__AU04_UM01` (50 epochs) achieves `20.4119 µm` clean / `24.3435 µm` mean corrupted MAE (`-16.8387 µm` vs `AU00`) and enters Global Pareto Frontier C alongside `ML05__RP05__AU04` (`20.96 / 24.18`), `ML01__RP05__AU04` (`20.93 / 24.27`), `ML01__RP05__AU02` (`19.77 / 24.52`), `ML01__RP05__AU01` (`18.18 / 26.43`), `DL03__RP05__AU03` (`16.28 / 37.96`), and `ML01__RP00__AU00` (`14.68 / 38.97`).
+- Verification: Independent NumPy recomputation `PASS` (`1,453,704` rows, `max_mae_diff=2.842e-14 µm`, `max_rmse_diff=2.842e-14 µm`, `max_decomp_err=0.0`); `09_M07D_controlled_augmentation_attribution_analysis.ipynb` executed & exported to HTML (`exit=0`).
+- Next: Stop after Run 22 (`M07D`) and await explicit researcher approval of `M07D_PROPOSED_FINALIST_ROSTER.md` and `M08_RESEARCHER_APPROVAL_REQUIRED.md` before Protocol B, 5-fold sensitivity, LOSO, or Reference Track.

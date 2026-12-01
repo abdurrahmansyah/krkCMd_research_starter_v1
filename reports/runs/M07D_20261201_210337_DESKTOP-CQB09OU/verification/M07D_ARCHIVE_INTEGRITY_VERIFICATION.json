@@ -1,0 +1,19 @@
+{
+  "review_package": {
+    "archive": "for_review\\M07D_review_package.zip",
+    "size_bytes": 2766402,
+    "total_entries": 245,
+    "manifest_entries": 244,
+    "external_sha256": "17BDC148CD9BCA4006D6C16BAFA463B295140C59FEDB0869701590FB1E03629B",
+    "byte_verified": true
+  },
+  "prediction_evidence": {
+    "archive": "for_review\\M07D_prediction_evidence.zip",
+    "size_bytes": 23067415,
+    "total_entries": 6,
+    "manifest_entries": 5,
+    "external_sha256": "F1083BD16641A489BFB0FF7B4DA2F9BCB54515A5EB7025FFA1237BEB970F956A",
+    "byte_verified": true
+  },
+  "sources_covered": 27
+}

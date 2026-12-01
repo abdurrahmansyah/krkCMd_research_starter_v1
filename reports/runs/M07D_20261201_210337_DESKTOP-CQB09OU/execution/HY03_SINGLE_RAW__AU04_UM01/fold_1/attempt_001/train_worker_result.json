@@ -1,0 +1,16 @@
+{
+  "status": "COMPLETE",
+  "variant_id": "HY03_SINGLE_RAW__AU04_UM01",
+  "fold_id": 1,
+  "epochs_completed": 50,
+  "optimizer_steps": 6400,
+  "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M07D_20261201_210337_DESKTOP-CQB09OU\\artifacts\\HY03_SINGLE_RAW__AU04_UM01__fold_1.pt",
+  "artifact_sha256": "BD5AEF2F0252B133AB4E70A5EEC1E184B85BAC8938B9F3B7021E9A1B66E378C5",
+  "reload_max_diff_um": 0.0,
+  "pop_sha256": "33DA3B9BE7992DB8CC889CA2D106B320B34B5B877A75D0BF141007FC16F9A2AC",
+  "ids_sha256": "3B48E05B9A885DF693E3F7918F7A47E15C9EF7C2BC59B381D47C47DF4B8BB22F",
+  "train_sec": 95.36000000000058,
+  "total_sec": 98.48400000001129,
+  "peak_cuda_alloc_mb": 172.54150390625,
+  "peak_cuda_res_mb": 222.0
+}

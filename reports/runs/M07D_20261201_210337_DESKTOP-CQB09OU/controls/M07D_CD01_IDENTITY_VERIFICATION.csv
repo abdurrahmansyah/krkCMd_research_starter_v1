@@ -1,0 +1,4 @@
+fold_id,byte_identical_blocks,orig_equals_copy_sha,heldout_overlap,all_finite
+0,True,True,0,True
+1,True,True,0,True
+2,True,True,0,True

@@ -1,0 +1,4 @@
+variant_id,updates_matched,schedule_equivalent,eligibility_status,reason
+HY03_SINGLE_RAW__AU04_UM01,True,True,ELIGIBLE,"Exact 6,400 == 6,400 updates; constant LR 0.001"
+HY03_DUAL_CONCAT__AU04_UM01,True,True,ELIGIBLE,"Exact 6,400 == 6,400 updates; constant LR 0.001"
+DL03__RP05__AU04_UM01,False,False,BLOCKED_UPDATE_COUNT_MISMATCH,"pytabkit 1.8.0 uses drop_last=True (70*127=8,890 != 140*63=8,820 updates/fold) AND coslog4/flat_cos schedules"

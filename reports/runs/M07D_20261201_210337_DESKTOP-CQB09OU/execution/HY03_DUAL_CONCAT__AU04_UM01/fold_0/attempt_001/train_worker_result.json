@@ -1,0 +1,16 @@
+{
+  "status": "COMPLETE",
+  "variant_id": "HY03_DUAL_CONCAT__AU04_UM01",
+  "fold_id": 0,
+  "epochs_completed": 50,
+  "optimizer_steps": 6400,
+  "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M07D_20261201_210337_DESKTOP-CQB09OU\\artifacts\\HY03_DUAL_CONCAT__AU04_UM01__fold_0.pt",
+  "artifact_sha256": "F767984C1AB5BFBBADB0F524438F3743200B7E30566A609F60C7DAF96A9F74E3",
+  "reload_max_diff_um": 0.0,
+  "pop_sha256": "9EFDB9ABC4A1AC538171521A7A81F99CD83B2239D325B73894D3B82C72EDFA0F",
+  "ids_sha256": "6744063CD7F55E4F97FF7306BC152F39D25C2953E01FBF82BCB4A2EF357DCF65",
+  "train_sec": 182.43700000000536,
+  "total_sec": 185.84299999999348,
+  "peak_cuda_alloc_mb": 262.09375,
+  "peak_cuda_res_mb": 302.0
+}

@@ -1,0 +1,5 @@
+model_family,case,n_rows,batch_size,drop_last,batches_per_epoch
+HY03,AU00_syn_8160,8160,128,False,64
+HY03,AU04_syn_16320,16320,128,False,128
+DL03_RealMLP,AU00_drop_last_True,8160,128,True,63
+DL03_RealMLP,AU04_drop_last_True,16320,128,True,127
