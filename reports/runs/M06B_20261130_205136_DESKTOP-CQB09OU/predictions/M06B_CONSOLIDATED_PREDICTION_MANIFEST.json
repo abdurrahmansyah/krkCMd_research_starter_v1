@@ -1,0 +1,10 @@
+{
+  "inherited_m06_accepted_pairs": 221,
+  "inherited_m06_accepted_rows": 676260,
+  "inherited_m06_predictions_gz": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M06_20261130_182450_DESKTOP-CQB09OU\\predictions\\M06_CONSOLIDATED_ROBUSTNESS_PREDICTIONS.csv.gz",
+  "inherited_m06_predictions_gz_sha256": "08B65A7E3EE7FD54A21D7F602F60744E87923587E590D98A65E83C43392772F0",
+  "new_m06b_accepted_pairs": 0,
+  "new_m06b_accepted_rows": 0,
+  "consolidated_total_accepted_pairs": 221,
+  "consolidated_total_accepted_rows": 676260
+}

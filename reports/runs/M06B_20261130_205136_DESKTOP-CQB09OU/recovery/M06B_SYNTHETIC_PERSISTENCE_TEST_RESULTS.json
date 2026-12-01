@@ -1,0 +1,18 @@
+{
+  "DL02": {
+    "status": "PASS",
+    "max_pred_diff": 0.0,
+    "max_tensor_diff": 0.0,
+    "artifact_size_bytes": 684029,
+    "n_tensors": 53,
+    "param_count": 164607
+  },
+  "RF05": {
+    "status": "PASS",
+    "max_pred_diff": 0.0,
+    "max_tensor_diff": 0.0,
+    "artifact_size_bytes": 290413,
+    "n_tensors": 23,
+    "param_count": 70113
+  }
+}

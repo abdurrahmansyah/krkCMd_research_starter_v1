@@ -1,0 +1,16 @@
+{
+  "model_id": "FM04",
+  "tolerance_um": 0.01,
+  "max_abs_diff_um": 52.64370727539068,
+  "mean_abs_diff_um": 4.830594048157237,
+  "rmse_diff_um": 7.247520938678033,
+  "p95_abs_diff_um": 15.342388916015604,
+  "outside_tolerance": 3049,
+  "hist_mae_um": 23.90256453464134,
+  "retry_mae_um": 24.04235566439161,
+  "hist_rmse_um": 40.65062417459175,
+  "retry_rmse_um": 40.67485682875375,
+  "hist_ccc": 0.9590926366963607,
+  "retry_ccc": 0.9591738668655039,
+  "status": "BLOCKED_CLEAN_PARITY"
+}

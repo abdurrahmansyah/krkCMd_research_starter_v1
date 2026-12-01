@@ -1,0 +1,22 @@
+{
+  "model_id": "DL02",
+  "status": "PASS",
+  "best_epoch": 20,
+  "param_count": 164607,
+  "device": "cuda:0",
+  "epoch_select_sec": 210.1912,
+  "refit_sec": 170.6292,
+  "save_sec": 0.0226,
+  "load_sec": 0.0127,
+  "predict_sec": 0.6505,
+  "peak_cuda_alloc_mb": 2274.681,
+  "peak_cuda_res_mb": 5116.0,
+  "reload_probe_max_diff": 0.0,
+  "artifact_meta": {
+    "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M06B_20261130_205136_DESKTOP-CQB09OU\\recovery\\DL02\\DL02_M06B_recovered_attempt_001.pt",
+    "size_bytes": 683517,
+    "sha256": "26E28D4FC91D0B13D1B101C835FE00C08F7AA69E04DAB0AB9CF4AAD524E454E0",
+    "n_tensors": 53,
+    "param_count": 164607
+  }
+}

@@ -1,0 +1,8 @@
+model_id: FM04
+authorized_retry_count: 1
+approval_basis: D-014E
+seed_before_fit: 42
+seed_in_predict: 42
+parity_tolerance_um: 0.01
+require_all_rows_within_tolerance: true
+timeout_sec: 3600

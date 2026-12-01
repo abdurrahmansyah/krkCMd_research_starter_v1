@@ -1,0 +1,5 @@
+stage,candidate,motivating_weakness,approval_required
+M07A,SNV / 1st-Derivative Preprocessing,Contrast P10_contrast_06 (130-142 um),True
+M07B,Train-Only Multi-Perturbation Augmentation,Tree/FM03 sensitivity to brightness/contrast/noise,True
+M07C,HY01-HY05 Custom/Hybrid Models,Clean vs Corrupted rank trade-off (FM03 vs DL04),True
+M07D,Ablation & Freeze Before Protocol B/C,Isolate preprocessing vs augmentation vs architecture,True

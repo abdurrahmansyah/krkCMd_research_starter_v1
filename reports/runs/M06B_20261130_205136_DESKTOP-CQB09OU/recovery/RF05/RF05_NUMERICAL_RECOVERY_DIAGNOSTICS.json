@@ -1,0 +1,8 @@
+{
+  "all_losses_finite": true,
+  "max_grad_norm": 4954.232421875,
+  "input_min": 0.0,
+  "input_max": 255.0,
+  "target_min_um": 0.0,
+  "target_max_um": 698.5
+}

@@ -1,0 +1,22 @@
+{
+  "model_id": "RF05",
+  "status": "PASS",
+  "best_epoch": 20,
+  "param_count": 70113,
+  "device": "cuda:0",
+  "epoch_select_sec": 14.867,
+  "refit_sec": 10.265,
+  "save_sec": 0.0145,
+  "load_sec": 0.0097,
+  "predict_sec": 0.0293,
+  "peak_cuda_alloc_mb": 111.964,
+  "peak_cuda_res_mb": 208.0,
+  "reload_probe_max_diff": 0.0,
+  "artifact_meta": {
+    "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M06B_20261130_205136_DESKTOP-CQB09OU\\recovery\\RF05\\RF05_M06B_recovered_attempt_001.pt",
+    "size_bytes": 290413,
+    "sha256": "BE67C4F40B38F09D0135FE513D326EE0BF50DD2EF368677472AB5C71C25FA76F",
+    "n_tensors": 23,
+    "param_count": 70113
+  }
+}

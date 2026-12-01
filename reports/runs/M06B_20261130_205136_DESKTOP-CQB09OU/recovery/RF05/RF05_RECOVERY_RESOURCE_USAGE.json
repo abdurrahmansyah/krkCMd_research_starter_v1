@@ -1,0 +1,10 @@
+{
+  "device": "cuda:0",
+  "epoch_select_sec": 14.867,
+  "refit_sec": 10.265,
+  "save_sec": 0.0145,
+  "load_sec": 0.0097,
+  "predict_sec": 0.0293,
+  "peak_cuda_alloc_mb": 111.964,
+  "peak_cuda_res_mb": 208.0
+}

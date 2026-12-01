@@ -1,0 +1,10 @@
+{
+  "protocol_a_train_total": 12216,
+  "m04a_inner_train_rows": 9774,
+  "m04a_inner_es_val_rows": 2442,
+  "m04a_worker_recorded_train_rows": -1,
+  "m06_retrieval_db_rows": 9774,
+  "val_rows_overlap": 0,
+  "tr_in_source_row_id_sha256": "2C7D290BB19FD0FE3FBE19239B59CB5694F462574BB9066B72665ECC044A26EB",
+  "exact_match_with_m06_ctx": true
+}

@@ -1,0 +1,14 @@
+model_id,env,runner_status,returncode,elapsed_sec,peak_rss_mb,peak_gpu_used_mb,suspend_detected,sum_predict_sec,cold_load_sec,context_sec,max_cuda_alloc_mb,max_cuda_res_mb
+RF01,baseline,,0,2.265,156.83,,False,0.0016,1.403,0.0,,
+RF02,baseline,,0,2.266,160.23,,False,0.0763,1.471,0.0,,
+ML01,baseline,,0,7.609,295.08,,False,1.1857,1.6554,0.0,,
+ML02,baseline,,0,7.422,277.29,,False,1.185,1.73,0.0,,
+ML04,boost,,0,2.875,289.17,,False,0.0838,1.6369,0.0,,
+ML05,boost,,0,2.469,165.8,,False,0.1342,1.4588,0.0,,
+ML06,boost,,0,1.438,114.09,,False,0.1304,0.6093,0.0,,
+SG06,signal_hydra,,0,205.312,11012.41,,False,199.1149,4.0521,0.0,0.0,0.0
+DL03,deep,,0,8.36,1081.2,,False,0.9438,5.6765,0.0,110.771,128.0
+DL05,deep,,0,5.094,824.0,,False,0.4423,0.1536,0.0,11.418,24.0
+DL04,tabr,,0,11.828,807.71,,False,6.8162,0.0077,0.0378,0.0,0.0
+SG04,signal_tf,,0,19.907,532.33,,False,12.9209,5.7529,0.0,,
+FM03,foundation,,0,1198.188,9893.68,,False,1186.2533,0.0,6.431,11969.359,16926.0

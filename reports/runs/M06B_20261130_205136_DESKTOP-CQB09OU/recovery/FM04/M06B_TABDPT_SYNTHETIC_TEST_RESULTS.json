@@ -1,0 +1,7 @@
+{
+  "unseeded_fit_max_abs_diff": 3.5024566650390625,
+  "seeded_fit_max_abs_diff": 0.0,
+  "torch_version": "2.9.1+cu128",
+  "cuda_available": true,
+  "device_name": "Quadro RTX 6000"
+}

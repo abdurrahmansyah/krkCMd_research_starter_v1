@@ -1,0 +1,11 @@
+{
+  "new_accepted_pairs": 0,
+  "new_accepted_rows": 0,
+  "diagnostic_parity_models": [
+    "DL02",
+    "RF05",
+    "FM04"
+  ],
+  "diagnostic_parity_rows": 9180,
+  "diagnostic_parity_gz_sha256": "63227308A056235C4F14D1B27F8A24FEA3CC419D4778480F02222C28B2F59D8F"
+}

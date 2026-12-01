@@ -1,0 +1,12 @@
+contract_version: '1.0'
+frozen_before_actual_recovery: true
+models:
+- DL02
+- RF05
+elementwise_abs_tolerance_um: 0.05
+require_all_rows_within_tolerance: true
+rationale: Exact same workstation, PyTorch 2.9.1+cu128, and seed=42; allows minor
+  float32 CUDA kernel accumulation up to 0.05 um while rejecting divergent training
+  trajectories.
+acceptance_policy: 'D-014D: Do not relax tolerance after observing results; if outside
+  tolerance, mark RECOVERED_PARITY_FAIL and exclude from corruption sweep.'

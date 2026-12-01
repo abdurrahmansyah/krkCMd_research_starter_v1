@@ -219,3 +219,35 @@
 ## D-013I — M06 Stop Gate (2026-11-30)
 - Status: APPROVED BY RESEARCHER
 - Decision: Restrict M06 to comparative robustness evaluation. Do not execute additional HPO, robustness augmentation training, `HY01–HY05` development, Protocol B outer evaluation, five-fold sensitivity evaluation, LOSO, or original AED/DLM reproduction. Stop after M06 and await researcher review before M07.
+
+## D-014A — M06 Partial Evidence Acceptance (2026-11-30)
+- Status: APPROVED BY RESEARCHER
+- Decision: Accept the 13 complete robustness models and 676,260 valid predictions produced during M06 (`M06_20261130_182450_DESKTOP-CQB09OU`). Do not repeat any completed model-condition pair.
+
+## D-014B — DL02 Controlled Artifact Recovery (2026-11-30)
+- Status: APPROVED BY RESEARCHER
+- Decision: Authorize one exact-procedure recovery refit of `DL02` FT-Transformer preserving the frozen M05C configuration, random seed, training/inner-validation memberships, epoch-selection and full-training refit procedure, backend, preprocessing, and target transformation, persisting actual fitted weights and preprocessing state.
+
+## D-014C — RF05 Controlled Artifact Recovery (2026-11-30)
+- Status: APPROVED BY RESEARCHER
+- Decision: Authorize one exact-procedure recovery refit of `RF05` DLM architecture-based retraining preserving the frozen M05C configuration, SGD optimizer, learning rate, momentum, scaling, `pi2mi` target conversion, architecture, random seed, backend, and training membership, persisting actual fitted weights and preprocessing state.
+
+## D-014D — Recovered Artifact Identity Policy (2026-11-30)
+- Status: APPROVED BY RESEARCHER
+- Decision: Verify clean-prediction parity against historical M05C predictions. If a recovered artifact falls outside the approved parity tolerance, preserve it as a distinct fitted artifact with its actual provenance, do not claim it is the original M05C artifact, do not include it in the accepted M06 full-sweep ranking, and do not execute its corruption sweep without additional researcher approval.
+
+## D-014E — TabDPT Parity Recovery (2026-11-30)
+- Status: APPROVED BY RESEARCHER
+- Decision: Audit `FM04` source, checkpoint, labeled context, RNG, retrieval, batch handling, native preprocessing, and backend; authorize one controlled clean-validation retry using the identical scientific configuration. If clean parity fails again, preserve `BLOCKED_CLEAN_PARITY` with no automatic retries.
+
+## D-014F — Missing-Condition Robustness Closure (2026-11-30)
+- Status: APPROVED BY RESEARCHER
+- Decision: Execute only missing M06 conditions for `DL02`, `RF05`, and `FM04` (`P02_bright_p20`, `P03_contrast_08`, `P06_gnoise_10`, `P16_combined` for `FM04`) that successfully pass the required readiness and clean-parity gates, using identical M06 evaluation data and condition fingerprints.
+
+## D-014G — Reproducibility Corrective Closure (2026-11-30)
+- Status: APPROVED BY RESEARCHER
+- Decision: Complete actual inference, metric aggregation, resource records, and source provenance; correct documentation to reflect `796` zero-width and `2,264` positive-width validation observations; and verify exact `DL04` TabR historical training membership using actual `source_row_id` evidence.
+
+## D-014H — M06B Stop Gate (2026-11-30)
+- Status: APPROVED BY RESEARCHER
+- Decision: Do not perform HPO, robustness augmentation training, `HY01–HY05` development, Protocol B outer evaluation, five-fold sensitivity evaluation, LOSO, additional inferential statistical testing, or Reference Track execution. Stop after M06B and await researcher review before M07.

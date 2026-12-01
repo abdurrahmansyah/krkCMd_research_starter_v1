@@ -1,0 +1,4 @@
+model_id,attempt_id,authorization_ref,start_utc,end_utc,elapsed_sec,stage,actual_data_accessed,fitting_started,inference_started,attempt_consumed,outcome,failure_reason
+DL02,DL02_recovery_001,D-014B,2026-11-30T13:55:29.506455+00:00,2026-11-30T14:01:55.823560+00:00,386.234,COMPLETE_WITH_PARITY_CHECK,True,True,True,True,RECOVERED_PARITY_FAIL,3023/3060 rows outside 0.05 um
+RF05,RF05_recovery_001,D-014C,2026-11-30T14:01:55.840738+00:00,2026-11-30T14:02:25.638505+00:00,29.719,COMPLETE_WITH_PARITY_CHECK,True,True,True,True,RECOVERED_PARITY_FAIL,3058/3060 rows outside 0.05 um
+FM04,FM04_retry_001,D-014E,2026-11-30T14:02:25.655530+00:00,2026-11-30T14:33:59.773429+00:00,1894.016,CLEAN_RETRY_COMPLETE,True,False,True,True,BLOCKED_CLEAN_PARITY,3049/3060 rows outside 0.01 um

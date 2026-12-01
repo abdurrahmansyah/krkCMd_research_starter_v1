@@ -1,0 +1,11 @@
+{
+  "input_normalization": "train_zero_center",
+  "target_scale_pi2mi": 3.96875,
+  "optimizer": "SGD",
+  "lr": 0.001,
+  "momentum": 0.9,
+  "batch_size": 128,
+  "max_epochs": 50,
+  "early_stopping_patience": 15,
+  "seed": 42
+}

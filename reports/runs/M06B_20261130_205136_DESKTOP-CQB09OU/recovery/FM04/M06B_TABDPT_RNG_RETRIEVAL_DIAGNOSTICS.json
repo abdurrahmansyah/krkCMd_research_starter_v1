@@ -1,0 +1,10 @@
+{
+  "root_cause_identified": "TabDPTRegressor.fit() invokes torch.pca_lowrank(train_x, q=128) using the unseeded global PyTorch RNG; predict(..., seed=42) does not seed fit().",
+  "historical_m04b_worker_seeded_before_fit": false,
+  "m06_worker_seeded_before_fit": false,
+  "unseeded_fit_max_abs_diff": 3.5024566650390625,
+  "seeded_fit_max_abs_diff": 0.0,
+  "torch_version": "2.9.1+cu128",
+  "cuda_available": true,
+  "device_name": "Quadro RTX 6000"
+}

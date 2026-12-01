@@ -1,0 +1,9 @@
+component,m04b,m06,match
+normalizer,standard,standard,True
+feature_reduction,pca,pca,True
+context_reduction,retrieval,retrieval,True
+n_ensembles,8,8,True
+context_size,2048,2048,True
+batch_size,128,128,True
+seed_in_predict,42,42,True
+torch_seed_before_fit,NOT_SET_UNSEEDED,NOT_SET_UNSEEDED,False

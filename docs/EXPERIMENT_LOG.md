@@ -189,3 +189,18 @@ Append-only log. Do not rewrite old results.
   - #6 `DL05` TabM (M04A): `40.3153`; #7 `ML06` CatBoost: `41.2856`; #8 `FM03` TabICLv2: `41.8008`; #9 `DL03` RealMLP: `41.8481`; #10 `SG04` LITETime: `55.0452`; #11 `SG06` MultiROCKET-HYDRA: `55.9962`; #12 `RF02` Linear Regression: `70.8386`; #13 `RF01` Dummy Mean: `120.2711` (`0.0%` deg).
 - Verification: Independent MAE/RMSE recomputation `max_diff=0.0` across all 221 pairs; `04_M06_comparative_robustness_analysis.ipynb` executed & exported to HTML (`exit=0`).
 - Next: Stop after M06 and await researcher review of `for_review/result_run_15_M06.md`, `M06_review_package.zip`, and `M06_prediction_evidence.zip` before M07, recovery refits (`DL02`/`RF05`), or Protocol B/C.
+
+## EXP-013 — Milestone M06B: Controlled Artifact Recovery, Foundation Parity & Comparative Robustness Closure
+- Date: 2026-11-30
+- Run ID: `M06B_20261130_205136_DESKTOP-CQB09OU` (Continuation of `M06_20261130_182450_DESKTOP-CQB09OU`)
+- Status: PARTIAL (All 13 inherited M06 full-sweep models / 221 pairs / 676,260 rows verified intact; DL02 & RF05 recovered full `.pt` state_dicts with 0.0 reload diff but failed frozen 0.05 µm historical clean-parity gate [`RECOVERED_PARITY_FAIL`]; FM04 TabDPT seeded retry failed frozen 0.01 µm clean-parity gate [`BLOCKED_CLEAN_PARITY`]; 0 unauthorized corrupted conditions executed)
+- Approved Governance: `D-009A–J`, `D-010A–E`, `D-011A–J`, `D-012A–F`, `D-013A–I`, `D-014A–H` (`docs/DECISIONS.md`).
+- Corrective Reproducibility Closure (`D-014G`):
+  - Zero-width validation count verified as **`796`** (`2,264` positive-width, `3,060` total) — Run 15 prose `770` was documentation-only.
+  - `DL04` TabR inner-training & retrieval DB membership verified as **`9,774`** rows (`0` val/test overlap) — Run 15 prose `9,772` was a typo.
+  - Complete source provenance, resource reconciliation, and independent NumPy metric recomputation (`max_diff=2.84e-14`) completed.
+- Recovery & Parity Outcomes (1 attempt each, kept strictly separate as diagnostic evidence):
+  - `DL02` FT-Transformer: `DL02_M06B_recovered_attempt_001.pt` persisted (`best_epoch=20` vs `17`), `recovered_mae=16.9424 µm` vs `18.3181 µm`, `max_abs_diff=75.72 µm` -> `RECOVERED_PARITY_FAIL`.
+  - `RF05` DLM Retrained: `RF05_M06B_recovered_attempt_001.pt` persisted (`best_epoch=20` vs `2`, finite losses/grads), `recovered_mae=46.9649 µm` vs `23.8665 µm`, `max_abs_diff=194.16 µm` -> `RECOVERED_PARITY_FAIL`.
+  - `FM04` TabDPT: Root cause proved (`torch.pca_lowrank` in `fit()` used unseeded global PyTorch RNG); seeded retry `mae=24.0424 µm` vs `23.9026 µm`, `max_abs_diff=52.64 µm` -> `BLOCKED_CLEAN_PARITY`.
+- Next: Stop after M06B and await researcher review of `for_review/result_run_16_M06B.md`, `M06B_review_package.zip`, and `M06B_prediction_evidence.zip` before M07, stochastic/recovered-model evaluation, or Protocol B/C.

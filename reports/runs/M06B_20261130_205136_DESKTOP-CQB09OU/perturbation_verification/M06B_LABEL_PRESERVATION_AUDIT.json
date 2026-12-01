@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "validation_rows": 3060,
+  "val_y_true_sha256": "42302CC5608A154C254121F395982282451871D42212A67C626E13FECAE28F96",
+  "val_source_row_id_sha256": "0E1B83E59F548CEF755EA8340D595C60362016C6949DD4284389AA2E31470DF5",
+  "note": "MANwidth target labels and source_row_id ordering held strictly invariant across CLEAN and all 16 perturbations."
+}

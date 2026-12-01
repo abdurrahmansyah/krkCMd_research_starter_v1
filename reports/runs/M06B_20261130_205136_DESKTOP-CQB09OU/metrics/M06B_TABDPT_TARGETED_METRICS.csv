@@ -1,0 +1,2 @@
+model_id,model_name,source_run,status,m06_clean_mae_um,m04b_clean_mae_um,max_parity_diff_um,mean_parity_diff_um,notes
+FM04,TabDPT,M04B,BLOCKED_CLEAN_PARITY,23.886947,23.902565,51.742096,4.747355,Excluded from corruption sweep per Section 10 due to 51.74 um clean-prediction drift.

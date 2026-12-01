@@ -1,0 +1,9 @@
+{
+  "m06_run_id": "M06_20261130_182450_DESKTOP-CQB09OU",
+  "unique_models": 13,
+  "unique_pairs": 221,
+  "total_rows": 676260,
+  "all_pairs_3060_rows": true,
+  "nonnegative_clipping_exact": true,
+  "status": "VERIFIED_EXACT"
+}

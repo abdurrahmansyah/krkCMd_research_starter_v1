@@ -1,0 +1,4 @@
+model_id,status,eligible_for_missing_conditions,reason
+DL02,RECOVERED_PARITY_FAIL,False,Exact reload PASS; clean parity FAIL (max_diff=75.7179 um > 0.05 um)
+RF05,RECOVERED_PARITY_FAIL,False,Exact reload PASS; clean parity FAIL (max_diff=194.1591 um > 0.05 um)
+FM04,BLOCKED_CLEAN_PARITY,False,Seeded fit parity FAIL (max_diff=52.6437 um > 0.01 um; M04B used unseeded torch.pca_lowrank)

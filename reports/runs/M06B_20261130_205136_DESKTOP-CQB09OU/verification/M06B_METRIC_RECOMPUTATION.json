@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "pairs_verified": 221,
+  "total_rows_verified": 676260,
+  "verified_zero_width_val_rows": 796,
+  "verified_positive_width_val_rows": 2264,
+  "max_mae_diff": 2.842170943040401e-14,
+  "max_rmse_diff": 2.842170943040401e-14,
+  "max_clipped_mae_diff": 2.842170943040401e-14
+}

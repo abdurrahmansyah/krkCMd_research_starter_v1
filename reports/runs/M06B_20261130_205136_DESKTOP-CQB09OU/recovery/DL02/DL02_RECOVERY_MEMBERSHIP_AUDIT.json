@@ -1,0 +1,7 @@
+{
+  "epoch_selection_opt_rows": 8160,
+  "epoch_selection_es_rows": 4056,
+  "full_refit_rows": 12216,
+  "val_rows": 3060,
+  "test_rows_exposed": 0
+}

@@ -1,0 +1,9 @@
+{
+  "model_id": "FM04",
+  "status": "RETRY_EXECUTED",
+  "load_sec": 1.4631,
+  "context_sec": 0.2088,
+  "predict_sec": 1887.6302,
+  "peak_cuda_alloc_mb": 8169.26,
+  "peak_cuda_res_mb": 10864.0
+}

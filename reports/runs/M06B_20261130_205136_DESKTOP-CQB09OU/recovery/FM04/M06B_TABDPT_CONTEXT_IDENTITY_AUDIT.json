@@ -1,0 +1,7 @@
+{
+  "context_rows": 12216,
+  "val_rows": 3060,
+  "feature_count": 501,
+  "dtype": "float32",
+  "test_rows_exposed": 0
+}

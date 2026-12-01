@@ -1,0 +1,4 @@
+model_id,stage,runner_status,returncode,elapsed_sec,peak_rss_mb,peak_gpu_used_mb,peak_cuda_alloc_mb,peak_cuda_res_mb
+DL02,recovery_refit,,0,386.234,1215.26,,2274.681,5116.0
+RF05,recovery_refit,,0,29.719,1233.73,,111.964,208.0
+FM04,clean_retry,,0,1894.016,1697.26,,8169.26,10864.0
