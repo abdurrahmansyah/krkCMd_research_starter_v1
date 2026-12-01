@@ -1,0 +1,12 @@
+{
+  "returncode": 0,
+  "timed_out": false,
+  "suspend_detected": false,
+  "max_poll_gap_sec": 0.313,
+  "violation_reason": null,
+  "elapsed_sec": 428.125,
+  "peak_rss_bytes": 1341591552,
+  "peak_rss_mb": 1279.441,
+  "peak_vram_delta_bytes": 533725184,
+  "peak_vram_delta_mib": 509.0
+}

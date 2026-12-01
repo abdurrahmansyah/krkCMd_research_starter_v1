@@ -1,0 +1,38 @@
+{
+  "HY03-V01": {
+    "deterministic_ok": true,
+    "init_full_sha_match": true,
+    "final_full_sha_match": true,
+    "final_full_sha": "539C6FFA57305911110878AE64B9449EB2B27115BD7B13AAA709832D079D54BC"
+  },
+  "HY03-V02": {
+    "deterministic_ok": true,
+    "init_full_sha_match": true,
+    "final_full_sha_match": true,
+    "final_full_sha": "539C6FFA57305911110878AE64B9449EB2B27115BD7B13AAA709832D079D54BC"
+  },
+  "HY03-V03": {
+    "deterministic_ok": true,
+    "init_full_sha_match": true,
+    "final_full_sha_match": true,
+    "final_full_sha": "48A3E52501CB6695BE7D7A76EB9FFDD59FCBF6FC76B1DC60A11C88E5A4A79357"
+  },
+  "HY03-V04": {
+    "deterministic_ok": true,
+    "init_full_sha_match": true,
+    "final_full_sha_match": true,
+    "final_full_sha": "1F9EBB3D38849238E8ADF7CE3D1E56F7D2BB88428DB20AC61AE49D45D77AE3EB"
+  },
+  "HY03-V05": {
+    "deterministic_ok": true,
+    "init_full_sha_match": true,
+    "final_full_sha_match": true,
+    "final_full_sha": "1F9EBB3D38849238E8ADF7CE3D1E56F7D2BB88428DB20AC61AE49D45D77AE3EB"
+  },
+  "HY03-V06": {
+    "deterministic_ok": true,
+    "init_full_sha_match": true,
+    "final_full_sha_match": true,
+    "final_full_sha": "320ACEA83C3CAFEC0D52A9EDD3552123883A031205D5785644248DE693DADD11"
+  }
+}

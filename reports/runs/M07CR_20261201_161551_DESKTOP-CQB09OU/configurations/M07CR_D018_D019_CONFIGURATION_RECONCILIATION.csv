@@ -1,0 +1,5 @@
+setting,run20_m07c,run21_m07cr,governing_decision
+pooling_op,nn.AdaptiveAvgPool1d(8),"FixedLengthAdaptiveAvgPool1d(250,8) matmul",D-019B
+persistent_buffers,None,"pooling_weights [250,8] FP32",D-019E
+cpu_fallback,Allowed in Run 20 readiness,Removed; CUDA-only enforced,D-019F
+resource_plan,Hard-coded narrative,Evidence-derived representative profiling,D-019H

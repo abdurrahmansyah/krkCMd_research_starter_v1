@@ -1,0 +1,56 @@
+{
+  "all_verified": true,
+  "folds": [
+    {
+      "fold_id": 0,
+      "npz_path": "reports\\runs\\M07B_20261201_113741_DESKTOP-CQB09OU\\authorized_data\\fold_0_AU04_expanded.npz",
+      "n_original": 8160,
+      "n_augmented": 8160,
+      "n_expanded": 16320,
+      "historical_aug_sha256": "35AFACEBD38A51A0DCEDA24EA7565557CDBECAE337B3AFED8289CB9E6CDA34CD",
+      "actual_aug_sha256": "35AFACEBD38A51A0DCEDA24EA7565557CDBECAE337B3AFED8289CB9E6CDA34CD",
+      "strict_aug_hash_match": true,
+      "historical_expanded_hash_status": "HISTORICAL_EXPANDED_HASH_NOT_RECORDED",
+      "actual_expanded_sha256": "9EFDB9ABC4A1AC538171521A7A81F99CD83B2239D325B73894D3B82C72EDFA0F",
+      "exact_canonical_id_order": true,
+      "orig_half_exact_match_raw": true,
+      "y_orig_exact": true,
+      "y_aug_exact": true,
+      "verified": true
+    },
+    {
+      "fold_id": 1,
+      "npz_path": "reports\\runs\\M07B_20261201_113741_DESKTOP-CQB09OU\\authorized_data\\fold_1_AU04_expanded.npz",
+      "n_original": 8142,
+      "n_augmented": 8142,
+      "n_expanded": 16284,
+      "historical_aug_sha256": "A3F17C536C54A653C74FF85296161111955CA1CA07152B6C37A4874D7537E2EF",
+      "actual_aug_sha256": "A3F17C536C54A653C74FF85296161111955CA1CA07152B6C37A4874D7537E2EF",
+      "strict_aug_hash_match": true,
+      "historical_expanded_hash_status": "HISTORICAL_EXPANDED_HASH_NOT_RECORDED",
+      "actual_expanded_sha256": "33DA3B9BE7992DB8CC889CA2D106B320B34B5B877A75D0BF141007FC16F9A2AC",
+      "exact_canonical_id_order": true,
+      "orig_half_exact_match_raw": true,
+      "y_orig_exact": true,
+      "y_aug_exact": true,
+      "verified": true
+    },
+    {
+      "fold_id": 2,
+      "npz_path": "reports\\runs\\M07B_20261201_113741_DESKTOP-CQB09OU\\authorized_data\\fold_2_AU04_expanded.npz",
+      "n_original": 8130,
+      "n_augmented": 8130,
+      "n_expanded": 16260,
+      "historical_aug_sha256": "A4B36E19AC625A1B344104C6C21E762D8CFA20E536A14B47BC0B069F46E3DBD7",
+      "actual_aug_sha256": "A4B36E19AC625A1B344104C6C21E762D8CFA20E536A14B47BC0B069F46E3DBD7",
+      "strict_aug_hash_match": true,
+      "historical_expanded_hash_status": "HISTORICAL_EXPANDED_HASH_NOT_RECORDED",
+      "actual_expanded_sha256": "A4224DF51412CA3087E15F382402E5F4C6B7D2FF63F29FE275126051A0EA5933",
+      "exact_canonical_id_order": true,
+      "orig_half_exact_match_raw": true,
+      "y_orig_exact": true,
+      "y_aug_exact": true,
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+run_id: M07CR_20261201_161551_DESKTOP-CQB09OU
+architecture_version: HY03_v1.1_DeterministicEquivalentPooling
+variants:
+- HY03-V01
+- HY03-V02
+- HY03-V03
+- HY03-V04
+- HY03-V05
+- HY03-V06
+max_attempts: 18
+per_attempt_sec: 1800
+cumulative_sec: 32400.0
+schedule: Fold 0..2 x HY03-V01..V06

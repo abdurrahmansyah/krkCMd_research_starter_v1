@@ -1,0 +1,8 @@
+n_features: 501
+raw_scaling: x / 255.0 -> float32 [B,1,501]
+snv_source: src/features/m07a_representations.py:apply_representation(RP02) -> float32
+  [B,1,501]
+target_standardization:
+  dtype: float64
+  ddof: 0
+  scale_floor: 1.0e-08

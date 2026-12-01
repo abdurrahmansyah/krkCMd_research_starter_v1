@@ -1,0 +1,7 @@
+variant_id,model_id,architecture_id,stream_mode,augmentation_code,expected_params,authorized,architecture_version
+HY03-V01,HY03,HY03_SINGLE_RAW,raw,AU00,63169,True,HY03_v1.1_DeterministicEquivalentPooling
+HY03-V02,HY03,HY03_SINGLE_RAW,raw,AU04,63169,True,HY03_v1.1_DeterministicEquivalentPooling
+HY03-V03,HY03,HY03_SINGLE_SNV,snv,AU04,63169,True,HY03_v1.1_DeterministicEquivalentPooling
+HY03-V04,HY03,HY03_DUAL_CONCAT,dual_concat,AU00,126273,True,HY03_v1.1_DeterministicEquivalentPooling
+HY03-V05,HY03,HY03_DUAL_CONCAT,dual_concat,AU04,126273,True,HY03_v1.1_DeterministicEquivalentPooling
+HY03-V06,HY03,HY03_DUAL_GATED,dual_gated,AU04,132481,True,HY03_v1.1_DeterministicEquivalentPooling

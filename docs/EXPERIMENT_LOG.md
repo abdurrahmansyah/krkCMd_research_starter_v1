@@ -258,3 +258,20 @@ Append-only log. Do not rewrite old results.
   - Strict CUDA Determinism (`torch.use_deterministic_algorithms(True, warn_only=False)`): **`BLOCKED_DETERMINISM`** for all `6` variants (`HY03-V01`..`V06`) due to `RuntimeError: adaptive_avg_pool2d_backward_cuda does not have a deterministic implementation` from `nn.AdaptiveAvgPool1d(8)`.
   - Per Section 25 (`Determinism failure policy`), strict determinism was NOT weakened, pooling was NOT substituted, CPU fallback was NOT used, and actual-data fitting was NOT started.
 - Next: Stop after M07C `BLOCKED` closure and await researcher decision (`M07D_RESEARCHER_APPROVAL_REQUIRED.md`) on whether to replace `AdaptiveAvgPool1d(8)` with deterministic `AvgPool1d` or approve `warn_only=True` for that CUDA op.
+
+## EXP-018 — Milestone M07C-R: Deterministic Equivalent Pooling Recovery & Bounded HY03 Scientific Continuation
+- Date: 2026-12-01
+- Run ID: `M07CR_20261201_161551_DESKTOP-CQB09OU`
+- Parent Run: `M07C_20261201_154448_DESKTOP-CQB09OU` (`BLOCKED_DETERMINISM`, preserved unchanged)
+- Status: `COMPLETE` (`18 / 18` grouped inner-CV fits accepted via 16-point gate, `306 / 306` fold-condition evaluations, `1,246,032` new OOF prediction rows, `18 / 18` fitted `.pt` artifacts persisted & reload-verified `<= 1e-5 µm`, `4,525.37 s` / `32,400.0 s` cumulative time).
+- Approved Governance: `D-009A–J` through `D-019A–L` (`docs/DECISIONS.md`).
+- Pooling Recovery (`HY03_v1.1_DeterministicEquivalentPooling`): Replaced `nn.AdaptiveAvgPool1d(8)` with persistent `250 x 8` `torch.matmul` buffer (`256` nonzeros of `1/32`); CPU float64 (`max_fwd=2.84e-14`, `max_grad=0.0`) & CUDA FP32 (`max_fwd=3.05e-5`, `max_grad=1.49e-8`) equivalence `PASS`; strict CUDA `torch.use_deterministic_algorithms(True, warn_only=False)` `PASS` across all `6 / 6` variants (`SYNTHETIC_READY`).
+- Key Pooled OOF Findings (`n = 12,216` per condition; `3,167` zero-width / `9,049` positive-width):
+  - `HY03-V05` (Dual Concat, `AU04`): `23.2967 µm` clean / `26.4306 µm` mean corrupted / `32.8748 µm` worst (`P08_bright_m40`).
+  - `HY03-V02` (Single Raw, `AU04`): `22.0692 µm` clean / `26.7493 µm` mean corrupted / `34.2710 µm` worst (`P08_bright_m40`).
+  - `HY03-V06` (Dual Gated, `AU04`): `21.2789 µm` clean / `26.7580 µm` mean corrupted / `35.5077 µm` worst (`P10_contrast_06`).
+  - `HY03-V03` (Single SNV, `AU04`): `27.4834 µm` clean / `29.3602 µm` mean corrupted / `36.9812 µm` worst (`P14_impulse_002`).
+  - `HY03-V01` (Single Raw, `AU00`): `17.0088 µm` clean / `41.1822 µm` mean corrupted; `HY03-V04` (Dual Concat, `AU00`): `17.1536 µm` clean / `41.2779 µm` mean corrupted.
+  - **Global Pareto Comparison (Frontier B & C):** Zero `HY03` variants enter the global Pareto frontier; conventional augmented baselines (`ML05__RP05__AU04` `20.96 / 24.18`, `ML01__RP05__AU04` `20.93 / 24.27`, `ML01__RP05__AU02` `19.77 / 24.52`, `ML01__RP05__AU01` `18.18 / 26.43`, `ML01__RP00__AU00` `14.68 / 38.97`) dominate `HY03` in accuracy, robustness, and runtime.
+- Verification: Independent NumPy recomputation `PASS` (`1,246,032` rows, `max_mae_diff=1.421e-14 µm`, `max_rmse_diff=1.421e-14 µm`); `08_M07CR_HY03_custom_architecture_analysis.ipynb` executed & exported to HTML (`exit=0`).
+- Next: Stop after Run 21 (`M07C-R`) and await explicit researcher review before M07D ablations, candidate selection, or Protocol B/C.

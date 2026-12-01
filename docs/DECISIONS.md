@@ -419,3 +419,51 @@
 ## D-018L — M07C Stop Gate (2026-12-01)
 - Status: APPROVED BY RESEARCHER
 - Decision: Do not execute HPO, new augmentation generation, M07D ablations, `HY01/02/04/05`, stacking, zero-aware loss, final refit, historical val/test evaluation, Protocol B/C, or Reference Track. Stop after M07C and await explicit researcher review before M07D.
+
+## D-019A — Run 20 Blocked Checkpoint Acceptance (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Accept Run 20 (`M07C_20261201_154448_DESKTOP-CQB09OU`) as `BLOCKED_DETERMINISM`. Preserve Stage A–D evidence and zero scientific fitting count.
+
+## D-019B — Deterministic Equivalent Pooling (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Replace native `AdaptiveAvgPool1d(8)` on length `250` with a mathematically equivalent fixed non-trainable `250 x 8` matrix (`torch.matmul`, persistent registered buffer, exact adaptive window semantics).
+
+## D-019C — Pooling Equivalence Gate (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Require synthetic forward and gradient equivalence against original adaptive pooling semantics within frozen tolerances: CPU float64 (`rtol=1e-10, atol=1e-12`) and CUDA FP32 (`rtol=1e-5, atol=1e-6`).
+
+## D-019D — Strict Determinism Preservation (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Preserve CUDA FP32 and `torch.use_deterministic_algorithms(True, warn_only=False)`. Do not authorize `AvgPool1d(31, 31)`, `warn_only=True`, AMP, TF32, scientific CPU fallback, or environment changes.
+
+## D-019E — Architecture Identity Amendment (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Create versioned `HY03_v1.1_DeterministicEquivalentPooling` preserving all 6 `HY03` variants, trainable parameter counts (`61,056 / 63,169 / 126,273 / 132,481`), and all 32 permanent model IDs.
+
+## D-019F — Corrective Implementation Closure (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Remove silent CPU fallback, preserve Run 20 initialization RNG semantics, and replace hard-coded resource feasibility conclusions with evidence-derived statuses.
+
+## D-019G — Bounded Synthetic Recovery (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Authorize one bounded synthetic recovery cycle covering pooling equivalence, tensor shapes, parameter/buffer counts, finite optimization, repeated deterministic fingerprints, persistence, and `<= 1e-5 µm` reload parity.
+
+## D-019H — Representative Resource Profiling (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Profile the actual DataLoader-backed training path and non-training overheads on CUDA rather than using GPU-resident batches or an assumed fixed 15-second overhead.
+
+## D-019I — Scientific Execution Infrastructure (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Complete isolated training/inference workers, `resource_policy.py` watchdog integration, persistent budget ledger, atomic 16-point acceptance gate, and source dependency closure before actual-data fitting.
+
+## D-019J — Conditional Scientific Continuation (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: After all critical gates pass, execute the 6 approved `HY03` variants on the M05 3-fold inner CV, 3 verified `AU04` matrices, and 51 canonical M07A evaluation matrices using D-018 metrics.
+
+## D-019K — Remaining Compute Authorization (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Use the unconsumed D-018K budget (`18` primary fits, `306` evals, `1,246,032` rows, `18` artifacts, `1,800 s` per attempt, `32,400 s` cumulative) with no automatic retry or extension.
+
+## D-019L — M07C-R Stop Gate (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: If recovery or resource gates fail, stop affected work; if continuation succeeds, stop for M07D review without executing M07D ablations, `HY01/02/04/05`, HPO, refit, Protocol B/C, or Reference Track.

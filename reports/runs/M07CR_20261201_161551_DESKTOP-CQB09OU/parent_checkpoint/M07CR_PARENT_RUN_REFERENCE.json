@@ -1,0 +1,9 @@
+{
+  "parent_run_id": "M07C_20261201_154448_DESKTOP-CQB09OU",
+  "parent_status": "BLOCKED_DETERMINISM",
+  "parent_review_zip": "for_review\\M07C_review_package.zip",
+  "parent_review_zip_sha256": "85FC0DB18ECDF298C34548362E6BA3EB9E53677FCD3A89B5412E4473698A8B27",
+  "expected_parent_sha256": "85FC0DB18ECDF298C34548362E6BA3EB9E53677FCD3A89B5412E4473698A8B27",
+  "parent_archive_match": true,
+  "parent_zip_entries": 67
+}

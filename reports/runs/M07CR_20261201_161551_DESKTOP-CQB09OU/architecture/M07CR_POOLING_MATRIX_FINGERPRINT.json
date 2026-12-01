@@ -1,0 +1,22 @@
+{
+  "shape": [
+    250,
+    8
+  ],
+  "total_elements": 2000,
+  "nonzero_elements": 256,
+  "col_sums": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "row_min_contributions": 1,
+  "positions_in_two_bins": 6,
+  "raw_fp32_bytes": 8000,
+  "w32_sha256": "B3FBF7152D794297BDEBEFF5204EF5C147A5DBAE6035AB2F084549D3C00A1110"
+}

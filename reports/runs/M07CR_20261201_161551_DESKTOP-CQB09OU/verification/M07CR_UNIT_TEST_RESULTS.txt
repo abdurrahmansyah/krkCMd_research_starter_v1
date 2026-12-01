@@ -1,0 +1,9 @@
+
+test_m07cr_acceptance_and_recomputation (tests.test_m07cr_recovery_and_hy03.TestM07CRRecoveryAndHY03.test_m07cr_acceptance_and_recomputation) ... ok
+test_pooling_matrix_contract_and_cpu_equivalence (tests.test_m07cr_recovery_and_hy03.TestM07CRRecoveryAndHY03.test_pooling_matrix_contract_and_cpu_equivalence) ... ok
+test_v11_params_buffers_and_init_parity (tests.test_m07cr_recovery_and_hy03.TestM07CRRecoveryAndHY03.test_v11_params_buffers_and_init_parity) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.038s
+
+OK

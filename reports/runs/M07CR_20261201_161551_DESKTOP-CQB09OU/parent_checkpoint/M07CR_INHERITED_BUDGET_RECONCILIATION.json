@@ -1,0 +1,10 @@
+{
+  "parent_consumed_attempts": 0,
+  "parent_used_cumulative_sec": 0.0,
+  "remaining_primary_fits": 18,
+  "remaining_evals": 306,
+  "remaining_prediction_rows": 1246032,
+  "remaining_artifacts": 18,
+  "per_attempt_ceiling_sec": 1800.0,
+  "remaining_cumulative_sec": 32400.0
+}

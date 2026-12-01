@@ -1,0 +1,15 @@
+architecture_version: HY03_v1.1_DeterministicEquivalentPooling
+shapes:
+- - 1
+  - 64
+  - 250
+- - 128
+  - 64
+  - 250
+cpu_float64_tol:
+  rtol: 1.0e-10
+  atol: 1.0e-12
+cuda_fp32_tol:
+  rtol: 1.0e-05
+  atol: 1.0e-06
+seed: 2026

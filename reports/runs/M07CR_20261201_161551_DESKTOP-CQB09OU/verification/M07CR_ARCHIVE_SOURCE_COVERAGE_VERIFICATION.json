@@ -1,0 +1,28 @@
+{
+  "sources_covered": 22,
+  "unique_sources": [
+    "scripts/generate_m07cr_figures_and_notebook.py",
+    "scripts/m07cr_worker.py",
+    "scripts/resource_policy.py",
+    "scripts/run_m07c_preflight.py",
+    "scripts/run_m07cr_experiment.py",
+    "scripts/run_m07cr_finalize_and_package.py",
+    "scripts/run_m07cr_pooling_equivalence.py",
+    "scripts/run_m07cr_preflight.py",
+    "scripts/run_m07cr_score_and_pareto.py",
+    "scripts/run_m07cr_synthetic_readiness.py",
+    "src/evaluation/m04a_data.py",
+    "src/evaluation/m06_data_and_perturbations.py",
+    "src/evaluation/m06_preflight.py",
+    "src/evaluation/m07c_hy03_persistence.py",
+    "src/evaluation/m07c_hy03_persistence_v1_1.py",
+    "src/evaluation/m07c_hy03_training_v1_1.py",
+    "src/features/m07a_representations.py",
+    "src/features/m07c_hy03_inputs.py",
+    "src/features/perturbations.py",
+    "src/models/hy03_multiscale_cnn.py",
+    "src/models/hy03_multiscale_cnn_v1_1.py",
+    "tests/test_m07cr_recovery_and_hy03.py"
+  ],
+  "status": "PASS"
+}

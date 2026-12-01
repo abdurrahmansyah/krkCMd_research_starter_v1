@@ -1,0 +1,22 @@
+framework: PyTorch
+environment: .venv-deep
+device: cuda:0
+precision: fp32
+optimizer: AdamW
+lr: 0.001
+weight_decay: 0.0001
+betas:
+- 0.9
+- 0.999
+eps: 1.0e-08
+lr_schedule: constant
+batch_size: 128
+epochs: 100
+early_stopping: false
+gradient_clipping: null
+drop_last: false
+shuffle: true
+num_workers: 0
+seed: 42
+loss: MSE_on_standardized_targets
+semantic_sha256: 15FBE336D3D8E99B442B00077A0CF615A20D7EED9D50CFF91B5AA2FDE09A211F

@@ -1,0 +1,7 @@
+variant_id,finite_ok,deterministic_ok,device
+HY03-V01,True,True,cuda:0
+HY03-V02,True,True,cuda:0
+HY03-V03,True,True,cuda:0
+HY03-V04,True,True,cuda:0
+HY03-V05,True,True,cuda:0
+HY03-V06,True,True,cuda:0

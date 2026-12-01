@@ -1,0 +1,9 @@
+{
+  "gate": "PASS",
+  "status": "PASS",
+  "cpu_f64_max_fwd_diff": 2.842170943040401e-14,
+  "cuda_fp32_max_fwd_diff": 3.0517578125e-05,
+  "cpu_f64_max_grad_diff": 0.0,
+  "cuda_fp32_max_grad_diff": 1.4901161193847656e-08,
+  "strict_cuda_determinism_backward_pass": true
+}

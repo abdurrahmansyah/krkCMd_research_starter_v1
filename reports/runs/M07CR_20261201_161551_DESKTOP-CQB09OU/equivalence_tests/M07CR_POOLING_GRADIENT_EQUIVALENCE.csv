@@ -1,0 +1,17 @@
+backend,shape,grad_fixture,max_abs_diff,violations,pass
+cpu_float64,"(1, 64, 250)",uniform,0.0,0,True
+cuda_fp32,"(1, 64, 250)",uniform,0.0,0,True
+cpu_float64,"(1, 64, 250)",signed,0.0,0,True
+cuda_fp32,"(1, 64, 250)",signed,0.0,0,True
+cpu_float64,"(1, 64, 250)",random,0.0,0,True
+cuda_fp32,"(1, 64, 250)",random,1.4901161193847656e-08,0,True
+cpu_float64,"(1, 64, 250)",single_bin,0.0,0,True
+cuda_fp32,"(1, 64, 250)",single_bin,0.0,0,True
+cpu_float64,"(128, 64, 250)",uniform,0.0,0,True
+cuda_fp32,"(128, 64, 250)",uniform,0.0,0,True
+cpu_float64,"(128, 64, 250)",signed,0.0,0,True
+cuda_fp32,"(128, 64, 250)",signed,0.0,0,True
+cpu_float64,"(128, 64, 250)",random,0.0,0,True
+cuda_fp32,"(128, 64, 250)",random,1.4901161193847656e-08,0,True
+cpu_float64,"(128, 64, 250)",single_bin,0.0,0,True
+cuda_fp32,"(128, 64, 250)",single_bin,0.0,0,True
