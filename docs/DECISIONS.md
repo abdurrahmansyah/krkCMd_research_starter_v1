@@ -251,3 +251,43 @@
 ## D-014H — M06B Stop Gate (2026-11-30)
 - Status: APPROVED BY RESEARCHER
 - Decision: Do not perform HPO, robustness augmentation training, `HY01–HY05` development, Protocol B outer evaluation, five-fold sensitivity evaluation, LOSO, additional inferential statistical testing, or Reference Track execution. Stop after M06B and await researcher review before M07.
+
+## D-015A — M06B Bounded Closure (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Accept 13 complete full-sweep models and 676,260 inherited predictions as the accepted partial comparative robustness benchmark. Close bounded M06B recovery; do not execute M06C.
+
+## D-015B — Recovery Protocol Deviation Record (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Record the epoch-selection membership discrepancy between historical M05C (`10,212` train / `2,004` ES) and M06B recovery (`8,160` train / `4,056` ES). Preserve recovered `DL02` and `RF05` artifacts and diagnostic predictions separately; do not repeat recovery.
+
+## D-015C — Deferred Recovery Candidates (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Defer `DL02`, `RF05`, and `FM04` while preserving their permanent model IDs, historical results, recovered artifacts, and diagnostic evidence. Any new actual-data evaluation requires separate approval.
+
+## D-015D — Corrective Documentation and Persistence (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Complete missing source evidence (`src/evaluation/m06b_neural_recovery.py`) and historical provenance/resource-limitation documentation during M07A preflight. Require actual fitted-state persistence and reload verification for newly trained models.
+
+## D-015E — Controlled Representation Roster (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Approve exactly six representations: `RP00` (raw), `RP01` (per-profile mean centering), `RP02` (SNV), `RP03` (first spatial derivative), `RP04` (Gaussian-smoothed derivative), and `RP05` (raw + SNV, 1,002 features). Freeze exact parameters and boundary conventions before actual-data execution.
+
+## D-015F — M07A Model Roster (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Use `ML01` (Extra Trees), `ML05` (LightGBM), `ML06` (CatBoost), and `DL03` (RealMLP) with frozen M05C hyperparameters and no additional HPO. Preserve all 32 permanent model IDs.
+
+## D-015G — M07A Grouped Development Protocol (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Use the existing three-fold `Series + Image` grouped inner CV manifest inside the `12,216` Protocol A training observations. Matched `RP00` baseline is mandatory; historical Protocol A validation must not be used to select preprocessing.
+
+## D-015H — M07A Robustness Evaluation Scope (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Evaluate `CLEAN` and all 16 registered corruption conditions (`P01`–`P16`), applying corruption to original held-out brightness profiles before representation preprocessing while preserving `MANwidth` and shared condition fingerprints.
+
+## D-015I — M07A Enhancement Objectives (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Use two separate primary development objectives: pooled OOF raw clean MAE and pooled OOF mean corrupted raw MAE, analyzed via Pareto dominance without arbitrary composite weighting.
+
+## D-015J — M07A Compute Scope and Stop Gate (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Maximum 24 model-representation combinations and 72 grouped inner-fold fitting procedures. Do not conduct augmentation training, custom CNN development, stacking, additional HPO, final full-training refit, Protocol A validation evaluation, Protocol B/C, or Reference Track execution. Stop after M07A and await researcher review before M07B.

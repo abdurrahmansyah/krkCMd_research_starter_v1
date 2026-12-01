@@ -1,0 +1,64 @@
+{
+  "rows": [
+    {
+      "model_id": "ML05",
+      "representation_code": "RP00",
+      "representation_id": "RP00_raw_v1",
+      "input_dim": 501,
+      "device": "cpu",
+      "artifact_size_bytes": 39376,
+      "reload_max_diff": 0.0,
+      "status": "SYNTHETIC_COMPATIBILITY_PASS"
+    },
+    {
+      "model_id": "ML05",
+      "representation_code": "RP01",
+      "representation_id": "RP01_mean_center_v1",
+      "input_dim": 501,
+      "device": "cpu",
+      "artifact_size_bytes": 39930,
+      "reload_max_diff": 0.0,
+      "status": "SYNTHETIC_COMPATIBILITY_PASS"
+    },
+    {
+      "model_id": "ML05",
+      "representation_code": "RP02",
+      "representation_id": "RP02_snv_v1",
+      "input_dim": 501,
+      "device": "cpu",
+      "artifact_size_bytes": 39882,
+      "reload_max_diff": 0.0,
+      "status": "SYNTHETIC_COMPATIBILITY_PASS"
+    },
+    {
+      "model_id": "ML05",
+      "representation_code": "RP03",
+      "representation_id": "RP03_derivative_v1",
+      "input_dim": 501,
+      "device": "cpu",
+      "artifact_size_bytes": 39879,
+      "reload_max_diff": 0.0,
+      "status": "SYNTHETIC_COMPATIBILITY_PASS"
+    },
+    {
+      "model_id": "ML05",
+      "representation_code": "RP04",
+      "representation_id": "RP04_gaussian_derivative_v1",
+      "input_dim": 501,
+      "device": "cpu",
+      "artifact_size_bytes": 39816,
+      "reload_max_diff": 0.0,
+      "status": "SYNTHETIC_COMPATIBILITY_PASS"
+    },
+    {
+      "model_id": "ML05",
+      "representation_code": "RP05",
+      "representation_id": "RP05_raw_snv_concat_v1",
+      "input_dim": 1002,
+      "device": "cpu",
+      "artifact_size_bytes": 65397,
+      "reload_max_diff": 0.0,
+      "status": "SYNTHETIC_COMPATIBILITY_PASS"
+    }
+  ]
+}

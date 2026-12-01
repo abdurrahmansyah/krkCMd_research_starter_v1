@@ -1,0 +1,4 @@
+candidate,motivating_m07a_finding,approval_required
+ML01/ML05/DL03 + RP05 + Train-Only Augmentation,RP05 preserves clean MAE (15.3-16.4 um) but clean-trained models ignore SNV block,True
+DL03__RP02 + Train-Only Noise/Saturation Augmentation,DL03__RP02 leads corrupted MAE (25.95 um) with P08_bright_m40 saturation bottleneck,True
+HY01-HY05 Custom/Hybrid Architectures,ML06__RP02 & ML01__RP03 inform HY01/HY02; dual-stream/stacking (HY03-HY05) needed to break clean-vs-corrupted trade-off,True

@@ -1,0 +1,90 @@
+source_code_path: src/features/m07a_representations.py
+source_code_sha256: ED7B46475C4F12B571B780A5867690B0DF2B94A0D31D6C8EC0FE6A07582884DE
+semantic_config_sha256: 0B701E85E28E3729382B816A98A419464E5D9DD310C7BCFB7B546B5A913AB53D
+representations:
+  RP00:
+    representation_id: RP00_raw_v1
+    name: Raw brightness profile
+    input_dim: 501
+    output_dim: 501
+    formula: R(x) = x
+    feature_names_sample:
+    - rp00_x1
+    - rp00_x2
+    - rp00_x3
+    - '...'
+    - rp00_x500
+    - rp00_x501
+  RP01:
+    representation_id: RP01_mean_center_v1
+    name: Per-profile mean centering
+    input_dim: 501
+    output_dim: 501
+    formula: z_i = x_i - mean(x)
+    feature_names_sample:
+    - rp01_x1
+    - rp01_x2
+    - rp01_x3
+    - '...'
+    - rp01_x500
+    - rp01_x501
+  RP02:
+    representation_id: RP02_snv_v1
+    name: Standard Normal Variate
+    input_dim: 501
+    output_dim: 501
+    ddof: 0
+    epsilon: 1.0e-08
+    formula: z_i = (x_i - mean(x)) / max(std(x, ddof=0), 1e-8); 0 if std==0
+    feature_names_sample:
+    - rp02_x1
+    - rp02_x2
+    - rp02_x3
+    - '...'
+    - rp02_x500
+    - rp02_x501
+  RP03:
+    representation_id: RP03_derivative_v1
+    name: First spatial derivative
+    input_dim: 501
+    output_dim: 501
+    edge_order: 1
+    formula: np.gradient(x, 1.0, axis=1, edge_order=1)
+    feature_names_sample:
+    - rp03_x1
+    - rp03_x2
+    - rp03_x3
+    - '...'
+    - rp03_x500
+    - rp03_x501
+  RP04:
+    representation_id: RP04_gaussian_derivative_v1
+    name: Gaussian-smoothed spatial derivative
+    input_dim: 501
+    output_dim: 501
+    sigma: 1.0
+    mode: nearest
+    truncate: 4.0
+    order: 0
+    formula: derivative(gaussian_filter1d(x, sigma=1.0, axis=1, mode='nearest', truncate=4.0,
+      order=0))
+    feature_names_sample:
+    - rp04_x1
+    - rp04_x2
+    - rp04_x3
+    - '...'
+    - rp04_x500
+    - rp04_x501
+  RP05:
+    representation_id: RP05_raw_snv_concat_v1
+    name: Raw + SNV concatenation
+    input_dim: 501
+    output_dim: 1002
+    formula: concat([RP00(x), RP02(x)], axis=1)
+    feature_names_sample:
+    - raw_x1
+    - raw_x2
+    - raw_x3
+    - '...'
+    - snv_x500
+    - snv_x501

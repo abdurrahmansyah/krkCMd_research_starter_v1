@@ -1,0 +1,22 @@
+{
+  "deviation_code": "RECOVERY_PROCEDURE_MEMBERSHIP_MISMATCH",
+  "DL02": {
+    "m05c_opt_rows": 10212,
+    "m05c_es_rows": 2004,
+    "m05c_full_refit_rows": 12216,
+    "m05c_best_epoch": 17,
+    "m06b_opt_rows": 8160,
+    "m06b_es_rows": 4056,
+    "m06b_full_refit_rows": 12216
+  },
+  "RF05": {
+    "m05c_opt_rows": 10212,
+    "m05c_es_rows": 2004,
+    "m05c_full_refit_rows": 12216,
+    "m05c_best_epoch": 2,
+    "m06b_opt_rows": 8160,
+    "m06b_es_rows": 4056,
+    "m06b_full_refit_rows": 12216
+  },
+  "note": "M06B recovery used fold!=0 (8,160/4,056) rather than M05C's 10,212/2,004 epoch-selection split, before refitting on 12,216 rows."
+}

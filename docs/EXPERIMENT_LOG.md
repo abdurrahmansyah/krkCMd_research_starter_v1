@@ -204,3 +204,16 @@ Append-only log. Do not rewrite old results.
   - `RF05` DLM Retrained: `RF05_M06B_recovered_attempt_001.pt` persisted (`best_epoch=20` vs `2`, finite losses/grads), `recovered_mae=46.9649 µm` vs `23.8665 µm`, `max_abs_diff=194.16 µm` -> `RECOVERED_PARITY_FAIL`.
   - `FM04` TabDPT: Root cause proved (`torch.pca_lowrank` in `fit()` used unseeded global PyTorch RNG); seeded retry `mae=24.0424 µm` vs `23.9026 µm`, `max_abs_diff=52.64 µm` -> `BLOCKED_CLEAN_PARITY`.
 - Next: Stop after M06B and await researcher review of `for_review/result_run_16_M06B.md`, `M06B_review_package.zip`, and `M06B_prediction_evidence.zip` before M07, stochastic/recovered-model evaluation, or Protocol B/C.
+
+## EXP-014 — Milestone M07A: Controlled Brightness-Profile Preprocessing & Invariance Benchmark
+- Date: 2026-12-01
+- Run ID: `M07A_20261201_092725_DESKTOP-CQB09OU`
+- Status: COMPLETE (24 / 24 variants, 72 / 72 grouped inner-fold fitting procedures, 1,224 / 1,224 fold-condition evaluations = 4,984,128 OOF prediction rows, 0 failures; 72 / 72 fitted artifacts persisted & reload-verified; zero val/test exposure)
+- Approved Governance: `D-009A–J`, `D-010A–E`, `D-011A–J`, `D-012A–F`, `D-013A–I`, `D-014A–H`, `D-015A–J` (`docs/DECISIONS.md`).
+- Corrective Closure (`D-015B`, `D-015D`): Documented `RECOVERY_PROCEDURE_MEMBERSHIP_MISMATCH` (`10,212/2,004` M05C vs `8,160/4,056` M06B) and recovered/snapshotted `src/evaluation/m06b_neural_recovery.py`.
+- Key Pooled OOF Findings (`n=12,216`, 3,167 zero-width / 9,049 positive-width):
+  - **Global Pareto Frontier (5 non-dominated variants):** `DL03__RP02` (`23.74 µm` clean / `25.95 µm` corrupted), `DL03__RP01` (`23.61 / 28.41`), `DL03__RP04` (`18.81 / 36.73`), `ML05__RP00` (`14.87 / 38.85`), `ML01__RP00` (`14.68 / 38.97`).
+  - **SNV (`RP02`) Trade-off:** Reduces mean corrupted MAE by `29.16%–36.67%` and worst-condition MAE by `~100 µm` across all 4 models, with a `+7.30` to `+11.86 µm` clean MAE trade-off (`IMPROVES_ROBUSTNESS_WITH_CLEAN_TRADEOFF`).
+  - **Raw+SNV (`RP05`, 1,002 dims):** Preserves clean MAE (`15.27–16.45 µm`) but yields only modest corrupted gain on clean-trained models (`-4.51%` `DL03`, `-0.96%` `ML06`, slight loss on `ML01`/`ML05`), motivating M07B train-only augmentation.
+- Verification: Independent NumPy recomputation `PASS` (`4,984,128` rows, `max_mae_diff=2.84e-14`, `max_rmse_diff=1.42e-14`); `06_M07A_controlled_preprocessing_analysis.ipynb` executed & exported to HTML (`exit=0`).
+- Next: Stop after M07A and await researcher review of `for_review/result_run_17_M07A.md`, `M07A_review_package.zip`, and `M07A_prediction_evidence_*.zip` before M07B.

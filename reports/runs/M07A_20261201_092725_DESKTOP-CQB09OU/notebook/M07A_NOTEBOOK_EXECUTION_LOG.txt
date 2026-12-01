@@ -1,0 +1,9 @@
+RC=0
+STDOUT:
+
+STDERR:
+[NbConvertApp] Converting notebook C:\PROJECT\krkCMd_research_starter_v1\notebooks\06_M07A_controlled_preprocessing_analysis.ipynb to notebook
+C:\PROJECT\krkCMd_research_starter_v1\.venv\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[NbConvertApp] Writing 1529452 bytes to C:\PROJECT\krkCMd_research_starter_v1\reports\runs\M07A_20261201_092725_DESKTOP-CQB09OU\notebook\06_M07A_controlled_preprocessing_analysis.executed.ipynb
+

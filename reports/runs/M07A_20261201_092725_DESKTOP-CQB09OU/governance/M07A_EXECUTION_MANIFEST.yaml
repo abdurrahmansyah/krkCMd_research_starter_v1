@@ -1,0 +1,39 @@
+run_id: M07A_20261201_092725_DESKTOP-CQB09OU
+models:
+- ML01
+- ML05
+- ML06
+- DL03
+representations:
+- RP00
+- RP01
+- RP02
+- RP03
+- RP04
+- RP05
+folds:
+- 0
+- 1
+- 2
+conditions:
+- CLEAN
+- P01_bright_m20
+- P02_bright_p20
+- P03_contrast_08
+- P04_contrast_12
+- P05_gnoise_5
+- P06_gnoise_10
+- P07_gsmooth_1
+- P08_bright_m40
+- P09_bright_p40
+- P10_contrast_06
+- P11_gamma_07
+- P12_gamma_15
+- P13_illum_grad_20
+- P14_impulse_002
+- P15_downsample_4
+- P16_combined
+max_variants: 24
+max_fitting_procedures: 72
+max_fold_condition_evaluations: 1224
+max_oof_prediction_rows: 4984128

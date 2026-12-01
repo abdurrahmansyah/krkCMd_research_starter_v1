@@ -1,0 +1,70 @@
+models:
+  ML01:
+    source_run: M05C
+    environment: baseline
+    procedure_id: FULL_TRAIN_REFIT
+    config_file_sha256: 7681A05A6AC6FB3230E9FED8BC717E0EAF18BDD5C6B68FD5B4443FF4AEAEB44C
+    semantic_config_sha256: 8D1473D437D551462DC17F6ECC0864A56BB512719CDA05FE9F9D30C0729B78DA
+    seed: 42
+    config:
+      max_depth: 35
+      max_features: 1.0
+      min_samples_leaf: 3
+      n_estimators: 300
+      n_jobs: 16
+      random_state: 42
+  ML05:
+    source_run: M05C
+    environment: boost
+    procedure_id: FULL_TRAIN_REFIT
+    config_file_sha256: 6B30139C40C6514FF5F665D8CD30DC4C184A598B0D568CDDB7522B0CF93BAE69
+    semantic_config_sha256: 998297DD0CA82692BA80EC85996A61E67DE4481826FCF685D2DADB9DB7191207
+    seed: 42
+    config:
+      colsample_bytree: 1.0
+      device: cpu
+      learning_rate: 0.02273554961343805
+      min_child_samples: 40
+      n_estimators: 300
+      n_jobs: 16
+      num_leaves: 63
+      random_state: 42
+      subsample: 0.8
+      subsample_freq: 1
+      verbose: -1
+  ML06:
+    source_run: M05C
+    environment: boost
+    procedure_id: FULL_TRAIN_REFIT
+    config_file_sha256: 42A1F776CF0CD798723EAF1194CAF7DB9D31D3FAC70B10078C51177A3F71E290
+    semantic_config_sha256: E387FB8570F9F5E631526CD397D5007E8C7116F42909D891FF4223429788550A
+    seed: 42
+    config:
+      allow_writing_files: false
+      depth: 5
+      iterations: 1000
+      l2_leaf_reg: 1.0
+      learning_rate: 0.021458276598471618
+      random_seed: 42
+      task_type: CPU
+      thread_count: 16
+      verbose: 0
+  DL03:
+    source_run: M05C
+    environment: deep
+    procedure_id: REALMLP_FULL_INNER_TRAIN_FIXED_EPOCHS
+    config_file_sha256: E0703C95C80EFD36F0E7E71E9148A94EE03E1CB7F858D9778BFA22E86A476077
+    semantic_config_sha256: 2B4F5BEA2F9A1F12C4FC6D9F248ED7491F1CA4D1BEA99BC5B4002CD39F9AF66A
+    seed: 42
+    config:
+      batch_size: 128
+      device: cuda:0
+      hidden_sizes:
+      - 512
+      - 256
+      - 128
+      lr: 0.08
+      n_epochs: 140
+      random_state: 42
+      use_early_stopping: false
+      val_fraction: 0.0
