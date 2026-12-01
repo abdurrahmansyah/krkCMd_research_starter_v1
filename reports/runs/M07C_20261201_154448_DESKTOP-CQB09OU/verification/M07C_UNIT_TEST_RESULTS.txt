@@ -1,0 +1,11 @@
+
+test_batch_size_one_and_gate_bounds (tests.test_m07c_hy03_governance_and_architecture.TestM07CHY03GovernanceAndArchitecture.test_batch_size_one_and_gate_bounds) ... ok
+test_blocked_determinism_gate_enforced (tests.test_m07c_hy03_governance_and_architecture.TestM07CHY03GovernanceAndArchitecture.test_blocked_determinism_gate_enforced) ... ok
+test_six_authorized_variants_and_param_counts (tests.test_m07c_hy03_governance_and_architecture.TestM07CHY03GovernanceAndArchitecture.test_six_authorized_variants_and_param_counts) ... ok
+test_target_standardizer_ddof0_and_floor (tests.test_m07c_hy03_governance_and_architecture.TestM07CHY03GovernanceAndArchitecture.test_target_standardizer_ddof0_and_floor) ... ok
+test_v01_v02_and_v04_v05_init_parity (tests.test_m07c_hy03_governance_and_architecture.TestM07CHY03GovernanceAndArchitecture.test_v01_v02_and_v04_v05_init_parity) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.099s
+
+OK

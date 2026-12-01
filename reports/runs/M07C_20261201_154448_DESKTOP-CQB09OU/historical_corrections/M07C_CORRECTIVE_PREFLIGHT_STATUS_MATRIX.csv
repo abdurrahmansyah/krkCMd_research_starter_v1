@@ -1,0 +1,5 @@
+gate_id,expected_value,actual_value,result
+G01_CFG_RECONCILIATION,3/3 configs match,3/3 match,PASS
+G02_EVIDENCE_INVENTORY,"30 available, 2 NOT_FOUND","30 available, 2 NOT_FOUND",VERIFIED_WITH_LIMITATION
+G03_WORKER_RESULTS,51 worker_result.json,51/51 present,VERIFIED_WITH_LIMITATION
+G04_RELOAD_PROVENANCE,51 reload records linked,51/51 linked,VERIFIED_WITH_LIMITATION

@@ -1,0 +1,7 @@
+seed: 42
+torch_use_deterministic_algorithms: true
+warn_only: false
+cudnn_deterministic: true
+cudnn_benchmark: false
+allow_tf32: false
+cublas_workspace_config: :4096:8

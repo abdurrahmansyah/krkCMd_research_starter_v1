@@ -1,0 +1,241 @@
+{
+  "run_id": "M07C_20261201_154448_DESKTOP-CQB09OU",
+  "git_head": "33eee02778978aecd449318688bf68b31bfd49be",
+  "git_status_before": "## main...origin/main\n M docs/DECISIONS.md\n?? scripts/run_m07c_preflight.py",
+  "before": {
+    "data/raw/krkCMd_table.csv": {
+      "status": "PRESENT",
+      "size_bytes": 56292603,
+      "sha256": "CCCA7965B225F77D35567573BB557A6E0476122C381E14AB1BDA898DF9F9B909"
+    },
+    "configs/baseline.yaml": {
+      "status": "PRESENT",
+      "size_bytes": 570,
+      "sha256": "1175981E4D283CC0A989A3E48209FDD62C4FA54289FBDF02737CEF311961C697"
+    },
+    "configs/model_registry.yaml": {
+      "status": "PRESENT",
+      "size_bytes": 11488,
+      "sha256": "6B902C8CED47D4BBD7A4FEF0176940211B48A4D109108EDA9AC06753C6909D11"
+    },
+    "reports/tables/group_split_manifest.csv": {
+      "status": "PRESENT",
+      "size_bytes": 813176,
+      "sha256": "361A3446455F6BCB431E20319BDD33AA3CF6F7BD5A65EE74581C6A20EFCF7685"
+    },
+    "reports/runs/M05_20261127_212657_DESKTOP-CQB09OU/splits/M05_INNER_CV_MANIFEST.csv": {
+      "status": "PRESENT",
+      "size_bytes": 1112738,
+      "sha256": "3FCD0D9AFA4A9DE4B6A17842254055D8BA2740DF32D3892C64306E0FB4C1E527"
+    },
+    "reports/runs/M05C_20261130_113526_DESKTOP-CQB09OU/frozen_selection/M05C_CONFIGURATION_FREEZE.json": {
+      "status": "PRESENT",
+      "size_bytes": 5201,
+      "sha256": "F61C3AA00EFF319409F0BB0216FB43E059802A45D7432B989422333FF1332BE2"
+    },
+    "reports/runs/M06_20261130_182450_DESKTOP-CQB09OU/predictions/M06_CONSOLIDATED_ROBUSTNESS_PREDICTIONS.csv.gz": {
+      "status": "PRESENT",
+      "size_bytes": 36388622,
+      "sha256": "08B65A7E3EE7FD54A21D7F602F60744E87923587E590D98A65E83C43392772F0"
+    },
+    "reports/runs/M06B_20261130_205136_DESKTOP-CQB09OU/predictions/M06B_DIAGNOSTIC_PARITY_PREDICTIONS.csv.gz": {
+      "status": "PRESENT",
+      "size_bytes": 281299,
+      "sha256": "63227308A056235C4F14D1B27F8A24FEA3CC419D4778480F02222C28B2F59D8F"
+    },
+    "reports/runs/M07A_20261201_092725_DESKTOP-CQB09OU/metrics/M07A_OOF_AGGREGATE_RAW.csv": {
+      "status": "PRESENT",
+      "size_bytes": 4190,
+      "sha256": "FB6455CC1095C9A8DE9A9564BE5DA5267C7A524C01F4D6A9252B38DE41FDBF9E"
+    },
+    "reports/runs/M07A_20261201_092725_DESKTOP-CQB09OU/predictions/M07A_OOF_ML01.csv.gz": {
+      "status": "PRESENT",
+      "size_bytes": 19177712,
+      "sha256": "CFDFFA0EA5720B765C42018B4435DC2C35668534D038C551859517CC52BF69B8"
+    },
+    "reports/runs/M07A_20261201_092725_DESKTOP-CQB09OU/predictions/M07A_OOF_ML05.csv.gz": {
+      "status": "PRESENT",
+      "size_bytes": 20904591,
+      "sha256": "AF830CEF3890AF2351C596CA520B67A0E80E595D33D13E011E7D54A915C37F92"
+    },
+    "reports/runs/M07A_20261201_092725_DESKTOP-CQB09OU/predictions/M07A_OOF_DL03.csv.gz": {
+      "status": "PRESENT",
+      "size_bytes": 17221229,
+      "sha256": "57722E7431058C4DDFECE3410955041C5C1EE80A638748EF6B9BD5EEFE81CD38"
+    },
+    "reports/runs/M07A_20261201_092725_DESKTOP-CQB09OU/perturbations/M07A_CORRUPTION_FINGERPRINTS.json": {
+      "status": "PRESENT",
+      "size_bytes": 10743,
+      "sha256": "A480EB98265F2C9D79471A3DF5630A3BA056A7D9633FDA12B9EA0DF4221999A7"
+    },
+    "reports/runs/M07B_20261201_113741_DESKTOP-CQB09OU/metrics/M07B_OOF_AGGREGATE_RAW.csv": {
+      "status": "PRESENT",
+      "size_bytes": 3403,
+      "sha256": "6E490A43080000B0753B8471D2F3830524489F762573A5051D6DB27905DE6459"
+    },
+    "reports/runs/M07B_20261201_113741_DESKTOP-CQB09OU/predictions/M07B_OOF_ML01.csv.gz": {
+      "status": "PRESENT",
+      "size_bytes": 19440516,
+      "sha256": "15AB20AAC5180659890BB6B07069A95E77013984F17DDA70E289CDC8E786F107"
+    },
+    "reports/runs/M07B_20261201_113741_DESKTOP-CQB09OU/predictions/M07B_OOF_ML05.csv.gz": {
+      "status": "PRESENT",
+      "size_bytes": 17574740,
+      "sha256": "5C793D004515B9E482C28BAFC66BAA2A5C0510C16497A35BA4BD964F7D999BBC"
+    },
+    "reports/runs/M07B_20261201_113741_DESKTOP-CQB09OU/predictions/M07B_OOF_DL03.csv.gz": {
+      "status": "PRESENT",
+      "size_bytes": 17453577,
+      "sha256": "4C5AB96C3D041DDF7533C326229DCE2EC69EA7783BAA6632BF5FF9B2509F316C"
+    },
+    "reports/runs/M07B_20261201_113741_DESKTOP-CQB09OU/augmentation/M07B_AUGMENTATION_FINGERPRINTS.json": {
+      "status": "PRESENT",
+      "size_bytes": 2187,
+      "sha256": "FE59F05FF8AB78C4EB80C73962DBA06A5BE63E70D80828B86E9634434D6FD2B6"
+    },
+    "reports/runs/M07BR_20261201_150550_DESKTOP-CQB09OU/m07c_design/M07C_HY03_DESIGN_SPECIFICATION_v1.md": {
+      "status": "PRESENT",
+      "size_bytes": 615,
+      "sha256": "D25A9697D11076140793D7A084345F921DCBDAC55A0BABBA1AB6E77583F04D5F"
+    },
+    "notebooks/06_M07A_controlled_preprocessing_analysis.ipynb": {
+      "status": "PRESENT",
+      "size_bytes": 1528386,
+      "sha256": "99F3189C8149FEC724CE51D16E96BD7EC130BBC48AB88A368260C85C25426B9E"
+    },
+    "notebooks/07_M07B_training_augmentation_analysis.ipynb": {
+      "status": "PRESENT",
+      "size_bytes": 907777,
+      "sha256": "2DA9EE6D1295662236D3850409C4A092EEF5231A1C0DE157B99A572C6CE33CF2"
+    },
+    "manuscript/krkCMd_paper_en_v0.1.docx": {
+      "status": "PRESENT",
+      "size_bytes": 190443,
+      "sha256": "BBB1EA614821BAC10855BB4B2E3E7EBCD11080E56D24E9C6DE84D315800C68A0"
+    },
+    "manuscript/krkCMd_paper_id_v0.1.docx": {
+      "status": "PRESENT",
+      "size_bytes": 185794,
+      "sha256": "01FD8CC435529D7B2DF2FAA742C1DAC7F47968E5E23B8D015F0F4895E3C23BF6"
+    }
+  },
+  "after": {
+    "data/raw/krkCMd_table.csv": {
+      "status": "PRESENT",
+      "size_bytes": 56292603,
+      "sha256": "CCCA7965B225F77D35567573BB557A6E0476122C381E14AB1BDA898DF9F9B909"
+    },
+    "configs/baseline.yaml": {
+      "status": "PRESENT",
+      "size_bytes": 570,
+      "sha256": "1175981E4D283CC0A989A3E48209FDD62C4FA54289FBDF02737CEF311961C697"
+    },
+    "configs/model_registry.yaml": {
+      "status": "PRESENT",
+      "size_bytes": 11488,
+      "sha256": "6B902C8CED47D4BBD7A4FEF0176940211B48A4D109108EDA9AC06753C6909D11"
+    },
+    "reports/tables/group_split_manifest.csv": {
+      "status": "PRESENT",
+      "size_bytes": 813176,
+      "sha256": "361A3446455F6BCB431E20319BDD33AA3CF6F7BD5A65EE74581C6A20EFCF7685"
+    },
+    "reports/runs/M05_20261127_212657_DESKTOP-CQB09OU/splits/M05_INNER_CV_MANIFEST.csv": {
+      "status": "PRESENT",
+      "size_bytes": 1112738,
+      "sha256": "3FCD0D9AFA4A9DE4B6A17842254055D8BA2740DF32D3892C64306E0FB4C1E527"
+    },
+    "reports/runs/M05C_20261130_113526_DESKTOP-CQB09OU/frozen_selection/M05C_CONFIGURATION_FREEZE.json": {
+      "status": "PRESENT",
+      "size_bytes": 5201,
+      "sha256": "F61C3AA00EFF319409F0BB0216FB43E059802A45D7432B989422333FF1332BE2"
+    },
+    "reports/runs/M06_20261130_182450_DESKTOP-CQB09OU/predictions/M06_CONSOLIDATED_ROBUSTNESS_PREDICTIONS.csv.gz": {
+      "status": "PRESENT",
+      "size_bytes": 36388622,
+      "sha256": "08B65A7E3EE7FD54A21D7F602F60744E87923587E590D98A65E83C43392772F0"
+    },
+    "reports/runs/M06B_20261130_205136_DESKTOP-CQB09OU/predictions/M06B_DIAGNOSTIC_PARITY_PREDICTIONS.csv.gz": {
+      "status": "PRESENT",
+      "size_bytes": 281299,
+      "sha256": "63227308A056235C4F14D1B27F8A24FEA3CC419D4778480F02222C28B2F59D8F"
+    },
+    "reports/runs/M07A_20261201_092725_DESKTOP-CQB09OU/metrics/M07A_OOF_AGGREGATE_RAW.csv": {
+      "status": "PRESENT",
+      "size_bytes": 4190,
+      "sha256": "FB6455CC1095C9A8DE9A9564BE5DA5267C7A524C01F4D6A9252B38DE41FDBF9E"
+    },
+    "reports/runs/M07A_20261201_092725_DESKTOP-CQB09OU/predictions/M07A_OOF_ML01.csv.gz": {
+      "status": "PRESENT",
+      "size_bytes": 19177712,
+      "sha256": "CFDFFA0EA5720B765C42018B4435DC2C35668534D038C551859517CC52BF69B8"
+    },
+    "reports/runs/M07A_20261201_092725_DESKTOP-CQB09OU/predictions/M07A_OOF_ML05.csv.gz": {
+      "status": "PRESENT",
+      "size_bytes": 20904591,
+      "sha256": "AF830CEF3890AF2351C596CA520B67A0E80E595D33D13E011E7D54A915C37F92"
+    },
+    "reports/runs/M07A_20261201_092725_DESKTOP-CQB09OU/predictions/M07A_OOF_DL03.csv.gz": {
+      "status": "PRESENT",
+      "size_bytes": 17221229,
+      "sha256": "57722E7431058C4DDFECE3410955041C5C1EE80A638748EF6B9BD5EEFE81CD38"
+    },
+    "reports/runs/M07A_20261201_092725_DESKTOP-CQB09OU/perturbations/M07A_CORRUPTION_FINGERPRINTS.json": {
+      "status": "PRESENT",
+      "size_bytes": 10743,
+      "sha256": "A480EB98265F2C9D79471A3DF5630A3BA056A7D9633FDA12B9EA0DF4221999A7"
+    },
+    "reports/runs/M07B_20261201_113741_DESKTOP-CQB09OU/metrics/M07B_OOF_AGGREGATE_RAW.csv": {
+      "status": "PRESENT",
+      "size_bytes": 3403,
+      "sha256": "6E490A43080000B0753B8471D2F3830524489F762573A5051D6DB27905DE6459"
+    },
+    "reports/runs/M07B_20261201_113741_DESKTOP-CQB09OU/predictions/M07B_OOF_ML01.csv.gz": {
+      "status": "PRESENT",
+      "size_bytes": 19440516,
+      "sha256": "15AB20AAC5180659890BB6B07069A95E77013984F17DDA70E289CDC8E786F107"
+    },
+    "reports/runs/M07B_20261201_113741_DESKTOP-CQB09OU/predictions/M07B_OOF_ML05.csv.gz": {
+      "status": "PRESENT",
+      "size_bytes": 17574740,
+      "sha256": "5C793D004515B9E482C28BAFC66BAA2A5C0510C16497A35BA4BD964F7D999BBC"
+    },
+    "reports/runs/M07B_20261201_113741_DESKTOP-CQB09OU/predictions/M07B_OOF_DL03.csv.gz": {
+      "status": "PRESENT",
+      "size_bytes": 17453577,
+      "sha256": "4C5AB96C3D041DDF7533C326229DCE2EC69EA7783BAA6632BF5FF9B2509F316C"
+    },
+    "reports/runs/M07B_20261201_113741_DESKTOP-CQB09OU/augmentation/M07B_AUGMENTATION_FINGERPRINTS.json": {
+      "status": "PRESENT",
+      "size_bytes": 2187,
+      "sha256": "FE59F05FF8AB78C4EB80C73962DBA06A5BE63E70D80828B86E9634434D6FD2B6"
+    },
+    "reports/runs/M07BR_20261201_150550_DESKTOP-CQB09OU/m07c_design/M07C_HY03_DESIGN_SPECIFICATION_v1.md": {
+      "status": "PRESENT",
+      "size_bytes": 615,
+      "sha256": "D25A9697D11076140793D7A084345F921DCBDAC55A0BABBA1AB6E77583F04D5F"
+    },
+    "notebooks/06_M07A_controlled_preprocessing_analysis.ipynb": {
+      "status": "PRESENT",
+      "size_bytes": 1528386,
+      "sha256": "99F3189C8149FEC724CE51D16E96BD7EC130BBC48AB88A368260C85C25426B9E"
+    },
+    "notebooks/07_M07B_training_augmentation_analysis.ipynb": {
+      "status": "PRESENT",
+      "size_bytes": 907777,
+      "sha256": "2DA9EE6D1295662236D3850409C4A092EEF5231A1C0DE157B99A572C6CE33CF2"
+    },
+    "manuscript/krkCMd_paper_en_v0.1.docx": {
+      "status": "PRESENT",
+      "size_bytes": 190443,
+      "sha256": "BBB1EA614821BAC10855BB4B2E3E7EBCD11080E56D24E9C6DE84D315800C68A0"
+    },
+    "manuscript/krkCMd_paper_id_v0.1.docx": {
+      "status": "PRESENT",
+      "size_bytes": 185794,
+      "sha256": "01FD8CC435529D7B2DF2FAA742C1DAC7F47968E5E23B8D015F0F4895E3C23BF6"
+    }
+  },
+  "all_unchanged": true,
+  "mismatches": []
+}

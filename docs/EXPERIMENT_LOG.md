@@ -245,3 +245,16 @@ Append-only log. Do not rewrite old results.
   - **Independent Metric Recomputation:** `PASS` across `289` variant-condition pairs (`3,530,424` rows, `max_mae_diff = 1.421e-14 µm`, `max_rmse_diff = 2.842e-14 µm`; M07A `DL03__RP04` worst condition `P06_gnoise_10` = `104.2180 µm`).
   - **HY03 Design Preparation (Design-Only, `PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION`):** `6` planning variants (`HY03-V01`..`V06`), `15` diagrams (`PNG` + `SVG`), exact analytical params (`61,056` per branch; `63,169` single; `126,273` concat; `132,481` gated), training/persistence/16-pt acceptance/worker-isolation contracts, and `M07D` Controls `A–G`.
 - Next: Stop after Run 19 (`M07B-R`) and await explicit researcher review of `for_review/result_run_19_M07BR.md`, `M07BR_corrective_review_package.zip`, `M07C_HY03_design_review_package.zip`, and `M07C_HY03_DESIGN_SPECIFICATION_v1.md` before any M07C implementation or execution.
+
+## EXP-017 — Milestone M07C: Controlled HY03 Dual-Stream Multiscale CNN Development (BLOCKED at Stage E Determinism Gate)
+- Date: 2026-12-01
+- Run ID: `M07C_20261201_154448_DESKTOP-CQB09OU`
+- Status: `BLOCKED` (`0 / 18` scientific fitting procedures executed; `0` scientific evaluations; `0` new prediction rows; `0` fitted scientific artifacts).
+- Approved Governance: `D-009A–J` through `D-018A–L` (`docs/DECISIONS.md`).
+- Stages A & B (Corrective Preflight & Identity Verification): `PASS` — corrected Run 19 schema navigation (`3 / 3` M05C/M07B configs match), reconciled `30 / 32` evidence items (`2` `NOT_FOUND`), `51 / 51` worker results, `12,216` inner-CV rows (`0` overlap), `3 / 3` strict `AU04` matrices (`aug_sha256` & target exact), and `51 / 51` M07A evaluation matrices (`array_sha256` & exact `source_row_id` order).
+- Stages C & D (Architecture Freeze & Implementation): Implemented `src/models/hy03_multiscale_cnn.py` (`63,169 / 126,273 / 132,481` params), `src/features/m07c_hy03_inputs.py`, `src/evaluation/m07c_hy03_persistence.py`, and `src/evaluation/m07c_hy03_training.py`.
+- Stage E (Synthetic Readiness in `.venv-deep`, `cuda:0`):
+  - Architecture shapes (`batch_size=1, 32`) & parameter counts (`63,169 / 126,273 / 132,481`): `PASS` for all `6` variants.
+  - Strict CUDA Determinism (`torch.use_deterministic_algorithms(True, warn_only=False)`): **`BLOCKED_DETERMINISM`** for all `6` variants (`HY03-V01`..`V06`) due to `RuntimeError: adaptive_avg_pool2d_backward_cuda does not have a deterministic implementation` from `nn.AdaptiveAvgPool1d(8)`.
+  - Per Section 25 (`Determinism failure policy`), strict determinism was NOT weakened, pooling was NOT substituted, CPU fallback was NOT used, and actual-data fitting was NOT started.
+- Next: Stop after M07C `BLOCKED` closure and await researcher decision (`M07D_RESEARCHER_APPROVAL_REQUIRED.md`) on whether to replace `AdaptiveAvgPool1d(8)` with deterministic `AvgPool1d` or approve `warn_only=True` for that CUDA op.

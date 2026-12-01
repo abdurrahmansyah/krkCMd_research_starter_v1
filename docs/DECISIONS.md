@@ -371,3 +371,51 @@
 ## D-017J — M07B-R Stop Gate (2026-12-01)
 - Status: APPROVED BY RESEARCHER
 - Decision: Do not execute HPO, scientific retraining, repeated scientific inference, new reload-probe inference, custom model implementation or training, historical val/test evaluation, Protocol B, five-fold sensitivity, LOSO, Reference Track, or additional statistical experiments. Stop after corrective closure and `HY03` design preparation, and await explicit researcher approval for M07C implementation and execution.
+
+## D-018A — M07B-R Corrective Closure Acceptance (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Accept Run 19 (`M07BR_20261201_150550_DESKTOP-CQB09OU`) as `COMPLETE_WITH_DOCUMENTED_LIMITATIONS`. Preserve all accepted M07A and M07B numerical evidence without repeating historical training or inference.
+
+## D-018B — M07C Corrective Preflight (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Correct Run 19 configuration reconciliation using proper nested M05C and M07B schemas, and reconcile historical evidence inventory (30/32 available, 2 missing), missing `runner_status`, reload provenance limitations, and evidence-derived preflight statuses without modifying historical artifacts.
+
+## D-018C — HY03 Implementation Authorization (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Authorize executable implementation of `HY03` Dual-Stream Multiscale CNN using the exact approved common spatial branch (kernels 3, 7, 15; MaxPool1D; AdaptiveAvgPool1D(8); 64-D embeddings), independent branch parameters, concatenation fusion, and feature-wise gated fusion while preserving all 32 permanent model IDs.
+
+## D-018D — Six-Variant Scientific Roster (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Authorize exactly `HY03-V01` (Raw single, `AU00`), `HY03-V02` (Raw single, `AU04`), `HY03-V03` (SNV single, `AU04`), `HY03-V04` (Dual concat, `AU00`), `HY03-V05` (Dual concat, `AU04`), and `HY03-V06` (Dual gated, `AU04`). Do not activate `HY01`, `HY02`, `HY04`, or `HY05`.
+
+## D-018E — Frozen Training Configuration (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Authorize PyTorch in `.venv-deep`, CUDA, FP32, `AdamW(lr=0.001, weight_decay=0.0001, betas=(0.9, 0.999), eps=1e-8)`, constant LR, `batch_size=128`, fixed `100` epochs, no early stopping, no gradient clipping, `seed=42`, and MSE on training-standardized targets.
+
+## D-018F — Explicit Implementation Defaults (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Authorize PyTorch-equivalent Kaiming uniform initialization (`a=sqrt(5)`, `fan_in`, `leaky_relu`), fan-in uniform bias, exact GELU, no dropout, no BatchNorm, strict deterministic algorithms, dedicated DataLoader RNG, `drop_last=False`, `num_workers=0`, float64 training-only target stats (`ddof=0`, scale floor `1e-8`).
+
+## D-018G — Synthetic Readiness Gate (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Authorize bounded synthetic construction, forward/backward, finite loss/gradient/parameter, tensor-shape, parameter-count, CUDA determinism, GPU resource profiling, persistence, and reload parity verification without touching actual held-out data.
+
+## D-018H — Grouped Development and Data Reuse (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Use the existing M05 3-fold `Series + Image` inner CV (`12,216` rows), original fitting profiles for `AU00`, verified existing `AU04` matrices, and 51 canonical M07A evaluation matrices with exact `source_row_id` order assertions. Keep Protocol A validation and test isolated.
+
+## D-018I — Persistence and Acceptance Gate (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Require full `state_dict`, buffers, target stats, fingerprints, reload parity `<= 1e-5 µm`, scientific inference from the reloaded artifact, worker/runner/watchdog verification, and an atomic 16-point scientific acceptance gate.
+
+## D-018J — Scientific Metrics and Comparisons (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Keep pooled raw OOF clean MAE and mean pooled raw OOF corrupted MAE across 16 conditions separate without composite weighting, alongside secondary reliability/agreement/resource metrics and read-only M07A/M07B anchor Pareto comparisons.
+
+## D-018K — Bounded Compute Authorization (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Authorize at most `18` primary fitting procedures, `306` fold-condition evaluations, `1,246,032` new prediction rows, `18` fitted artifacts, `1,800 s` per attempt, and `32,400 s` cumulative attempt time, subject to mandatory synthetic profiling with no automatic retries or budget extensions.
+
+## D-018L — M07C Stop Gate (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Do not execute HPO, new augmentation generation, M07D ablations, `HY01/02/04/05`, stacking, zero-aware loss, final refit, historical val/test evaluation, Protocol B/C, or Reference Track. Stop after M07C and await explicit researcher review before M07D.

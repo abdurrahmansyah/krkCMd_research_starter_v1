@@ -1,0 +1,38 @@
+model_id: HY03
+architecture_version: v1.0_D018C
+common_branch:
+  stem_kernels:
+  - 3
+  - 7
+  - 15
+  stem_out_channels_per_kernel: 16
+  enc1:
+    in: 48
+    out: 64
+    k: 5
+    p: 2
+    s: 1
+  maxpool:
+    k: 2
+    s: 2
+    p: 0
+    ceil_mode: false
+  enc2:
+    in: 64
+    out: 64
+    k: 3
+    p: 1
+    s: 1
+  adapool_bins: 8
+  proj:
+    in: 512
+    out: 64
+  activation: GELU(approximate='none')
+expected_params:
+  HY03-V01: 63169
+  HY03-V02: 63169
+  HY03-V03: 63169
+  HY03-V04: 126273
+  HY03-V05: 126273
+  HY03-V06: 132481
+semantic_sha256: 73B2F60837A6B0C9AF63F2A0E6DF15D7973A8D708AA18373F6B8CBE16B65AC8B

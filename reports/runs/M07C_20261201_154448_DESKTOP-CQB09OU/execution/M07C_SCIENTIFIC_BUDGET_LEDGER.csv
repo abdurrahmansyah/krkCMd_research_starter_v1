@@ -1,0 +1,2 @@
+max_attempts,consumed_attempts,max_cumulative_sec,used_cumulative_sec,status
+18,0,32400.0,0.0,BLOCKED_AT_SYNTHETIC_READINESS

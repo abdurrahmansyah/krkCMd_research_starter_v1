@@ -1,0 +1,9 @@
+{
+  "archive": "for_review\\M07C_review_package.zip",
+  "size_bytes": 336059,
+  "total_entries": 67,
+  "manifest_entries": 66,
+  "external_sha256": "85FC0DB18ECDF298C34548362E6BA3EB9E53677FCD3A89B5412E4473698A8B27",
+  "sources_covered": 13,
+  "byte_verified": true
+}

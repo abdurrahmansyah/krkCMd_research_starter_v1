@@ -1,0 +1,11 @@
+component,analytical_params
+stem_k3,64
+stem_k7,128
+stem_k15,256
+enc_conv1,15424
+enc_conv2,12352
+proj_linear,32832
+common_branch_total,61056
+single_stream_total,63169
+dual_concat_total,126273
+dual_gated_total,132481

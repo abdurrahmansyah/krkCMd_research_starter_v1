@@ -1,0 +1,13 @@
+variant_id,batch_size,output_shape,ok
+HY03-V01,1,"[1, 1]",True
+HY03-V01,32,"[32, 1]",True
+HY03-V02,1,"[1, 1]",True
+HY03-V02,32,"[32, 1]",True
+HY03-V03,1,"[1, 1]",True
+HY03-V03,32,"[32, 1]",True
+HY03-V04,1,"[1, 1]",True
+HY03-V04,32,"[32, 1]",True
+HY03-V05,1,"[1, 1]",True
+HY03-V05,32,"[32, 1]",True
+HY03-V06,1,"[1, 1]",True
+HY03-V06,32,"[32, 1]",True
