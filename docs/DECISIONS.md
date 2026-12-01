@@ -291,3 +291,43 @@
 ## D-015J — M07A Compute Scope and Stop Gate (2026-12-01)
 - Status: APPROVED BY RESEARCHER
 - Decision: Maximum 24 model-representation combinations and 72 grouped inner-fold fitting procedures. Do not conduct augmentation training, custom CNN development, stacking, additional HPO, final full-training refit, Protocol A validation evaluation, Protocol B/C, or Reference Track execution. Stop after M07A and await researcher review before M07B.
+
+## D-016A — M07A Scientific Acceptance (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Accept all 24 complete M07A model-representation variants, 72 grouped fitting procedures, 1,224 fold-condition evaluations, and 4,984,128 prediction rows as controlled exploratory development evidence without repeating M07A.
+
+## D-016B — M07A Reproducibility Corrective Preflight (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Complete missing M07A execution source snapshots (`src/features/m07a_representations.py` and full dependency chain), resource reporting limitations, and a versioned erratum correcting `DL03__RP04` worst-condition ID from `P10_contrast_06` to `P06_gnoise_10` (`104.22 µm`).
+
+## D-016C — M07B Candidate Roster (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Use `ML01` (Extra Trees), `ML05` (LightGBM), and `DL03` (RealMLP) across 8 inherited `AU00` pipelines (`RP00`/`RP02`/`RP05` for `ML01` & `DL03`; `RP00`/`RP05` for `ML05`) and 17 new augmented variants. Preserve all 32 permanent model IDs.
+
+## D-016D — M07B Augmentation Registry (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Approve `AU00` (None), `AU01` (`b ~ U(-40, 40)`), `AU02` (`a ~ U(0.6, 1.4)`), `AU03` (`sigma ~ U(0, 10)`), and `AU04` (mixed `a, b, sigma` in order contrast -> brightness -> noise -> single `[0, 255]` clip).
+
+## D-016E — M07B Training Expansion Policy (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Preserve every original clean fitting observation and add exactly one augmented copy per original fitting row (`MANwidth` unchanged, augmentation applied before representation preprocessing, base `seed=42`).
+
+## D-016F — M07B Matched Augmentation Protocol (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Use the existing 3-fold `Series + Image` M05 inner CV, frozen M05C hyperparameters, frozen M07A representation contracts, actual fitted-state persistence, and `DL03` fixed `140` epochs (`REALMLP_FULL_INNER_TRAIN_FIXED_EPOCHS`). No HPO or held-out early stopping.
+
+## D-016G — M07B Baseline and Evaluation Reuse (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Reuse M07A `AU00` prediction evidence (1,661,376 rows) and the 51 canonical M07A fold-condition evaluation matrices without repeating valid `AU00` inference.
+
+## D-016H — M07B Enhancement Objectives (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Use separate primary objectives: pooled raw OOF clean MAE and pooled raw OOF mean corrupted MAE, with secondary zero-width (`3,167`), tolerance retention, CCC, resource usage, and multi-frontier Pareto analysis without composite weighting.
+
+## D-016I — M07B Compute Scope (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Maximum 17 new augmented variants, 51 primary grouped fitting procedures, 867 fold-condition evaluations, and 3,530,424 additional prediction rows.
+
+## D-016J — M07B Stop Gate (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Do not execute custom CNN, stacking, `HY01–HY05`, additional HPO, clean-duplication controls, final full-training refit, historical val/test evaluation, Protocol B/C, or Reference Track. Stop after M07B and await researcher review before M07C/M07D.

@@ -1,0 +1,4 @@
+fold_id,train_rows,eval_rows,train_gridline_groups,eval_gridline_groups,train_image_groups,eval_image_groups,eval_zero_width_rows,eval_positive_width_rows
+0,8160,4056,1360,676,24,12,1000,3056
+1,8142,4074,1357,679,25,11,1030,3044
+2,8130,4086,1355,681,23,13,1137,2949

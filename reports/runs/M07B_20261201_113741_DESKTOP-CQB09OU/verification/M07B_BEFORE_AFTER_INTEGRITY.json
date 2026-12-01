@@ -1,0 +1,160 @@
+{
+  "run_id": "M07B_20261201_113741_DESKTOP-CQB09OU",
+  "started_utc": "2026-12-01T04:37:48.537858+00:00",
+  "git_head": "ad73159d4bec59c216e678efc431452429fcd070",
+  "git_status_before": "## main...origin/main\n M docs/DECISIONS.md\n?? reports/runs/M07B_20261201_113741_DESKTOP-CQB09OU/\n?? scripts/run_m07b_preflight.py",
+  "before": {
+    "environments": {
+      "baseline": {
+        "python": "C:\\PROJECT\\krkCMd_research_starter_v1\\.venv\\Scripts\\python.exe",
+        "exists": true,
+        "freeze_sha256": "C9BEBFE1B8950B4AC6730DB68E349ED1C1BC447DA5DF8C0B9D693C829A975EDA",
+        "pkg_count": 112
+      },
+      "boost": {
+        "python": "C:\\PROJECT\\krkCMd_research_starter_v1\\.venv-boost\\Scripts\\python.exe",
+        "exists": true,
+        "freeze_sha256": "771E95964EAD47F8C6562F879D18D0D90A6E83918EB315D9AB6BB771F89A6297",
+        "pkg_count": 50
+      },
+      "signal_cpu": {
+        "python": "C:\\PROJECT\\krkCMd_research_starter_v1\\.venv-signal-cpu\\Scripts\\python.exe",
+        "exists": true,
+        "freeze_sha256": "C22ADDB782A6B7900C08C0DF3B84A823CC447432178D15756C77FDDB40C9684F",
+        "pkg_count": 42
+      },
+      "deep": {
+        "python": "C:\\PROJECT\\krkCMd_research_starter_v1\\.venv-deep\\Scripts\\python.exe",
+        "exists": true,
+        "freeze_sha256": "3D4B0FC1FD32870D9D537874646CF5EE38394B836975A31CDD736B9EC020E897",
+        "pkg_count": 64
+      },
+      "signal_tf": {
+        "python": "C:\\PROJECT\\krkCMd_research_starter_v1\\.venv-signal-tf\\Scripts\\python.exe",
+        "exists": true,
+        "freeze_sha256": "879AC93DDAEFE1F254648E2F7FA41442D537F7398C049279D8A2E040230EED31",
+        "pkg_count": 67
+      },
+      "signal_hydra": {
+        "python": "C:\\PROJECT\\krkCMd_research_starter_v1\\.venv-signal-hydra\\Scripts\\python.exe",
+        "exists": true,
+        "freeze_sha256": "144E1398313601017853FBEA6979F6A99303680FA6ACBC407C154CB6D4600F8C",
+        "pkg_count": 50
+      },
+      "foundation": {
+        "python": "C:\\PROJECT\\krkCMd_research_starter_v1\\.venv-foundation\\Scripts\\python.exe",
+        "exists": true,
+        "freeze_sha256": "A5DDBB7189C28B7AD1AFE107D9F595CE43A6C7AECD128BC36BF55FE44055F756",
+        "pkg_count": 81
+      },
+      "tabr": {
+        "python": "C:\\PROJECT\\krkCMd_research_starter_v1\\.venv-tabr\\Scripts\\python.exe",
+        "exists": true,
+        "freeze_sha256": "CA1C488D7C150636EF76793C7BF20F5AE99FC753B482558B7C8C9D77299AE789",
+        "pkg_count": 62
+      },
+      "hpo": {
+        "python": "C:\\PROJECT\\krkCMd_research_starter_v1\\.venv-hpo\\Scripts\\python.exe",
+        "exists": true,
+        "freeze_sha256": "275A8125D12364CACD82FDAD0063C9D0C737E106180543D436009A3C42E502E3",
+        "pkg_count": 12
+      }
+    },
+    "files_sha256": {
+      "configs/baseline.yaml": "1175981E4D283CC0A989A3E48209FDD62C4FA54289FBDF02737CEF311961C697",
+      "configs/model_registry.yaml": "6B902C8CED47D4BBD7A4FEF0176940211B48A4D109108EDA9AC06753C6909D11",
+      "data/raw/krkCMd_table.csv": "CCCA7965B225F77D35567573BB557A6E0476122C381E14AB1BDA898DF9F9B909",
+      "reports/tables/group_split_manifest.csv": "361A3446455F6BCB431E20319BDD33AA3CF6F7BD5A65EE74581C6A20EFCF7685",
+      "notebooks/06_M07A_controlled_preprocessing_analysis.ipynb": "99F3189C8149FEC724CE51D16E96BD7EC130BBC48AB88A368260C85C25426B9E",
+      "manuscript/krkCMd_paper_en_v0.1.docx": "BBB1EA614821BAC10855BB4B2E3E7EBCD11080E56D24E9C6DE84D315800C68A0",
+      "manuscript/krkCMd_paper_id_v0.1.docx": "01FD8CC435529D7B2DF2FAA742C1DAC7F47968E5E23B8D015F0F4895E3C23BF6",
+      "reports/runs/M05_20261127_212657_DESKTOP-CQB09OU/splits/M05_INNER_CV_MANIFEST.csv": "3FCD0D9AFA4A9DE4B6A17842254055D8BA2740DF32D3892C64306E0FB4C1E527",
+      "reports/runs/M05C_20261130_113526_DESKTOP-CQB09OU/frozen_selection/M05C_CONFIGURATION_FREEZE.json": "F61C3AA00EFF319409F0BB0216FB43E059802A45D7432B989422333FF1332BE2",
+      "reports/runs/M06_20261130_182450_DESKTOP-CQB09OU/predictions/M06_CONSOLIDATED_ROBUSTNESS_PREDICTIONS.csv.gz": "08B65A7E3EE7FD54A21D7F602F60744E87923587E590D98A65E83C43392772F0",
+      "reports/runs/M06B_20261130_205136_DESKTOP-CQB09OU/predictions/M06B_DIAGNOSTIC_PARITY_PREDICTIONS.csv.gz": "63227308A056235C4F14D1B27F8A24FEA3CC419D4778480F02222C28B2F59D8F",
+      "reports/runs/M07A_20261201_092725_DESKTOP-CQB09OU/metrics/M07A_OOF_AGGREGATE_RAW.csv": "FB6455CC1095C9A8DE9A9564BE5DA5267C7A524C01F4D6A9252B38DE41FDBF9E",
+      "reports/runs/M07A_20261201_092725_DESKTOP-CQB09OU/predictions/M07A_OOF_ML01.csv.gz": "CFDFFA0EA5720B765C42018B4435DC2C35668534D038C551859517CC52BF69B8",
+      "reports/runs/M07A_20261201_092725_DESKTOP-CQB09OU/predictions/M07A_OOF_ML05.csv.gz": "AF830CEF3890AF2351C596CA520B67A0E80E595D33D13E011E7D54A915C37F92",
+      "reports/runs/M07A_20261201_092725_DESKTOP-CQB09OU/predictions/M07A_OOF_DL03.csv.gz": "57722E7431058C4DDFECE3410955041C5C1EE80A638748EF6B9BD5EEFE81CD38",
+      "reports/runs/M07A_20261201_092725_DESKTOP-CQB09OU/perturbations/M07A_CORRUPTION_FINGERPRINTS.json": "A480EB98265F2C9D79471A3DF5630A3BA056A7D9633FDA12B9EA0DF4221999A7"
+    }
+  },
+  "after": {
+    "environments": {
+      "baseline": {
+        "python": "C:\\PROJECT\\krkCMd_research_starter_v1\\.venv\\Scripts\\python.exe",
+        "exists": true,
+        "freeze_sha256": "C9BEBFE1B8950B4AC6730DB68E349ED1C1BC447DA5DF8C0B9D693C829A975EDA",
+        "pkg_count": 112
+      },
+      "boost": {
+        "python": "C:\\PROJECT\\krkCMd_research_starter_v1\\.venv-boost\\Scripts\\python.exe",
+        "exists": true,
+        "freeze_sha256": "771E95964EAD47F8C6562F879D18D0D90A6E83918EB315D9AB6BB771F89A6297",
+        "pkg_count": 50
+      },
+      "signal_cpu": {
+        "python": "C:\\PROJECT\\krkCMd_research_starter_v1\\.venv-signal-cpu\\Scripts\\python.exe",
+        "exists": true,
+        "freeze_sha256": "C22ADDB782A6B7900C08C0DF3B84A823CC447432178D15756C77FDDB40C9684F",
+        "pkg_count": 42
+      },
+      "deep": {
+        "python": "C:\\PROJECT\\krkCMd_research_starter_v1\\.venv-deep\\Scripts\\python.exe",
+        "exists": true,
+        "freeze_sha256": "3D4B0FC1FD32870D9D537874646CF5EE38394B836975A31CDD736B9EC020E897",
+        "pkg_count": 64
+      },
+      "signal_tf": {
+        "python": "C:\\PROJECT\\krkCMd_research_starter_v1\\.venv-signal-tf\\Scripts\\python.exe",
+        "exists": true,
+        "freeze_sha256": "879AC93DDAEFE1F254648E2F7FA41442D537F7398C049279D8A2E040230EED31",
+        "pkg_count": 67
+      },
+      "signal_hydra": {
+        "python": "C:\\PROJECT\\krkCMd_research_starter_v1\\.venv-signal-hydra\\Scripts\\python.exe",
+        "exists": true,
+        "freeze_sha256": "144E1398313601017853FBEA6979F6A99303680FA6ACBC407C154CB6D4600F8C",
+        "pkg_count": 50
+      },
+      "foundation": {
+        "python": "C:\\PROJECT\\krkCMd_research_starter_v1\\.venv-foundation\\Scripts\\python.exe",
+        "exists": true,
+        "freeze_sha256": "A5DDBB7189C28B7AD1AFE107D9F595CE43A6C7AECD128BC36BF55FE44055F756",
+        "pkg_count": 81
+      },
+      "tabr": {
+        "python": "C:\\PROJECT\\krkCMd_research_starter_v1\\.venv-tabr\\Scripts\\python.exe",
+        "exists": true,
+        "freeze_sha256": "CA1C488D7C150636EF76793C7BF20F5AE99FC753B482558B7C8C9D77299AE789",
+        "pkg_count": 62
+      },
+      "hpo": {
+        "python": "C:\\PROJECT\\krkCMd_research_starter_v1\\.venv-hpo\\Scripts\\python.exe",
+        "exists": true,
+        "freeze_sha256": "275A8125D12364CACD82FDAD0063C9D0C737E106180543D436009A3C42E502E3",
+        "pkg_count": 12
+      }
+    },
+    "files_sha256": {
+      "configs/baseline.yaml": "1175981E4D283CC0A989A3E48209FDD62C4FA54289FBDF02737CEF311961C697",
+      "configs/model_registry.yaml": "6B902C8CED47D4BBD7A4FEF0176940211B48A4D109108EDA9AC06753C6909D11",
+      "data/raw/krkCMd_table.csv": "CCCA7965B225F77D35567573BB557A6E0476122C381E14AB1BDA898DF9F9B909",
+      "reports/tables/group_split_manifest.csv": "361A3446455F6BCB431E20319BDD33AA3CF6F7BD5A65EE74581C6A20EFCF7685",
+      "notebooks/06_M07A_controlled_preprocessing_analysis.ipynb": "99F3189C8149FEC724CE51D16E96BD7EC130BBC48AB88A368260C85C25426B9E",
+      "manuscript/krkCMd_paper_en_v0.1.docx": "BBB1EA614821BAC10855BB4B2E3E7EBCD11080E56D24E9C6DE84D315800C68A0",
+      "manuscript/krkCMd_paper_id_v0.1.docx": "01FD8CC435529D7B2DF2FAA742C1DAC7F47968E5E23B8D015F0F4895E3C23BF6",
+      "reports/runs/M05_20261127_212657_DESKTOP-CQB09OU/splits/M05_INNER_CV_MANIFEST.csv": "3FCD0D9AFA4A9DE4B6A17842254055D8BA2740DF32D3892C64306E0FB4C1E527",
+      "reports/runs/M05C_20261130_113526_DESKTOP-CQB09OU/frozen_selection/M05C_CONFIGURATION_FREEZE.json": "F61C3AA00EFF319409F0BB0216FB43E059802A45D7432B989422333FF1332BE2",
+      "reports/runs/M06_20261130_182450_DESKTOP-CQB09OU/predictions/M06_CONSOLIDATED_ROBUSTNESS_PREDICTIONS.csv.gz": "08B65A7E3EE7FD54A21D7F602F60744E87923587E590D98A65E83C43392772F0",
+      "reports/runs/M06B_20261130_205136_DESKTOP-CQB09OU/predictions/M06B_DIAGNOSTIC_PARITY_PREDICTIONS.csv.gz": "63227308A056235C4F14D1B27F8A24FEA3CC419D4778480F02222C28B2F59D8F",
+      "reports/runs/M07A_20261201_092725_DESKTOP-CQB09OU/metrics/M07A_OOF_AGGREGATE_RAW.csv": "FB6455CC1095C9A8DE9A9564BE5DA5267C7A524C01F4D6A9252B38DE41FDBF9E",
+      "reports/runs/M07A_20261201_092725_DESKTOP-CQB09OU/predictions/M07A_OOF_ML01.csv.gz": "CFDFFA0EA5720B765C42018B4435DC2C35668534D038C551859517CC52BF69B8",
+      "reports/runs/M07A_20261201_092725_DESKTOP-CQB09OU/predictions/M07A_OOF_ML05.csv.gz": "AF830CEF3890AF2351C596CA520B67A0E80E595D33D13E011E7D54A915C37F92",
+      "reports/runs/M07A_20261201_092725_DESKTOP-CQB09OU/predictions/M07A_OOF_DL03.csv.gz": "57722E7431058C4DDFECE3410955041C5C1EE80A638748EF6B9BD5EEFE81CD38",
+      "reports/runs/M07A_20261201_092725_DESKTOP-CQB09OU/perturbations/M07A_CORRUPTION_FINGERPRINTS.json": "A480EB98265F2C9D79471A3DF5630A3BA056A7D9633FDA12B9EA0DF4221999A7"
+    }
+  },
+  "mismatches": [],
+  "all_unchanged": true
+}

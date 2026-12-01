@@ -1,0 +1,97 @@
+{
+  "status": "COMPLETE",
+  "model_id": "DL03",
+  "representation_code": "RP05",
+  "representation_id": "RP05_raw_snv_concat_v1",
+  "augmentation_code": "AU03",
+  "augmentation_id": "AU03_gaussian_noise_uniform_sigma_v1",
+  "variant_id": "DL03__RP05__AU03",
+  "fold_id": 0,
+  "original_fitting_rows": 8160,
+  "augmented_fitting_rows": 8160,
+  "expanded_fitting_rows": 16320,
+  "eval_rows": 4056,
+  "input_dim": 1002,
+  "device": "cuda:0",
+  "rep_train_sec": 0.1972,
+  "fit_sec": 198.5823,
+  "save_sec": 0.0395,
+  "load_sec": 0.0114,
+  "reload_probe_max_diff": 0.0,
+  "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M07B_20261201_113741_DESKTOP-CQB09OU\\artifacts\\DL03__RP05__AU03__fold_0.pkl",
+  "artifact_size_bytes": 9272720,
+  "artifact_sha256": "262BB6B7D4AE29B851E75A2277C2DB6B0E3924BB4E417057EFC3B6CCB72C1EB9",
+  "peak_cuda_alloc_mb": 694.902,
+  "peak_cuda_res_mb": 736.0,
+  "conditions_completed": 17,
+  "cond_timings": {
+    "CLEAN": {
+      "rep_sec": 0.0525,
+      "pred_sec": 0.0836
+    },
+    "P01_bright_m20": {
+      "rep_sec": 0.0543,
+      "pred_sec": 0.0871
+    },
+    "P02_bright_p20": {
+      "rep_sec": 0.0579,
+      "pred_sec": 0.0873
+    },
+    "P03_contrast_08": {
+      "rep_sec": 0.0613,
+      "pred_sec": 0.084
+    },
+    "P04_contrast_12": {
+      "rep_sec": 0.0578,
+      "pred_sec": 0.0893
+    },
+    "P05_gnoise_5": {
+      "rep_sec": 0.0641,
+      "pred_sec": 0.0941
+    },
+    "P06_gnoise_10": {
+      "rep_sec": 0.063,
+      "pred_sec": 0.0897
+    },
+    "P07_gsmooth_1": {
+      "rep_sec": 0.067,
+      "pred_sec": 0.1007
+    },
+    "P08_bright_m40": {
+      "rep_sec": 0.0569,
+      "pred_sec": 0.0914
+    },
+    "P09_bright_p40": {
+      "rep_sec": 0.0633,
+      "pred_sec": 0.0897
+    },
+    "P10_contrast_06": {
+      "rep_sec": 0.0617,
+      "pred_sec": 0.0948
+    },
+    "P11_gamma_07": {
+      "rep_sec": 0.0618,
+      "pred_sec": 0.0904
+    },
+    "P12_gamma_15": {
+      "rep_sec": 0.0562,
+      "pred_sec": 0.0902
+    },
+    "P13_illum_grad_20": {
+      "rep_sec": 0.0554,
+      "pred_sec": 0.0932
+    },
+    "P14_impulse_002": {
+      "rep_sec": 0.0587,
+      "pred_sec": 0.0899
+    },
+    "P15_downsample_4": {
+      "rep_sec": 0.0544,
+      "pred_sec": 0.093
+    },
+    "P16_combined": {
+      "rep_sec": 0.0633,
+      "pred_sec": 0.0942
+    }
+  }
+}

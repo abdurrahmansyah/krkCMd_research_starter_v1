@@ -1,0 +1,64 @@
+{
+  "rows": [
+    {
+      "variant_id": "ML05__RP00__AU04",
+      "model_id": "ML05",
+      "representation_code": "RP00",
+      "augmentation_code": "AU04",
+      "expanded_rows": 128,
+      "input_dim": 501,
+      "device": "cpu",
+      "artifact_size_bytes": 33702,
+      "reload_max_diff": 0.0,
+      "status": "SYNTHETIC_COMPATIBILITY_PASS"
+    },
+    {
+      "variant_id": "ML05__RP05__AU01",
+      "model_id": "ML05",
+      "representation_code": "RP05",
+      "augmentation_code": "AU01",
+      "expanded_rows": 128,
+      "input_dim": 1002,
+      "device": "cpu",
+      "artifact_size_bytes": 61056,
+      "reload_max_diff": 0.0,
+      "status": "SYNTHETIC_COMPATIBILITY_PASS"
+    },
+    {
+      "variant_id": "ML05__RP05__AU02",
+      "model_id": "ML05",
+      "representation_code": "RP05",
+      "augmentation_code": "AU02",
+      "expanded_rows": 128,
+      "input_dim": 1002,
+      "device": "cpu",
+      "artifact_size_bytes": 61111,
+      "reload_max_diff": 0.0,
+      "status": "SYNTHETIC_COMPATIBILITY_PASS"
+    },
+    {
+      "variant_id": "ML05__RP05__AU03",
+      "model_id": "ML05",
+      "representation_code": "RP05",
+      "augmentation_code": "AU03",
+      "expanded_rows": 128,
+      "input_dim": 1002,
+      "device": "cpu",
+      "artifact_size_bytes": 73229,
+      "reload_max_diff": 0.0,
+      "status": "SYNTHETIC_COMPATIBILITY_PASS"
+    },
+    {
+      "variant_id": "ML05__RP05__AU04",
+      "model_id": "ML05",
+      "representation_code": "RP05",
+      "augmentation_code": "AU04",
+      "expanded_rows": 128,
+      "input_dim": 1002,
+      "device": "cpu",
+      "artifact_size_bytes": 60331,
+      "reload_max_diff": 0.0,
+      "status": "SYNTHETIC_COMPATIBILITY_PASS"
+    }
+  ]
+}

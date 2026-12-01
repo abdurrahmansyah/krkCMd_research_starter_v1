@@ -217,3 +217,15 @@ Append-only log. Do not rewrite old results.
   - **Raw+SNV (`RP05`, 1,002 dims):** Preserves clean MAE (`15.27–16.45 µm`) but yields only modest corrupted gain on clean-trained models (`-4.51%` `DL03`, `-0.96%` `ML06`, slight loss on `ML01`/`ML05`), motivating M07B train-only augmentation.
 - Verification: Independent NumPy recomputation `PASS` (`4,984,128` rows, `max_mae_diff=2.84e-14`, `max_rmse_diff=1.42e-14`); `06_M07A_controlled_preprocessing_analysis.ipynb` executed & exported to HTML (`exit=0`).
 - Next: Stop after M07A and await researcher review of `for_review/result_run_17_M07A.md`, `M07A_review_package.zip`, and `M07A_prediction_evidence_*.zip` before M07B.
+
+## EXP-015 — Milestone M07B: Controlled Training-Only Augmentation & Robust Representation Learning
+- Date: 2026-12-01
+- Run ID: `M07B_20261201_113741_DESKTOP-CQB09OU`
+- Status: COMPLETE (17 / 17 new augmented variants + 8 inherited M07A `AU00` baselines = 25 balanced variants; 51 / 51 grouped inner-fold fitting procedures; 867 / 867 fold-condition evaluations = 3,530,424 new OOF prediction rows, 0 failures; 51 / 51 fitted artifacts persisted & reload-verified; zero val/test exposure)
+- Approved Governance: `D-009A–J`, `D-010A–E`, `D-011A–J`, `D-012A–F`, `D-013A–I`, `D-014A–H`, `D-015A–J`, `D-016A–J` (`docs/DECISIONS.md`).
+- M07A Corrective Closure (`D-016A`): Documented `M07B_M07A_DOCUMENTATION_ERRATUM.md` (verifying `DL03__RP04` worst condition = `P06_gnoise_10`, `104.22 µm`), `M07B_M07A_SOURCE_PROVENANCE.csv`, and `M07B_M07A_EXECUTION_SOURCE_COVERAGE.csv`.
+- Key Pooled OOF Findings (`n=12,216` unaugmented validation rows across 3 grouped folds; `3,167` zero-width / `9,049` positive-width):
+  - **Mixed Augmentation + Raw-SNV (`RP05 + AU04`) Synergy:** `ML05__RP05__AU04` (`20.9586 µm` clean / `24.1771 µm` mean corrupted / `31.2303 µm` worst-condition) and `ML01__RP05__AU04` (`20.9307` / `24.2740` / `31.3248`) both outperform M07A's best overall variant (`DL03__RP02`, `23.7357` / `25.9545`) on both clean MAE and mean corrupted MAE.
+  - **Pareto Frontier B (Balanced Design, n=25; 7 non-dominated):** `ML05__RP05__AU04`, `ML01__RP05__AU04`, `ML01__RP05__AU02` (`19.7732 / 24.5190`), `ML01__RP05__AU01` (`18.1797 / 26.4322`), `ML01__RP05__AU03` (`15.2459 / 37.2545`), `ML05__RP00__AU00` (`14.8746 / 38.8506`), `ML01__RP00__AU00` (`14.6841 / 38.9663`).
+- Verification: Independent NumPy recomputation `PASS` (`3,530,424` rows, `max_mae_diff=1.42e-14`, `max_rmse_diff=1.42e-14`); `63` unit tests `OK`; `9` `.venv*` & `16` protected files `all_unchanged=true`; `07_M07B_training_augmentation_analysis.ipynb` executed; `M07B_review_package.zip` (`12/12` required sources covered, `PASS`).
+- Next: Stop after M07B and await researcher review of `for_review/result_run_18_M07B.md`, `M07B_review_package.zip`, and `M07B_prediction_evidence_{ML01,ML05,DL03}.zip` before M07C.

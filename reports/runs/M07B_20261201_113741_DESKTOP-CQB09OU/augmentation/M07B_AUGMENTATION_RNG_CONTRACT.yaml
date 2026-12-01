@@ -1,0 +1,15 @@
+base_seed: 42
+namespace: 70018
+rng: PCG64
+entropy_tuple: '[42, 70018, fold_id, policy_idx, component_idx]'
+policy_index:
+  AU00: 0
+  AU01: 1
+  AU02: 2
+  AU03: 3
+  AU04: 4
+component_index:
+  brightness: 1
+  contrast: 2
+  sigma: 3
+  gaussian_noise: 4

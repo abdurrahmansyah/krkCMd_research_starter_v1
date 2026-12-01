@@ -1,0 +1,23 @@
+{
+  "partitions": [
+    {
+      "model_id": "ML01",
+      "path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M07B_20261201_113741_DESKTOP-CQB09OU\\predictions\\M07B_OOF_ML01.csv.gz",
+      "rows": 1246032,
+      "sha256": "15AB20AAC5180659890BB6B07069A95E77013984F17DDA70E289CDC8E786F107"
+    },
+    {
+      "model_id": "ML05",
+      "path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M07B_20261201_113741_DESKTOP-CQB09OU\\predictions\\M07B_OOF_ML05.csv.gz",
+      "rows": 1038360,
+      "sha256": "5C793D004515B9E482C28BAFC66BAA2A5C0510C16497A35BA4BD964F7D999BBC"
+    },
+    {
+      "model_id": "DL03",
+      "path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M07B_20261201_113741_DESKTOP-CQB09OU\\predictions\\M07B_OOF_DL03.csv.gz",
+      "rows": 1246032,
+      "sha256": "4C5AB96C3D041DDF7533C326229DCE2EC69EA7783BAA6632BF5FF9B2509F316C"
+    }
+  ],
+  "total_new_rows": 3530424
+}

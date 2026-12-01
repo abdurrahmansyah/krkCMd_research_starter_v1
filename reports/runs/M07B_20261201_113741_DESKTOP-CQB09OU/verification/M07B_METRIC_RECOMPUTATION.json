@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "new_oof_rows_verified": 3530424,
+  "max_mae_diff": 1.4210854715202004e-14,
+  "max_rmse_diff": 1.4210854715202004e-14
+}

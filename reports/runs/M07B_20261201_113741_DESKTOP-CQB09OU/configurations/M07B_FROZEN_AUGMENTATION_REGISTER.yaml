@@ -1,0 +1,38 @@
+source_path: src/features/m07b_augmentation.py
+source_sha256: 6EE361EAF05A172796C4F1321A5BB03ECD1C38C9B6001185D6F8A3E5FF9B3380
+policies:
+  AU00:
+    augmentation_id: AU00_none_v1
+    policy_idx: 0
+    description: No augmentation (inherited M07A)
+  AU01:
+    augmentation_id: AU01_brightness_uniform_v1
+    policy_idx: 1
+    b_range:
+    - -40.0
+    - 40.0
+  AU02:
+    augmentation_id: AU02_contrast_uniform_v1
+    policy_idx: 2
+    a_range:
+    - 0.6
+    - 1.4
+  AU03:
+    augmentation_id: AU03_gaussian_noise_uniform_sigma_v1
+    policy_idx: 3
+    sigma_range:
+    - 0.0
+    - 10.0
+  AU04:
+    augmentation_id: AU04_mixed_photometric_v1
+    policy_idx: 4
+    a_range:
+    - 0.6
+    - 1.4
+    b_range:
+    - -40.0
+    - 40.0
+    sigma_range:
+    - 0.0
+    - 10.0
+    order: contrast->brightness->noise->single_clip

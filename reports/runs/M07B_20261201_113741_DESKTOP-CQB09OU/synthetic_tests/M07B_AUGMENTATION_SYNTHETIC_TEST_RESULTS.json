@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "policies": {
+    "AU01": {
+      "deterministic_max_diff": 0.0,
+      "a_min": 1.0,
+      "a_max": 1.0,
+      "b_min": -39.476463851669735,
+      "b_max": 39.86186772169168,
+      "sigma_min": 0.0,
+      "sigma_max": 0.0
+    },
+    "AU02": {
+      "deterministic_max_diff": 0.0,
+      "a_min": 0.6042253257776823,
+      "a_max": 1.3616941152298154,
+      "b_min": 0.0,
+      "b_max": 0.0,
+      "sigma_min": 0.0,
+      "sigma_max": 0.0
+    },
+    "AU03": {
+      "deterministic_max_diff": 0.0,
+      "a_min": 1.0,
+      "a_max": 1.0,
+      "b_min": 0.0,
+      "b_max": 0.0,
+      "sigma_min": 0.15901918438182228,
+      "sigma_max": 9.44853544457167
+    },
+    "AU04": {
+      "deterministic_max_diff": 0.0,
+      "a_min": 0.6227951982181638,
+      "a_max": 1.3930691284644867,
+      "b_min": -39.77200844245278,
+      "b_max": 37.93122614441258,
+      "sigma_min": 0.0814415497581189,
+      "sigma_max": 9.936112439872227
+    }
+  },
+  "input_unmutated": true
+}

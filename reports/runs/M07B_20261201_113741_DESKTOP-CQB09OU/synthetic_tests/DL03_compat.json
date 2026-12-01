@@ -1,0 +1,76 @@
+{
+  "rows": [
+    {
+      "variant_id": "DL03__RP00__AU04",
+      "model_id": "DL03",
+      "representation_code": "RP00",
+      "augmentation_code": "AU04",
+      "expanded_rows": 128,
+      "input_dim": 501,
+      "device": "cuda:0",
+      "artifact_size_bytes": 4984132,
+      "reload_max_diff": 0.0,
+      "status": "SYNTHETIC_COMPATIBILITY_PASS"
+    },
+    {
+      "variant_id": "DL03__RP02__AU04",
+      "model_id": "DL03",
+      "representation_code": "RP02",
+      "augmentation_code": "AU04",
+      "expanded_rows": 128,
+      "input_dim": 501,
+      "device": "cuda:0",
+      "artifact_size_bytes": 4984132,
+      "reload_max_diff": 0.0,
+      "status": "SYNTHETIC_COMPATIBILITY_PASS"
+    },
+    {
+      "variant_id": "DL03__RP05__AU01",
+      "model_id": "DL03",
+      "representation_code": "RP05",
+      "augmentation_code": "AU01",
+      "expanded_rows": 128,
+      "input_dim": 1002,
+      "device": "cuda:0",
+      "artifact_size_bytes": 9272718,
+      "reload_max_diff": 0.0,
+      "status": "SYNTHETIC_COMPATIBILITY_PASS"
+    },
+    {
+      "variant_id": "DL03__RP05__AU02",
+      "model_id": "DL03",
+      "representation_code": "RP05",
+      "augmentation_code": "AU02",
+      "expanded_rows": 128,
+      "input_dim": 1002,
+      "device": "cuda:0",
+      "artifact_size_bytes": 9272718,
+      "reload_max_diff": 0.0,
+      "status": "SYNTHETIC_COMPATIBILITY_PASS"
+    },
+    {
+      "variant_id": "DL03__RP05__AU03",
+      "model_id": "DL03",
+      "representation_code": "RP05",
+      "augmentation_code": "AU03",
+      "expanded_rows": 128,
+      "input_dim": 1002,
+      "device": "cuda:0",
+      "artifact_size_bytes": 9272718,
+      "reload_max_diff": 0.0,
+      "status": "SYNTHETIC_COMPATIBILITY_PASS"
+    },
+    {
+      "variant_id": "DL03__RP05__AU04",
+      "model_id": "DL03",
+      "representation_code": "RP05",
+      "augmentation_code": "AU04",
+      "expanded_rows": 128,
+      "input_dim": 1002,
+      "device": "cuda:0",
+      "artifact_size_bytes": 9272718,
+      "reload_max_diff": 0.0,
+      "status": "SYNTHETIC_COMPATIBILITY_PASS"
+    }
+  ]
+}

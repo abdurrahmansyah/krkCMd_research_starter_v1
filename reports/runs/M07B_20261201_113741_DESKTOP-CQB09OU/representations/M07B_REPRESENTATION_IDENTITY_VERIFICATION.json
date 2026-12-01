@@ -1,0 +1,30 @@
+{
+  "status": "VERIFIED_EXACT_M07A_MATCH",
+  "source_path": "src/features/m07a_representations.py",
+  "source_sha256": "ED7B46475C4F12B571B780A5867690B0DF2B94A0D31D6C8EC0FE6A07582884DE",
+  "representations": {
+    "RP00": {
+      "representation_id": "RP00_raw_v1",
+      "name": "Raw brightness profile",
+      "input_dim": 501,
+      "output_dim": 501,
+      "formula": "R(x) = x"
+    },
+    "RP02": {
+      "representation_id": "RP02_snv_v1",
+      "name": "Standard Normal Variate",
+      "input_dim": 501,
+      "output_dim": 501,
+      "ddof": 0,
+      "epsilon": 1e-08,
+      "formula": "z_i = (x_i - mean(x)) / max(std(x, ddof=0), 1e-8); 0 if std==0"
+    },
+    "RP05": {
+      "representation_id": "RP05_raw_snv_concat_v1",
+      "name": "Raw + SNV concatenation",
+      "input_dim": 501,
+      "output_dim": 1002,
+      "formula": "concat([RP00(x), RP02(x)], axis=1)"
+    }
+  }
+}
