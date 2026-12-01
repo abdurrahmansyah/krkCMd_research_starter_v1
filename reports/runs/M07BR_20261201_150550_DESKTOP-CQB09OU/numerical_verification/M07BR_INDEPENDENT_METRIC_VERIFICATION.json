@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "variant_condition_pairs_checked": 289,
+  "max_mae_diff_um": 1.4210854715202004e-14,
+  "max_rmse_diff_um": 2.842170943040401e-14,
+  "m07a_dl03_rp04_worst_condition_verified": "P06_gnoise_10",
+  "m07a_dl03_rp04_worst_mae_um": 104.218,
+  "key_findings_verified": [
+    {
+      "variant_id": "ML01__RP00__AU00",
+      "clean_mae_um": 14.684110608389515,
+      "mean_corrupted_mae_um": 38.96634871491516,
+      "worst_condition_mae_um": 132.3368100821214
+    },
+    {
+      "variant_id": "ML05__RP00__AU00",
+      "clean_mae_um": 14.87460684588666,
+      "mean_corrupted_mae_um": 38.85061439980666,
+      "worst_condition_mae_um": 136.3972417199497
+    },
+    {
+      "variant_id": "ML01__RP05__AU03",
+      "clean_mae_um": 15.245906341470867,
+      "mean_corrupted_mae_um": 37.2544790752243,
+      "worst_condition_mae_um": 129.7107461981171
+    },
+    {
+      "variant_id": "ML01__RP05__AU01",
+      "clean_mae_um": 18.17967558925083,
+      "mean_corrupted_mae_um": 26.432164713538647,
+      "worst_condition_mae_um": 91.1074388152192
+    },
+    {
+      "variant_id": "ML01__RP05__AU02",
+      "clean_mae_um": 19.77316133967045,
+      "mean_corrupted_mae_um": 24.51897519722645,
+      "worst_condition_mae_um": 35.29874518870223
+    },
+    {
+      "variant_id": "ML01__RP05__AU04",
+      "clean_mae_um": 20.93065254174212,
+      "mean_corrupted_mae_um": 24.27400133622546,
+      "worst_condition_mae_um": 31.32479153066092
+    },
+    {
+      "variant_id": "ML05__RP05__AU04",
+      "clean_mae_um": 20.95861284494282,
+      "mean_corrupted_mae_um": 24.177131411483163,
+      "worst_condition_mae_um": 31.230320325965447
+    }
+  ]
+}

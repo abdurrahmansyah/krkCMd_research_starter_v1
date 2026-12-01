@@ -1,0 +1,28 @@
+# M07B-R Source Dependency Graph
+
+Static project-local import closure from M07A/M07B entry points (`src.*` and `scripts.*`):
+
+- `scripts/run_m07a_score_and_pareto.py` -> `scripts/run_m07a_score_and_pareto.py` (entry_point)
+- `scripts/run_m07b_prepare_and_gates.py` -> `scripts/run_m07b_prepare_and_gates.py` (entry_point)
+- `scripts/run_m07b_experiment.py` -> `scripts/run_m07b_experiment.py` (entry_point)
+- `scripts/run_m07b_score_and_pareto.py` -> `scripts/run_m07b_score_and_pareto.py` (entry_point)
+- `scripts/generate_m07b_figures_and_notebook.py` -> `scripts/generate_m07b_figures_and_notebook.py` (entry_point)
+- `src/evaluation/m07b_worker.py` -> `src/evaluation/m07b_worker.py` (entry_point)
+- `src/evaluation/m07a_worker.py` -> `src/evaluation/m07a_worker.py` (entry_point)
+- `scripts/run_m07a_score_and_pareto.py` -> `src/evaluation/m06_preflight.py` (static_import)
+- `scripts/run_m07a_score_and_pareto.py` -> `src/evaluation/metrics.py` (static_import)
+- `scripts/run_m07b_prepare_and_gates.py` -> `src/evaluation/m06_data_and_perturbations.py` (static_import)
+- `scripts/run_m07b_prepare_and_gates.py` -> `src/evaluation/m06_preflight.py` (static_import)
+- `scripts/run_m07b_prepare_and_gates.py` -> `src/features/m07a_representations.py` (static_import)
+- `scripts/run_m07b_prepare_and_gates.py` -> `src/features/m07b_augmentation.py` (static_import)
+- `scripts/run_m07b_experiment.py` -> `scripts/resource_policy.py` (static_import)
+- `scripts/run_m07b_experiment.py` -> `src/features/m07b_augmentation.py` (static_import)
+- `scripts/run_m07b_score_and_pareto.py` -> `src/evaluation/m06_preflight.py` (static_import)
+- `scripts/run_m07b_score_and_pareto.py` -> `src/evaluation/metrics.py` (static_import)
+- `scripts/run_m07b_score_and_pareto.py` -> `src/features/m07b_augmentation.py` (static_import)
+- `src/evaluation/m07b_worker.py` -> `src/features/m07a_representations.py` (static_import)
+- `src/evaluation/m07b_worker.py` -> `src/features/m07b_augmentation.py` (static_import)
+- `src/evaluation/m07a_worker.py` -> `src/features/m07a_representations.py` (static_import)
+- `src/evaluation/m06_data_and_perturbations.py` -> `src/evaluation/m04a_data.py` (static_import)
+- `src/evaluation/m06_data_and_perturbations.py` -> `src/evaluation/m06_preflight.py` (static_import)
+- `src/evaluation/m06_data_and_perturbations.py` -> `src/features/perturbations.py` (static_import)

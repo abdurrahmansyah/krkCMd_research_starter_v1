@@ -1,0 +1,21 @@
+limitation_id,milestone_affected,scientific_consequence,confirmed_or_potential,current_resolution_status,further_scientific_work_needed,researcher_approval_required
+L01,M07A/M07B,Development selection bias from reused 3-fold inner CV,Confirmed,Unresolved until M07D/Protocol B,Yes,Yes
+L02,M04-M06B,Historical test/val exposure during earlier project phases,Confirmed,Isolated from M07A/M07B inner CV,Yes,Yes
+L03,M07A/M07B,No independent confirmatory M07A/M07B evaluation,Confirmed,Deferred to post-M07D,Yes,Yes
+L04,All,No external specimen-level validation,Confirmed,Out of current dataset scope,Future,Yes
+L05,M06/M07A/M07B,Synthetic perturbations not physically calibrated,Confirmed,Reported as synthetic stress test,No,No
+L06,M07B,"Training/evaluation perturbation-family overlap (brightness, contrast, noise)",Confirmed,Documented in M07B-R,Yes,Yes
+L07,M07B,Label-preservation assumptions under photometric augmentation,Confirmed,Documented in D-016E,No,No
+L08,M07B,"Increased training-exposure confounding (2x rows, 2x derived updates)",Confirmed,Deferred to M07D Controls A/B,Yes,Yes
+L09,M07A/M07B,Unresolved raw vs SNV feature dependence,Confirmed,Motivates M07C HY03,Yes,Yes
+L10,M07B,Weak historical baseline identity gate (VERIFIED_EXACT on summary),Confirmed,Audited in M07B-R (VERIFIED_WITH_DOCUMENTED_LIMITATION),No,No
+L11,M07B,Potential historical attempt-resume gate weakness (exists() only),Potential,0 resume hits in M07B; 16-pt gate proposed for M07C,No,No
+L12,M07A/M07B,Historical source identity limitations (only RP source has frozen SHA match),Confirmed,Documented in M07BR_HISTORICAL_SOURCE_PROVENANCE.csv,No,No
+L13,M07B,Missing continuous time-series monitor logs & separate inference timings,Confirmed,Documented in M07BR_HISTORICAL_RESOURCE_LIMITATIONS.md,No,No
+L14,M07A/M07B,Fitted-state internal weights not deserialized under read-only policy,Confirmed,51/51 raw byte hashes & 51/51 reload diffs verified,No,No
+L15,M07B,Evaluation row-alignment risk (missing explicit assertion in code),Potential,Resolved: 51/51 exact row-order match verified,No,No
+L16,M07B,Incomplete historical M07B archive dependency coverage (12/12 vs 15 static),Confirmed,Resolved in M07B-R (15/15 static closure),No,No
+L17,All,Repeated-stage and image clustering (36 Series+Image groups),Confirmed,Grouped CV enforced,No,No
+L18,M07B,Zero-width reliability trade-off under AU04,Confirmed,Tracked as secondary objective in M07C,Yes,Yes
+L19,M07B,No approved inferential equivalence analysis (ET vs LGBM),Confirmed,Descriptive reporting only,Optional,Yes
+L20,All,No established engineering acceptance threshold,Confirmed,Multi-objective Pareto only,No,No

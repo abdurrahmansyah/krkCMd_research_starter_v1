@@ -1,0 +1,32 @@
+domain_id,audit_domain,status,evidence_summary
+1,Historical archive integrity,VERIFIED,4/4 original zips match SHA-256 & entry counts
+2,Numerical prediction evidence,VERIFIED,"3,530,424 rows, 289 pairs, 867 evals verified"
+3,M07A representation source identity,VERIFIED,CURRENT_SOURCE_MATCHES_HISTORICAL_HASH (ED7B4647...)
+4,Other historical source identities,VERIFIED_WITH_LIMITATION,M07B sources match snapshot; M07A runner/worker unresolved
+5,Static dependency coverage,VERIFIED,15/15 project-local static dependencies mapped
+6,Dynamic execution dependency coverage,VERIFIED_WITH_LIMITATION,Subprocess workers mapped; runtime trace not re-executed
+7,Frozen M07B augmentation configuration,VERIFIED,M07B_FROZEN_AUGMENTATION_REGISTER.yaml matches D-016D
+8,Augmentation documentation reconciliation,VERIFIED,DOCUMENTATION_ERROR_CONFIRMED; erratum & v1 report created
+9,Existing augmentation matrix inventory,VERIFIED,"12/12 NPZ matrices present (97,728 augmented copies)"
+10,Augmentation array fingerprints,VERIFIED,12/12 array_sha256 exact match
+11,Augmentation parameter provenance,VERIFIED_WITH_LIMITATION,Bounds & RNG contract verified; raw z not stored separately
+12,Expanded fitting membership,VERIFIED,"195,456 row instances, 0 heldout overlap"
+13,Target preservation,VERIFIED,100% exact MANwidth match across original & augmented halves
+14,Shared augmentation identity,VERIFIED,51 procedures mapped to 12 shared NPZ fingerprints
+15,Augmentation-before-representation order,VERIFIED_WITH_LIMITATION,Verified in source & audit JSON; no intermediate tensor dumps
+16,Evaluation matrix fingerprints,VERIFIED,51/51 array_sha256 exact match
+17,Evaluation row ordering,VERIFIED,51/51 exact np.array_equal against CLEAN source_row_id
+18,Historical worker matrix consumption,VERIFIED_WITH_LIMITATION,Inferred via worker_result.json & OOF source_row_id
+19,Inherited AU00 numerical identity,VERIFIED,"8 pipelines, 1,661,376 M07A rows preserved without double-counting"
+20,Inherited AU00 procedure identity,VERIFIED_WITH_LIMITATION,24/24 .pkl present & attempts COMPLETE; not unpickled
+21,Frozen estimator configurations,VERIFIED,"ML01, ML05, DL03 match M05C freeze (DL03 140 epochs)"
+22,Actual fitted artifact identity,VERIFIED_WITH_LIMITATION,51/51 .pkl raw-byte SHA-256 match; not unpickled
+23,Existing reload evidence,VERIFIED,51/51 HISTORICAL_RELOAD_NUMERIC_EVIDENCE_VERIFIED
+24,Worker/runner attempt reconciliation,VERIFIED,51/51 worker_result.json & ledger COMPLETE (0 resume hits)
+25,Historical resource records,VERIFIED_WITH_LIMITATION,96.47 min elapsed / 91.06 min fit verified; continuous logs NOT_RECORDED
+26,Training exposure,VERIFIED_WITH_LIMITATION,"2x rows verified; DL03 updates (~8,960 vs ~17,920) derived only"
+27,Historical artifact protection,VERIFIED,Before/after protected files unchanged
+28,Environment preservation,VERIFIED,9/9 .venv* unchanged
+29,Supplementary archive integrity,VERIFIED,Verified post-packaging with internal SHA256SUMS.txt
+30,HY03 design specification completeness,VERIFIED,"6 planning variants, tensor shapes, param counts, 15 diagrams"
+31,Scientific stop-gate compliance,VERIFIED,"0 fits, 0 inferences, 0 predictions, 0 executable HY03 files"

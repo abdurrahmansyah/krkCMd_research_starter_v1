@@ -1,0 +1,8 @@
+{
+  "file": "src/features/m07a_representations.py",
+  "actual_sha256": "ED7B46475C4F12B571B780A5867690B0DF2B94A0D31D6C8EC0FE6A07582884DE",
+  "expected_historical_sha256": "ED7B46475C4F12B571B780A5867690B0DF2B94A0D31D6C8EC0FE6A07582884DE",
+  "m07a_register_recorded_sha256": "NOT_RECORDED_IN_YAML",
+  "matches_expected_historical": true,
+  "classification": "CURRENT_SOURCE_MATCHES_HISTORICAL_HASH"
+}

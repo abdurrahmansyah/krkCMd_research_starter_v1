@@ -1,0 +1,11 @@
+
+test_analytical_hy03_shapes_and_params (tests.test_m07br_audit_only.TestM07BRAuditOnly.test_analytical_hy03_shapes_and_params) ... ok
+test_augmentation_and_eval_matrix_identities (tests.test_m07br_audit_only.TestM07BRAuditOnly.test_augmentation_and_eval_matrix_identities) ... ok
+test_independent_metric_recomputation_and_rp_hash (tests.test_m07br_audit_only.TestM07BRAuditOnly.test_independent_metric_recomputation_and_rp_hash) ... ok
+test_no_executable_hy03_files_created (tests.test_m07br_audit_only.TestM07BRAuditOnly.test_no_executable_hy03_files_created) ... ok
+test_stop_gate_zero_execution_allowances (tests.test_m07br_audit_only.TestM07BRAuditOnly.test_stop_gate_zero_execution_allowances) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.035s
+
+OK

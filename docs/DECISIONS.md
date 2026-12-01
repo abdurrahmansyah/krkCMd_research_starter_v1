@@ -331,3 +331,43 @@
 ## D-016J — M07B Stop Gate (2026-12-01)
 - Status: APPROVED BY RESEARCHER
 - Decision: Do not execute custom CNN, stacking, `HY01–HY05`, additional HPO, clean-duplication controls, final full-training refit, historical val/test evaluation, Protocol B/C, or Reference Track. Stop after M07B and await researcher review before M07C/M07D.
+
+## D-017A — M07B Numerical Acceptance (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Accept the 17 complete augmented variants, 51 reported completed grouped fitting procedures, 867 reported completed fold-condition evaluations, 3,530,424 new prediction rows, and verified numerical metrics derived from saved predictions as exploratory development evidence. Do not repeat scientific execution.
+
+## D-017B — Augmentation Documentation Correction (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Correct the M07B scientific report to use `AU01` (brightness), `AU02` (contrast), `AU03` (Gaussian noise), and `AU04` (mixed brightness, contrast, and Gaussian noise). Preserve the original erroneous report, create a versioned erratum and corrected report, and verify from actual execution evidence whether the discrepancy is documentation-only or a material protocol deviation.
+
+## D-017C — Historical Representation Provenance (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Reclassify `src/features/m07a_representations.py` as `CURRENT_SOURCE_MATCHES_HISTORICAL_HASH` provided its actual SHA-256 matches the historical frozen representation register. Preserve unresolved historical provenance classifications for other sources whose execution identity cannot be established.
+
+## D-017D — Corrective Evidence Collection (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Execute Run 19 `M07B-R` as a read-only corrective closure collecting frozen registers, execution manifests, augmentation fingerprints, expanded memberships, `AU00` references, historical logs, artifact inventories, reload evidence, resource records, and source snapshots without running scientific fitting or inference.
+
+## D-017E — Independent Identity Verification (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Verify the 12 existing augmentation matrices, expanded fitting memberships, target preservation, and all 51 existing evaluation matrices, their fingerprints, and exact `source_row_id` ordering without performing scientific fitting or inference.
+
+## D-017F — Complete Source and Archive Coverage (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Complete actual M07A/M07B execution dependency coverage including source hashes, archive-relative paths, and internal SHA-256 manifests without claiming historical execution identity without supporting evidence.
+
+## D-017G — Historical Procedure Limitations (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Document weak historical baseline identity gate, weak historical attempt-resume gate, missing resource records, incomplete artifact provenance, training-exposure confounding, and other audit-identified limitations without fabricating logs or replacing scientific results.
+
+## D-017H — Future Custom-Model Direction (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Approve `HY03` Dual-Stream Multiscale CNN as the priority architecture-design direction for M07C. Preserve `HY01`, `HY02`, `HY04`, and `HY05` as registered inactive candidates. The six proposed `HY03` variants are a planning roster only; no executable implementation or training is authorized.
+
+## D-017I — M07C Design Preparation (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Authorize document-level preparation of exact `HY03` architecture specification, tensor-shape analysis, parameter-count analysis, training contract, persistence contract, evaluation design, bounded compute plan, and researcher approval requirements. Do not implement or train `HY03` during `M07B-R`.
+
+## D-017J — M07B-R Stop Gate (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Do not execute HPO, scientific retraining, repeated scientific inference, new reload-probe inference, custom model implementation or training, historical val/test evaluation, Protocol B, five-fold sensitivity, LOSO, Reference Track, or additional statistical experiments. Stop after corrective closure and `HY03` design preparation, and await explicit researcher approval for M07C implementation and execution.

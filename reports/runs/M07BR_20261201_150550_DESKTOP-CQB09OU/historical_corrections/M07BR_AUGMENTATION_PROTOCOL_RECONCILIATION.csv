@@ -1,0 +1,6 @@
+policy_code,erroneous_report_text,approved_d016_definition,actual_register_match,status
+AU00,None,None (inherited M07A nonaugmented baseline),True,DOCUMENTATION_ERROR_CONFIRMED
+AU01,Photometric,"Brightness offset Uniform(-40, 40)",True,DOCUMENTATION_ERROR_CONFIRMED
+AU02,Structural/Blur+Downsample,"Contrast multiplier Uniform(0.6, 1.4) centered at profile mean",True,DOCUMENTATION_ERROR_CONFIRMED
+AU03,Noise,"Gaussian noise with sigma Uniform(0, 10)",True,DOCUMENTATION_ERROR_CONFIRMED
+AU04,Mixed Photometric+Structural+Noise,"Mixed contrast -> brightness -> Gaussian noise -> single [0, 255] clip",True,DOCUMENTATION_ERROR_CONFIRMED

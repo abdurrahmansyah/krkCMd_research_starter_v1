@@ -1,0 +1,4 @@
+fold_id,n_fitting_rows,n_heldout_rows,row_overlap,series_image_group_overlap,heldout_zero_width,heldout_pos_width
+0,8160,4056,0,0,1000,3056
+1,8142,4074,0,0,1030,3044
+2,8130,4086,0,0,1137,2949

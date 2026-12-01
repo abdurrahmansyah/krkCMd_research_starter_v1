@@ -1,0 +1,14 @@
+{
+  "total_new_rows": 3530424,
+  "per_model_rows": {
+    "ML01": 1246032,
+    "ML05": 1038360,
+    "DL03": 1246032
+  },
+  "variant_condition_combinations": 289,
+  "fold_condition_evaluations": 867,
+  "canonical_key_unique": true,
+  "all_raw_finite": true,
+  "all_nonneg_finite": true,
+  "nonneg_clipping_exact": true
+}

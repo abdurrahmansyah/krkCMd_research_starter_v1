@@ -1,0 +1,13 @@
+fold_id,policy_code,n_original,n_augmented,n_expanded,unique_parent_ids,ids_match_inner_cv_train,y_orig_exact_match,y_aug_exact_match,heldout_overlap
+0,AU01,8160,8160,16320,8160,True,True,True,0
+0,AU02,8160,8160,16320,8160,True,True,True,0
+0,AU03,8160,8160,16320,8160,True,True,True,0
+0,AU04,8160,8160,16320,8160,True,True,True,0
+1,AU01,8142,8142,16284,8142,True,True,True,0
+1,AU02,8142,8142,16284,8142,True,True,True,0
+1,AU03,8142,8142,16284,8142,True,True,True,0
+1,AU04,8142,8142,16284,8142,True,True,True,0
+2,AU01,8130,8130,16260,8130,True,True,True,0
+2,AU02,8130,8130,16260,8130,True,True,True,0
+2,AU03,8130,8130,16260,8130,True,True,True,0
+2,AU04,8130,8130,16260,8130,True,True,True,0

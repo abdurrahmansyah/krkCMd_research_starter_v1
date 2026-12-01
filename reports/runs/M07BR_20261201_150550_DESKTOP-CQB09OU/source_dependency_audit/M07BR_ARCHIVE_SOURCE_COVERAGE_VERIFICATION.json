@@ -1,0 +1,26 @@
+{
+  "entry_points_scanned": 7,
+  "unique_project_local_dependencies": 15,
+  "dependencies": [
+    "scripts/generate_m07b_figures_and_notebook.py",
+    "scripts/resource_policy.py",
+    "scripts/run_m07a_score_and_pareto.py",
+    "scripts/run_m07b_experiment.py",
+    "scripts/run_m07b_prepare_and_gates.py",
+    "scripts/run_m07b_score_and_pareto.py",
+    "src/evaluation/m04a_data.py",
+    "src/evaluation/m06_data_and_perturbations.py",
+    "src/evaluation/m06_preflight.py",
+    "src/evaluation/m07a_worker.py",
+    "src/evaluation/m07b_worker.py",
+    "src/evaluation/metrics.py",
+    "src/features/m07a_representations.py",
+    "src/features/m07b_augmentation.py",
+    "src/features/perturbations.py"
+  ],
+  "dynamic_subprocess_workers": [
+    "src/evaluation/m07b_worker.py",
+    "src/evaluation/m07a_worker.py"
+  ],
+  "static_closure_complete": true
+}

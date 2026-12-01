@@ -1,0 +1,18 @@
+{
+  "corrective_review_package": {
+    "archive": "for_review\\M07BR_corrective_review_package.zip",
+    "size_bytes": 161275,
+    "total_entries": 77,
+    "manifest_entries": 76,
+    "external_sha256": "78E9A39490F880719E144E4BF8BDD368804EB96080B79CD8C3C2C8035C41ED92",
+    "byte_verified": true
+  },
+  "hy03_design_review_package": {
+    "archive": "for_review\\M07C_HY03_design_review_package.zip",
+    "size_bytes": 1358865,
+    "total_entries": 48,
+    "manifest_entries": 47,
+    "external_sha256": "EDF111A73A7DA2AF25F881FDC818CF22D9B75940E1B55642B4D183434C2004CC",
+    "byte_verified": true
+  }
+}

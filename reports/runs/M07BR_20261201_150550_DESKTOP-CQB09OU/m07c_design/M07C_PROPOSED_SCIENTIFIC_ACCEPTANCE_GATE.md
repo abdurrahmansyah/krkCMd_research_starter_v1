@@ -1,0 +1,3 @@
+# M07C Proposed 16-Point Scientific Acceptance Gate
+
+Before any future resume or acceptance, verify: (1) authorized variant-fold ID, (2) unique attempt ID, (3) worker `COMPLETE`/`PASS`, (4) runner `exit_code=0`, (5) valid watchdog outcome, (6) fitted artifact presence & SHA-256, (7) verified preprocessing/target-transform state, (8) reload probe `PASS`, (9) canonical prediction keys unique, (10) exact held-out membership, (11) exact condition fingerprints, (12) all 17 conditions complete, (13) finite raw predictions, (14) exact target identity, (15) exact nonnegative clipping, (16) atomic completion registration.

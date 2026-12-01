@@ -1,0 +1,77 @@
+status: PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION
+model_id: HY03
+model_name: HY03 Dual-Stream Multiscale CNN
+input_contract:
+  raw_stream: x / 255.0 -> [B, 1, 501]
+  snv_stream: RP02(x) -> [B, 1, 501]
+branch_spec:
+  stem:
+  - op: Conv1D
+    c_in: 1
+    c_out: 16
+    k: 3
+    p: 1
+    s: 1
+    d: 1
+    act: GELU
+  - op: Conv1D
+    c_in: 1
+    c_out: 16
+    k: 7
+    p: 3
+    s: 1
+    d: 1
+    act: GELU
+  - op: Conv1D
+    c_in: 1
+    c_out: 16
+    k: 15
+    p: 7
+    s: 1
+    d: 1
+    act: GELU
+  encoder:
+  - op: Conv1D
+    c_in: 48
+    c_out: 64
+    k: 5
+    p: 2
+    s: 1
+    d: 1
+    act: GELU
+  - op: MaxPool1D
+    k: 2
+    s: 2
+    p: 0
+    ceil_mode: false
+  - op: Conv1D
+    c_in: 64
+    c_out: 64
+    k: 3
+    p: 1
+    s: 1
+    d: 1
+    act: GELU
+  - op: AdaptiveAvgPool1D
+    output_size: 8
+  - op: Flatten
+  - op: Linear
+    d_in: 512
+    d_out: 64
+    act: GELU
+heads:
+  single_stream:
+  - Linear(64, 32)
+  - GELU
+  - Linear(32, 1)
+  dual_concat:
+  - Concat([h_raw, h_snv]) -> 128
+  - Linear(128, 32)
+  - GELU
+  - Linear(32, 1)
+  dual_gated:
+  - g = sigmoid(Linear(128, 64)([h_raw, h_snv]))
+  - h = g*h_raw + (1-g)*h_snv
+  - Linear(64, 32)
+  - GELU
+  - Linear(32, 1)

@@ -1,0 +1,36 @@
+{
+  "total_dev_observations": 12216,
+  "zero_width_observations": 3167,
+  "positive_width_observations": 9049,
+  "unique_series_image_groups": 36,
+  "all_zero_overlap": true,
+  "fold_summary": [
+    {
+      "fold_id": 0,
+      "n_fitting_rows": 8160,
+      "n_heldout_rows": 4056,
+      "row_overlap": 0,
+      "series_image_group_overlap": 0,
+      "heldout_zero_width": 1000,
+      "heldout_pos_width": 3056
+    },
+    {
+      "fold_id": 1,
+      "n_fitting_rows": 8142,
+      "n_heldout_rows": 4074,
+      "row_overlap": 0,
+      "series_image_group_overlap": 0,
+      "heldout_zero_width": 1030,
+      "heldout_pos_width": 3044
+    },
+    {
+      "fold_id": 2,
+      "n_fitting_rows": 8130,
+      "n_heldout_rows": 4086,
+      "row_overlap": 0,
+      "series_image_group_overlap": 0,
+      "heldout_zero_width": 1137,
+      "heldout_pos_width": 2949
+    }
+  ]
+}

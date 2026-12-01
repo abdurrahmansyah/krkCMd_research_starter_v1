@@ -1,0 +1,91 @@
+variant_id,branch_id,layer_id,operation,input_shape,output_shape,kernel,padding,stride,dilation,activation,shape_derivation,design_limitation
+HY03-V01,raw,stem_k3,Conv1D,"[B,1,501]","[B,16,501]",3,1,1,1,GELU,floor((501+2-3)/1+1)=501,Zero-padding edge effect
+HY03-V01,raw,stem_k7,Conv1D,"[B,1,501]","[B,16,501]",7,3,1,1,GELU,floor((501+6-7)/1+1)=501,Zero-padding edge effect
+HY03-V01,raw,stem_k15,Conv1D,"[B,1,501]","[B,16,501]",15,7,1,1,GELU,floor((501+14-15)/1+1)=501,Zero-padding edge effect
+HY03-V01,raw,stem_concat,Concat,"[B,16,501]x3","[B,48,501]",-,-,-,-,None,Channel concat,None
+HY03-V01,raw,enc_conv1,Conv1D,"[B,48,501]","[B,64,501]",5,2,1,1,GELU,floor((501+4-5)/1+1)=501,None
+HY03-V01,raw,enc_maxpool,MaxPool1D,"[B,64,501]","[B,64,250]",2,0,2,1,None,floor((501-2)/2+1)=250,Odd length 501 drops final unpaired pos
+HY03-V01,raw,enc_conv2,Conv1D,"[B,64,250]","[B,64,250]",3,1,1,1,GELU,floor((250+2-3)/1+1)=250,None
+HY03-V01,raw,enc_adapool,AdaptiveAvgPool1D,"[B,64,250]","[B,64,8]",-,-,-,-,None,8 coarse spatial bins,Coarse spatial compression
+HY03-V01,raw,enc_flatten,Flatten,"[B,64,8]","[B,512]",-,-,-,-,None,64*8=512,None
+HY03-V01,raw,enc_proj,Linear,"[B,512]","[B,64]",-,-,-,-,GELU,512->64,None
+HY03-V02,raw,stem_k3,Conv1D,"[B,1,501]","[B,16,501]",3,1,1,1,GELU,floor((501+2-3)/1+1)=501,Zero-padding edge effect
+HY03-V02,raw,stem_k7,Conv1D,"[B,1,501]","[B,16,501]",7,3,1,1,GELU,floor((501+6-7)/1+1)=501,Zero-padding edge effect
+HY03-V02,raw,stem_k15,Conv1D,"[B,1,501]","[B,16,501]",15,7,1,1,GELU,floor((501+14-15)/1+1)=501,Zero-padding edge effect
+HY03-V02,raw,stem_concat,Concat,"[B,16,501]x3","[B,48,501]",-,-,-,-,None,Channel concat,None
+HY03-V02,raw,enc_conv1,Conv1D,"[B,48,501]","[B,64,501]",5,2,1,1,GELU,floor((501+4-5)/1+1)=501,None
+HY03-V02,raw,enc_maxpool,MaxPool1D,"[B,64,501]","[B,64,250]",2,0,2,1,None,floor((501-2)/2+1)=250,Odd length 501 drops final unpaired pos
+HY03-V02,raw,enc_conv2,Conv1D,"[B,64,250]","[B,64,250]",3,1,1,1,GELU,floor((250+2-3)/1+1)=250,None
+HY03-V02,raw,enc_adapool,AdaptiveAvgPool1D,"[B,64,250]","[B,64,8]",-,-,-,-,None,8 coarse spatial bins,Coarse spatial compression
+HY03-V02,raw,enc_flatten,Flatten,"[B,64,8]","[B,512]",-,-,-,-,None,64*8=512,None
+HY03-V02,raw,enc_proj,Linear,"[B,512]","[B,64]",-,-,-,-,GELU,512->64,None
+HY03-V03,snv,stem_k3,Conv1D,"[B,1,501]","[B,16,501]",3,1,1,1,GELU,floor((501+2-3)/1+1)=501,Zero-padding edge effect
+HY03-V03,snv,stem_k7,Conv1D,"[B,1,501]","[B,16,501]",7,3,1,1,GELU,floor((501+6-7)/1+1)=501,Zero-padding edge effect
+HY03-V03,snv,stem_k15,Conv1D,"[B,1,501]","[B,16,501]",15,7,1,1,GELU,floor((501+14-15)/1+1)=501,Zero-padding edge effect
+HY03-V03,snv,stem_concat,Concat,"[B,16,501]x3","[B,48,501]",-,-,-,-,None,Channel concat,None
+HY03-V03,snv,enc_conv1,Conv1D,"[B,48,501]","[B,64,501]",5,2,1,1,GELU,floor((501+4-5)/1+1)=501,None
+HY03-V03,snv,enc_maxpool,MaxPool1D,"[B,64,501]","[B,64,250]",2,0,2,1,None,floor((501-2)/2+1)=250,Odd length 501 drops final unpaired pos
+HY03-V03,snv,enc_conv2,Conv1D,"[B,64,250]","[B,64,250]",3,1,1,1,GELU,floor((250+2-3)/1+1)=250,None
+HY03-V03,snv,enc_adapool,AdaptiveAvgPool1D,"[B,64,250]","[B,64,8]",-,-,-,-,None,8 coarse spatial bins,Coarse spatial compression
+HY03-V03,snv,enc_flatten,Flatten,"[B,64,8]","[B,512]",-,-,-,-,None,64*8=512,None
+HY03-V03,snv,enc_proj,Linear,"[B,512]","[B,64]",-,-,-,-,GELU,512->64,None
+HY03-V04,raw,stem_k3,Conv1D,"[B,1,501]","[B,16,501]",3,1,1,1,GELU,floor((501+2-3)/1+1)=501,Zero-padding edge effect
+HY03-V04,raw,stem_k7,Conv1D,"[B,1,501]","[B,16,501]",7,3,1,1,GELU,floor((501+6-7)/1+1)=501,Zero-padding edge effect
+HY03-V04,raw,stem_k15,Conv1D,"[B,1,501]","[B,16,501]",15,7,1,1,GELU,floor((501+14-15)/1+1)=501,Zero-padding edge effect
+HY03-V04,raw,stem_concat,Concat,"[B,16,501]x3","[B,48,501]",-,-,-,-,None,Channel concat,None
+HY03-V04,raw,enc_conv1,Conv1D,"[B,48,501]","[B,64,501]",5,2,1,1,GELU,floor((501+4-5)/1+1)=501,None
+HY03-V04,raw,enc_maxpool,MaxPool1D,"[B,64,501]","[B,64,250]",2,0,2,1,None,floor((501-2)/2+1)=250,Odd length 501 drops final unpaired pos
+HY03-V04,raw,enc_conv2,Conv1D,"[B,64,250]","[B,64,250]",3,1,1,1,GELU,floor((250+2-3)/1+1)=250,None
+HY03-V04,raw,enc_adapool,AdaptiveAvgPool1D,"[B,64,250]","[B,64,8]",-,-,-,-,None,8 coarse spatial bins,Coarse spatial compression
+HY03-V04,raw,enc_flatten,Flatten,"[B,64,8]","[B,512]",-,-,-,-,None,64*8=512,None
+HY03-V04,raw,enc_proj,Linear,"[B,512]","[B,64]",-,-,-,-,GELU,512->64,None
+HY03-V04,snv,stem_k3,Conv1D,"[B,1,501]","[B,16,501]",3,1,1,1,GELU,floor((501+2-3)/1+1)=501,Zero-padding edge effect
+HY03-V04,snv,stem_k7,Conv1D,"[B,1,501]","[B,16,501]",7,3,1,1,GELU,floor((501+6-7)/1+1)=501,Zero-padding edge effect
+HY03-V04,snv,stem_k15,Conv1D,"[B,1,501]","[B,16,501]",15,7,1,1,GELU,floor((501+14-15)/1+1)=501,Zero-padding edge effect
+HY03-V04,snv,stem_concat,Concat,"[B,16,501]x3","[B,48,501]",-,-,-,-,None,Channel concat,None
+HY03-V04,snv,enc_conv1,Conv1D,"[B,48,501]","[B,64,501]",5,2,1,1,GELU,floor((501+4-5)/1+1)=501,None
+HY03-V04,snv,enc_maxpool,MaxPool1D,"[B,64,501]","[B,64,250]",2,0,2,1,None,floor((501-2)/2+1)=250,Odd length 501 drops final unpaired pos
+HY03-V04,snv,enc_conv2,Conv1D,"[B,64,250]","[B,64,250]",3,1,1,1,GELU,floor((250+2-3)/1+1)=250,None
+HY03-V04,snv,enc_adapool,AdaptiveAvgPool1D,"[B,64,250]","[B,64,8]",-,-,-,-,None,8 coarse spatial bins,Coarse spatial compression
+HY03-V04,snv,enc_flatten,Flatten,"[B,64,8]","[B,512]",-,-,-,-,None,64*8=512,None
+HY03-V04,snv,enc_proj,Linear,"[B,512]","[B,64]",-,-,-,-,GELU,512->64,None
+HY03-V05,raw,stem_k3,Conv1D,"[B,1,501]","[B,16,501]",3,1,1,1,GELU,floor((501+2-3)/1+1)=501,Zero-padding edge effect
+HY03-V05,raw,stem_k7,Conv1D,"[B,1,501]","[B,16,501]",7,3,1,1,GELU,floor((501+6-7)/1+1)=501,Zero-padding edge effect
+HY03-V05,raw,stem_k15,Conv1D,"[B,1,501]","[B,16,501]",15,7,1,1,GELU,floor((501+14-15)/1+1)=501,Zero-padding edge effect
+HY03-V05,raw,stem_concat,Concat,"[B,16,501]x3","[B,48,501]",-,-,-,-,None,Channel concat,None
+HY03-V05,raw,enc_conv1,Conv1D,"[B,48,501]","[B,64,501]",5,2,1,1,GELU,floor((501+4-5)/1+1)=501,None
+HY03-V05,raw,enc_maxpool,MaxPool1D,"[B,64,501]","[B,64,250]",2,0,2,1,None,floor((501-2)/2+1)=250,Odd length 501 drops final unpaired pos
+HY03-V05,raw,enc_conv2,Conv1D,"[B,64,250]","[B,64,250]",3,1,1,1,GELU,floor((250+2-3)/1+1)=250,None
+HY03-V05,raw,enc_adapool,AdaptiveAvgPool1D,"[B,64,250]","[B,64,8]",-,-,-,-,None,8 coarse spatial bins,Coarse spatial compression
+HY03-V05,raw,enc_flatten,Flatten,"[B,64,8]","[B,512]",-,-,-,-,None,64*8=512,None
+HY03-V05,raw,enc_proj,Linear,"[B,512]","[B,64]",-,-,-,-,GELU,512->64,None
+HY03-V05,snv,stem_k3,Conv1D,"[B,1,501]","[B,16,501]",3,1,1,1,GELU,floor((501+2-3)/1+1)=501,Zero-padding edge effect
+HY03-V05,snv,stem_k7,Conv1D,"[B,1,501]","[B,16,501]",7,3,1,1,GELU,floor((501+6-7)/1+1)=501,Zero-padding edge effect
+HY03-V05,snv,stem_k15,Conv1D,"[B,1,501]","[B,16,501]",15,7,1,1,GELU,floor((501+14-15)/1+1)=501,Zero-padding edge effect
+HY03-V05,snv,stem_concat,Concat,"[B,16,501]x3","[B,48,501]",-,-,-,-,None,Channel concat,None
+HY03-V05,snv,enc_conv1,Conv1D,"[B,48,501]","[B,64,501]",5,2,1,1,GELU,floor((501+4-5)/1+1)=501,None
+HY03-V05,snv,enc_maxpool,MaxPool1D,"[B,64,501]","[B,64,250]",2,0,2,1,None,floor((501-2)/2+1)=250,Odd length 501 drops final unpaired pos
+HY03-V05,snv,enc_conv2,Conv1D,"[B,64,250]","[B,64,250]",3,1,1,1,GELU,floor((250+2-3)/1+1)=250,None
+HY03-V05,snv,enc_adapool,AdaptiveAvgPool1D,"[B,64,250]","[B,64,8]",-,-,-,-,None,8 coarse spatial bins,Coarse spatial compression
+HY03-V05,snv,enc_flatten,Flatten,"[B,64,8]","[B,512]",-,-,-,-,None,64*8=512,None
+HY03-V05,snv,enc_proj,Linear,"[B,512]","[B,64]",-,-,-,-,GELU,512->64,None
+HY03-V06,raw,stem_k3,Conv1D,"[B,1,501]","[B,16,501]",3,1,1,1,GELU,floor((501+2-3)/1+1)=501,Zero-padding edge effect
+HY03-V06,raw,stem_k7,Conv1D,"[B,1,501]","[B,16,501]",7,3,1,1,GELU,floor((501+6-7)/1+1)=501,Zero-padding edge effect
+HY03-V06,raw,stem_k15,Conv1D,"[B,1,501]","[B,16,501]",15,7,1,1,GELU,floor((501+14-15)/1+1)=501,Zero-padding edge effect
+HY03-V06,raw,stem_concat,Concat,"[B,16,501]x3","[B,48,501]",-,-,-,-,None,Channel concat,None
+HY03-V06,raw,enc_conv1,Conv1D,"[B,48,501]","[B,64,501]",5,2,1,1,GELU,floor((501+4-5)/1+1)=501,None
+HY03-V06,raw,enc_maxpool,MaxPool1D,"[B,64,501]","[B,64,250]",2,0,2,1,None,floor((501-2)/2+1)=250,Odd length 501 drops final unpaired pos
+HY03-V06,raw,enc_conv2,Conv1D,"[B,64,250]","[B,64,250]",3,1,1,1,GELU,floor((250+2-3)/1+1)=250,None
+HY03-V06,raw,enc_adapool,AdaptiveAvgPool1D,"[B,64,250]","[B,64,8]",-,-,-,-,None,8 coarse spatial bins,Coarse spatial compression
+HY03-V06,raw,enc_flatten,Flatten,"[B,64,8]","[B,512]",-,-,-,-,None,64*8=512,None
+HY03-V06,raw,enc_proj,Linear,"[B,512]","[B,64]",-,-,-,-,GELU,512->64,None
+HY03-V06,snv,stem_k3,Conv1D,"[B,1,501]","[B,16,501]",3,1,1,1,GELU,floor((501+2-3)/1+1)=501,Zero-padding edge effect
+HY03-V06,snv,stem_k7,Conv1D,"[B,1,501]","[B,16,501]",7,3,1,1,GELU,floor((501+6-7)/1+1)=501,Zero-padding edge effect
+HY03-V06,snv,stem_k15,Conv1D,"[B,1,501]","[B,16,501]",15,7,1,1,GELU,floor((501+14-15)/1+1)=501,Zero-padding edge effect
+HY03-V06,snv,stem_concat,Concat,"[B,16,501]x3","[B,48,501]",-,-,-,-,None,Channel concat,None
+HY03-V06,snv,enc_conv1,Conv1D,"[B,48,501]","[B,64,501]",5,2,1,1,GELU,floor((501+4-5)/1+1)=501,None
+HY03-V06,snv,enc_maxpool,MaxPool1D,"[B,64,501]","[B,64,250]",2,0,2,1,None,floor((501-2)/2+1)=250,Odd length 501 drops final unpaired pos
+HY03-V06,snv,enc_conv2,Conv1D,"[B,64,250]","[B,64,250]",3,1,1,1,GELU,floor((250+2-3)/1+1)=250,None
+HY03-V06,snv,enc_adapool,AdaptiveAvgPool1D,"[B,64,250]","[B,64,8]",-,-,-,-,None,8 coarse spatial bins,Coarse spatial compression
+HY03-V06,snv,enc_flatten,Flatten,"[B,64,8]","[B,512]",-,-,-,-,None,64*8=512,None
+HY03-V06,snv,enc_proj,Linear,"[B,512]","[B,64]",-,-,-,-,GELU,512->64,None

@@ -1,0 +1,7 @@
+variant_id,architecture,training_policy,raw_stream,snv_stream,fusion_head,authorization_status
+HY03-V01,Single-stream raw multiscale CNN,AU00,RP00 (x/255),None,Concat->Head64,PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION
+HY03-V02,Single-stream raw multiscale CNN,AU04,RP00 (x/255),None,Concat->Head64,PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION
+HY03-V03,Single-stream SNV multiscale CNN,AU04,None,RP02 (SNV),Concat->Head64,PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION
+HY03-V04,Dual-stream concatenation fusion,AU00,RP00 (x/255),RP02 (SNV),Concat128->Head,PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION
+HY03-V05,Dual-stream concatenation fusion,AU04,RP00 (x/255),RP02 (SNV),Concat128->Head,PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION
+HY03-V06,Dual-stream feature-wise gated fusion,AU04,RP00 (x/255),RP02 (SNV),SigmoidGate64->Head,PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION

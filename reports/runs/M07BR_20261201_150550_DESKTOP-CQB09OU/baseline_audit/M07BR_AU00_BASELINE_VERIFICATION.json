@@ -1,0 +1,7 @@
+{
+  "inherited_pipelines": 8,
+  "expected_fold_artifacts": 24,
+  "present_fold_artifacts": 24,
+  "attempt_pass_count": 24,
+  "overall_classification": "VERIFIED_WITH_DOCUMENTED_LIMITATION"
+}

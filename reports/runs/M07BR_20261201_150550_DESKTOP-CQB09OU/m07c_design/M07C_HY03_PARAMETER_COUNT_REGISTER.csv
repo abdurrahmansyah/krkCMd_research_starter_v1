@@ -1,0 +1,11 @@
+component,specification,analytical_trainable_params
+branch_stem_k3,"Conv1D(1->16, k=3)",64
+branch_stem_k7,"Conv1D(1->16, k=7)",128
+branch_stem_k15,"Conv1D(1->16, k=15)",256
+branch_enc_conv1,"Conv1D(48->64, k=5)",15424
+branch_enc_conv2,"Conv1D(64->64, k=3)",12352
+branch_enc_proj,Linear(512->64),32832
+single_stream_branch_total,One stream branch subtotal,61056
+single_stream_total (V01-V03),1 branch + Head(64->32->1),63169
+dual_concat_total (V04-V05),2 branches + Head(128->32->1),126273
+dual_gated_total (V06),2 branches + Gate(128->64) + Head(64->32->1),132481
