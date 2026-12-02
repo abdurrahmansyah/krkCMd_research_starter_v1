@@ -1,0 +1,24 @@
+{
+  "run_id": "M08A_20261201_232116_DESKTOP-CQB09OU",
+  "run_dir": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU",
+  "m07d_zips": [
+    {
+      "archive": "M07D_review_package.zip",
+      "exists": true,
+      "size_bytes": 2766402,
+      "actual_sha256": "17bdc148cd9bca4006d6c16bafa463b295140c59fedb0869701590fb1e03629b",
+      "recorded_sha256": "17bdc148cd9bca4006d6c16bafa463b295140c59fedb0869701590fb1e03629b",
+      "sha256_match": true,
+      "zip_test_ok": true
+    },
+    {
+      "archive": "M07D_prediction_evidence.zip",
+      "exists": true,
+      "size_bytes": 23067415,
+      "actual_sha256": "f1083bd16641a489bfb0ff7b4da2f9bcb54515a5eb7025ffa1237beb970f956a",
+      "recorded_sha256": "f1083bd16641a489bfb0ff7b4da2f9bcb54515a5eb7025ffa1237beb970f956a",
+      "sha256_match": true,
+      "zip_test_ok": true
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "pipeline_id": "HY03_SINGLE_RAW__RP00__AU04",
+  "model_id": "HY03_SINGLE_RAW",
+  "fold_id": 2,
+  "representation": "RP00",
+  "augmentation": "AU04",
+  "epochs": 100,
+  "config": {
+    "architecture_version": "HY03_v1.1_DeterministicEquivalentPooling",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 128,
+    "seed": 42,
+    "epochs": 100,
+    "variant": "HY03-V01"
+  },
+  "config_sha256": "c551c53ac274bc87e49482d11c0882ab353679cdd9b0636a5f3aa3f0a6c78359",
+  "train_npz_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\data_prep\\folds\\fold_2_train_AU04.npz",
+  "probe_npz_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\data_prep\\eval_matrices\\fold_2__CLEAN.npz",
+  "expected_fit_pop_hash": "B6F7129BFF8454EBB3D6F52AA98BA88EFBC7DA99E5E0445D7B4DF033886223A8",
+  "expected_fit_y_hash": "C754F7DC8EC202DDC7C0C8ECB9D39E8EBAEB8B25CC63C009CF2E1B6F47A8ED2D",
+  "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\artifacts\\HY03_SINGLE_RAW__RP00__AU04__fold_2.pt",
+  "train_worker_json": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\execution\\HY03_SINGLE_RAW__RP00__AU04\\fold_2\\attempt_001\\train_worker_result.json"
+}

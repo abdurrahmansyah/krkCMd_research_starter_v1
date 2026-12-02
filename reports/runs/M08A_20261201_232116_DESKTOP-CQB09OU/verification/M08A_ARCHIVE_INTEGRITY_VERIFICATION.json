@@ -1,0 +1,41 @@
+{
+  "archives": [
+    {
+      "archive_name": "M08A_review_package.zip",
+      "size_bytes": 748362,
+      "member_count": 44,
+      "sha256": "098d9f6d1b18957124656c34103b75a9de51e2a046014cee6d483b5f09a33a76",
+      "zip_test_ok": true
+    },
+    {
+      "archive_name": "M08A_prediction_evidence_tree_boost.zip",
+      "size_bytes": 46728171,
+      "member_count": 30,
+      "sha256": "e4e1fdf9836402b21bd53604b1f00c7b0300473f1f6f2c9dbd99cef6f3f32bcd",
+      "zip_test_ok": true
+    },
+    {
+      "archive_name": "M08A_prediction_evidence_deep_tabular.zip",
+      "size_bytes": 23712607,
+      "member_count": 15,
+      "sha256": "ee64b464a90c1ed8281a954b3ede94d0502920b364b930aca2429287dc3178d7",
+      "zip_test_ok": true
+    },
+    {
+      "archive_name": "M08A_prediction_evidence_hy03.zip",
+      "size_bytes": 21625278,
+      "member_count": 12,
+      "sha256": "c7cfd8db4b70c6a2bd51005e725fc9f19e6d7859a4a71d4cd3ed382d514c709f",
+      "zip_test_ok": true
+    },
+    {
+      "archive_name": "M08A_prediction_evidence_signal_foundation.zip",
+      "size_bytes": 7922743,
+      "member_count": 5,
+      "sha256": "49998b17f8d46c585c9ea3875ebdd0dab33e475c7381a52ce606df53be637c63",
+      "zip_test_ok": true
+    }
+  ],
+  "env_unchanged": true,
+  "protected_unchanged": true
+}

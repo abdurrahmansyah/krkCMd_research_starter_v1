@@ -1,0 +1,212 @@
+{
+  "pipeline_id": "ML05__RP05__AU04",
+  "model_id": "ML05",
+  "fold_id": 1,
+  "representation": "RP05",
+  "config": {
+    "colsample_bytree": 1.0,
+    "device": "cpu",
+    "learning_rate": 0.02273554961343805,
+    "min_child_samples": 40,
+    "n_estimators": 300,
+    "n_jobs": 16,
+    "num_leaves": 63,
+    "random_state": 42,
+    "subsample": 0.8,
+    "subsample_freq": 1,
+    "verbose": -1
+  },
+  "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\artifacts\\ML05__RP05__AU04__fold_1.pkl",
+  "expected_artifact_sha256": "b1a17a293ddd39e7938e5b9e28536c88fa0071aaa30525e39c24a625f2300ca0",
+  "probe_npz_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\data_prep\\eval_matrices\\fold_1__CLEAN.npz",
+  "y_probe_train": [
+    370.04601512428036,
+    277.3623853505674,
+    259.32517747042255,
+    294.14479233660217,
+    276.027568522457,
+    284.4915781561769,
+    285.8507242736546,
+    182.68976666616462,
+    162.96298802765614,
+    171.58504984151296,
+    170.6613919143995,
+    182.58766997896538,
+    301.2165043059349,
+    159.92379011294727,
+    144.92046377354393,
+    173.6085365164495,
+    193.22849053627309,
+    180.70474491888697,
+    348.1662890755479,
+    137.17020577325735,
+    133.65451172358402,
+    149.21422808182274,
+    157.32952653888518,
+    127.3680434380555,
+    264.7442320782894,
+    95.93180582724429,
+    42.3528039033276,
+    26.007705993588864,
+    153.61283686018348,
+    197.18517411008438,
+    618.54106092301,
+    527.4247294954728,
+    551.8239973417247,
+    600.3455077121588,
+    554.8327937280924,
+    509.1293316539642,
+    363.1038840937313,
+    290.49026766463555,
+    289.12070943060667,
+    311.7981655967436,
+    304.21811699423995,
+    335.7537038547415,
+    269.79644973106736,
+    98.45294259794365,
+    230.25773523059814,
+    241.49585709760115,
+    245.66895706809044,
+    234.63803763654275,
+    631.5571254800182,
+    45.662546288618834,
+    44.12320763518604,
+    117.39717020815364,
+    40.97719289825778,
+    379.7665433598951,
+    206.80983019616457,
+    60.96815235573138,
+    56.92549133014242,
+    61.230161120537026,
+    65.75274448351043,
+    140.44399249166386,
+    294.27659369731373,
+    59.51655888657252,
+    132.76077349437048,
+    139.4450722872566
+  ],
+  "reload_probe_csv": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\execution\\ML05__RP05__AU04\\fold_1\\attempt_001\\reload_probe.csv",
+  "eval_matrices": [
+    {
+      "condition_id": "CLEAN",
+      "npz_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\data_prep\\eval_matrices\\fold_1__CLEAN.npz",
+      "array_sha256": "16D94C050D2AC65313078C788E6BABB30F708BC2B5CD7FC384DE664AE4AF7467",
+      "y_val_sha256": "48FE7201E4118496D9B082D5DE623C098D8990F620DDD0364A322C53B0CAB3DB",
+      "source_row_id_sha256": "8D57E950FECA523C22D55C4C92F38A6C4F5A86AF19F200A27B8705508FFBB1FC"
+    },
+    {
+      "condition_id": "P01_bright_m20",
+      "npz_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\data_prep\\eval_matrices\\fold_1__P01_bright_m20.npz",
+      "array_sha256": "891D0A896746A5F1348FB2842269DF3B0559B756349E3EDEC53160B2EE38E205",
+      "y_val_sha256": "48FE7201E4118496D9B082D5DE623C098D8990F620DDD0364A322C53B0CAB3DB",
+      "source_row_id_sha256": "8D57E950FECA523C22D55C4C92F38A6C4F5A86AF19F200A27B8705508FFBB1FC"
+    },
+    {
+      "condition_id": "P02_bright_p20",
+      "npz_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\data_prep\\eval_matrices\\fold_1__P02_bright_p20.npz",
+      "array_sha256": "4C5481532F7F0B50C31B2B1002A545707F0CAE4AD4E3671E1032C31E05A5D3E5",
+      "y_val_sha256": "48FE7201E4118496D9B082D5DE623C098D8990F620DDD0364A322C53B0CAB3DB",
+      "source_row_id_sha256": "8D57E950FECA523C22D55C4C92F38A6C4F5A86AF19F200A27B8705508FFBB1FC"
+    },
+    {
+      "condition_id": "P03_contrast_08",
+      "npz_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\data_prep\\eval_matrices\\fold_1__P03_contrast_08.npz",
+      "array_sha256": "79268E636F958C06D838DA65CC82B3B3CA4CA19866BF139197E070ED4C7CDFA4",
+      "y_val_sha256": "48FE7201E4118496D9B082D5DE623C098D8990F620DDD0364A322C53B0CAB3DB",
+      "source_row_id_sha256": "8D57E950FECA523C22D55C4C92F38A6C4F5A86AF19F200A27B8705508FFBB1FC"
+    },
+    {
+      "condition_id": "P04_contrast_12",
+      "npz_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\data_prep\\eval_matrices\\fold_1__P04_contrast_12.npz",
+      "array_sha256": "BB0B506FE302D8EE0B6A895A853923D76914AD89662DF49B0984D880BDA487FD",
+      "y_val_sha256": "48FE7201E4118496D9B082D5DE623C098D8990F620DDD0364A322C53B0CAB3DB",
+      "source_row_id_sha256": "8D57E950FECA523C22D55C4C92F38A6C4F5A86AF19F200A27B8705508FFBB1FC"
+    },
+    {
+      "condition_id": "P05_gnoise_5",
+      "npz_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\data_prep\\eval_matrices\\fold_1__P05_gnoise_5.npz",
+      "array_sha256": "F3353A4DBF303DEF5D6FD7A934E232E7C3D056E3C1E1F528BC1731852D26C589",
+      "y_val_sha256": "48FE7201E4118496D9B082D5DE623C098D8990F620DDD0364A322C53B0CAB3DB",
+      "source_row_id_sha256": "8D57E950FECA523C22D55C4C92F38A6C4F5A86AF19F200A27B8705508FFBB1FC"
+    },
+    {
+      "condition_id": "P06_gnoise_10",
+      "npz_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\data_prep\\eval_matrices\\fold_1__P06_gnoise_10.npz",
+      "array_sha256": "11181229F90E8FB6987B3D2506F4DE4797903ACF7892AA6061615FA08ED4567A",
+      "y_val_sha256": "48FE7201E4118496D9B082D5DE623C098D8990F620DDD0364A322C53B0CAB3DB",
+      "source_row_id_sha256": "8D57E950FECA523C22D55C4C92F38A6C4F5A86AF19F200A27B8705508FFBB1FC"
+    },
+    {
+      "condition_id": "P07_gsmooth_1",
+      "npz_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\data_prep\\eval_matrices\\fold_1__P07_gsmooth_1.npz",
+      "array_sha256": "67509FFB9E0A92EFBA2D55AF09FC5CB47BC54BB9A460120962B2E629C7F2AB1C",
+      "y_val_sha256": "48FE7201E4118496D9B082D5DE623C098D8990F620DDD0364A322C53B0CAB3DB",
+      "source_row_id_sha256": "8D57E950FECA523C22D55C4C92F38A6C4F5A86AF19F200A27B8705508FFBB1FC"
+    },
+    {
+      "condition_id": "P08_bright_m40",
+      "npz_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\data_prep\\eval_matrices\\fold_1__P08_bright_m40.npz",
+      "array_sha256": "2132E02690276ADD9D10739E1866A0BBD8B0355BCDDBCEA65BBB7AAD0879F64D",
+      "y_val_sha256": "48FE7201E4118496D9B082D5DE623C098D8990F620DDD0364A322C53B0CAB3DB",
+      "source_row_id_sha256": "8D57E950FECA523C22D55C4C92F38A6C4F5A86AF19F200A27B8705508FFBB1FC"
+    },
+    {
+      "condition_id": "P09_bright_p40",
+      "npz_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\data_prep\\eval_matrices\\fold_1__P09_bright_p40.npz",
+      "array_sha256": "65F2AF197D23E868F5B5D9926621EC0EF3553C7DB38FF8BB28BC23798174A65A",
+      "y_val_sha256": "48FE7201E4118496D9B082D5DE623C098D8990F620DDD0364A322C53B0CAB3DB",
+      "source_row_id_sha256": "8D57E950FECA523C22D55C4C92F38A6C4F5A86AF19F200A27B8705508FFBB1FC"
+    },
+    {
+      "condition_id": "P10_contrast_06",
+      "npz_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\data_prep\\eval_matrices\\fold_1__P10_contrast_06.npz",
+      "array_sha256": "A7CAB403596C1D5F15EAB4D64AEF3103F75DE49F752C561E737A4263F11CAE90",
+      "y_val_sha256": "48FE7201E4118496D9B082D5DE623C098D8990F620DDD0364A322C53B0CAB3DB",
+      "source_row_id_sha256": "8D57E950FECA523C22D55C4C92F38A6C4F5A86AF19F200A27B8705508FFBB1FC"
+    },
+    {
+      "condition_id": "P11_gamma_07",
+      "npz_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\data_prep\\eval_matrices\\fold_1__P11_gamma_07.npz",
+      "array_sha256": "47CB1D770F22BDDB315E5F40572091F645F09CBAD1453B42828F1849A8E3C3AB",
+      "y_val_sha256": "48FE7201E4118496D9B082D5DE623C098D8990F620DDD0364A322C53B0CAB3DB",
+      "source_row_id_sha256": "8D57E950FECA523C22D55C4C92F38A6C4F5A86AF19F200A27B8705508FFBB1FC"
+    },
+    {
+      "condition_id": "P12_gamma_15",
+      "npz_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\data_prep\\eval_matrices\\fold_1__P12_gamma_15.npz",
+      "array_sha256": "66D32D0BE913F7DEE2754B0E9403ABB5AFBF3910FBBE95F55AFD50B628A060FE",
+      "y_val_sha256": "48FE7201E4118496D9B082D5DE623C098D8990F620DDD0364A322C53B0CAB3DB",
+      "source_row_id_sha256": "8D57E950FECA523C22D55C4C92F38A6C4F5A86AF19F200A27B8705508FFBB1FC"
+    },
+    {
+      "condition_id": "P13_illum_grad_20",
+      "npz_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\data_prep\\eval_matrices\\fold_1__P13_illum_grad_20.npz",
+      "array_sha256": "1A2E450B6B69FBD7B65226A61BB06B6C9AF70936576BEEC2F77BF06279097F6D",
+      "y_val_sha256": "48FE7201E4118496D9B082D5DE623C098D8990F620DDD0364A322C53B0CAB3DB",
+      "source_row_id_sha256": "8D57E950FECA523C22D55C4C92F38A6C4F5A86AF19F200A27B8705508FFBB1FC"
+    },
+    {
+      "condition_id": "P14_impulse_002",
+      "npz_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\data_prep\\eval_matrices\\fold_1__P14_impulse_002.npz",
+      "array_sha256": "FA09C4EA481D0CCE4B5CFC40031311B4CB04EC560937B591A2BE98150C4DBA13",
+      "y_val_sha256": "48FE7201E4118496D9B082D5DE623C098D8990F620DDD0364A322C53B0CAB3DB",
+      "source_row_id_sha256": "8D57E950FECA523C22D55C4C92F38A6C4F5A86AF19F200A27B8705508FFBB1FC"
+    },
+    {
+      "condition_id": "P15_downsample_4",
+      "npz_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\data_prep\\eval_matrices\\fold_1__P15_downsample_4.npz",
+      "array_sha256": "88E1C38C29F6F34BC83F3D60A49F779563FE401F852CC6413C3A14415E8C2D8B",
+      "y_val_sha256": "48FE7201E4118496D9B082D5DE623C098D8990F620DDD0364A322C53B0CAB3DB",
+      "source_row_id_sha256": "8D57E950FECA523C22D55C4C92F38A6C4F5A86AF19F200A27B8705508FFBB1FC"
+    },
+    {
+      "condition_id": "P16_combined",
+      "npz_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\data_prep\\eval_matrices\\fold_1__P16_combined.npz",
+      "array_sha256": "8D1220640B6083048E111C73828FA71146EFC50712DBE86FF53FE60264C92553",
+      "y_val_sha256": "48FE7201E4118496D9B082D5DE623C098D8990F620DDD0364A322C53B0CAB3DB",
+      "source_row_id_sha256": "8D57E950FECA523C22D55C4C92F38A6C4F5A86AF19F200A27B8705508FFBB1FC"
+    }
+  ],
+  "staged_predictions_parquet": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\execution\\ML05__RP05__AU04\\fold_1\\attempt_001\\staged_predictions.csv.gz",
+  "inf_worker_json": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\execution\\ML05__RP05__AU04\\fold_1\\attempt_001\\inf_worker_result.json"
+}

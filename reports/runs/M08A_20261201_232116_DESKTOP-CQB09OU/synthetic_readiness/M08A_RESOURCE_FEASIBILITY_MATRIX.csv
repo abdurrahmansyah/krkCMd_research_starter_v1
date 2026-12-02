@@ -1,0 +1,10 @@
+pipeline_id,measured_train_sec,measured_1cond_inf_sec,projected_full_attempt_sec,attempt_budget_sec,peak_rss_gib,peak_vram_delta_mib,feasible
+ML01__RP05__AU04,257.8,2.91,260.7,1800.0,0.75,0.0,True
+ML05__RP05__AU04,22.58,2.09,24.67,1800.0,0.638,0.0,True
+DL03__RP05__AU04,19.42,6.97,550.79,1800.0,1.684,0.0,True
+DL04__RP00__AU00,40.2,5.44,1077.52,1800.0,0.916,0.0,True
+DL05__RP00__AU00,7.2,4.56,148.62,1800.0,1.185,0.0,True
+SG04__RP00__AU00,51.61,8.14,868.29,1800.0,0.736,0.0,True
+SG06__RP00__AU00,338.19,37.86,376.05,1800.0,27.101,0.0,True
+FM03__RP00__AU00,77.62,168.41,2940.53,7200.0,18.56,0.0,True
+HY03_DUAL_CONCAT__RP05__AU04,39.06,3.81,785.05,1800.0,1.271,0.0,True

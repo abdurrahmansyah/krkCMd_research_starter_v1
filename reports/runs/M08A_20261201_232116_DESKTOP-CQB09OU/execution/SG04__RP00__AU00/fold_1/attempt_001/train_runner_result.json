@@ -1,0 +1,10 @@
+{
+  "stage": "train",
+  "returncode": 0,
+  "timed_out": false,
+  "suspend_detected": false,
+  "violation_reason": null,
+  "elapsed_sec": 671.312,
+  "peak_rss_bytes": 837373952,
+  "peak_vram_delta_mib": null
+}

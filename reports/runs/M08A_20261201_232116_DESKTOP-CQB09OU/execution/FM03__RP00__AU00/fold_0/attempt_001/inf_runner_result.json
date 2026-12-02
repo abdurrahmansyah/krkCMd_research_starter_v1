@@ -1,0 +1,10 @@
+{
+  "stage": "inference",
+  "returncode": 0,
+  "timed_out": false,
+  "suspend_detected": false,
+  "violation_reason": null,
+  "elapsed_sec": 1544.375,
+  "peak_rss_bytes": 20006199296,
+  "peak_vram_delta_mib": null
+}

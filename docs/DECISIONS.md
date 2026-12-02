@@ -515,3 +515,51 @@
 ## D-020L — M07D Stop Gate (2026-12-01)
 - Status: APPROVED BY RESEARCHER
 - Decision: Stop after M07D and await explicit researcher review before any HPO, `HY01/02/04/05`, stacking, final refit, Protocol A val/test, Protocol B/C, 5-fold sensitivity, LOSO, or Reference Track.
+
+## D-021A — Formal Closure of M07 Enhancement Development (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Formally close M07 enhancement development after Run 22 (`M07D_20261201_210337_DESKTOP-CQB09OU`, `54` unique variants, `162` fits, `2,754` evals, `11,214,288` rows); freeze all M07 decisions and perform a read-only corrective audit of Run 22 deliverables without rewriting historical M07 files.
+
+## D-021B — Two-Track M08A Scientific Evaluation Framework (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Authorize M08A as a frozen Protocol B (`protocol_b_series_image_3fold.csv`, `19,098` observations) grouped internal robustness benchmark with two equal-status tracks: Track I (`13` clean-trained frozen baselines `B01–B13`) and Track II (`11` enhancement finalists `E01–E11`), deduplicated into `22` unique pipelines (`E01=B01` and `E02=B04`) evaluated across `CLEAN + P01–P16` (`17` conditions, `51` canonical matrices).
+
+## D-021C — Protocol B Split Purity and Zero Leakage (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Use the existing frozen Protocol B 3-fold `Series+Image` grouped CV manifest (`19,098` rows) with zero cross-fold leakage, zero Protocol A contamination, and full `Series`, `Image`, `Gridline`, `Stage`, and zero/positive-width provenance.
+
+## D-021D — Fresh Fold-Local Training Augmentation and Perturbation Integrity (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Generate fresh fold-local training augmentation matrices (`AU01–AU04`) strictly from Protocol B fold training rows using isolated namespace `80023` (`BASE_SEED=42`, `PCG64`, `SeedSequence([42, 80023, fold_id, policy_idx, component_idx])`), while evaluating frozen `P01–P16` exclusively on held-out clean validation rows.
+
+## D-021E — Frozen Procedure Contracts and No Hidden Retuning (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Freeze all hyperparameters, representation specs (`RP00`, `RP02`, `RP05`), augmentation specs (`AU00–AU04`), `HY03 v1.1` architectures/schedules, and neural monitoring rules; prohibit HPO, M07E, `HY01/02/04/05`, stacking, `CD01`/`UM01` experiments, and `DL03` 70-epoch recovery.
+
+## D-021F — Bounded Compute and Representative Resource Feasibility Gate (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Authorize at most `22` unique pipelines, `66` grouped fits, `1,122` evals, `7,142,652` prediction rows, `66` artifacts/contexts, `1,800 s` per non-foundation complete attempt, `7,200 s` per `FM03` complete attempt, and `57,600 s` cumulative scientific time; enforce a mandatory bounded synthetic readiness and representative resource feasibility gate before main execution.
+
+## D-021G — Evidence-Driven Acceptance Gate and Corrected Durable Budget Ledger (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Replace all hard-coded `True` acceptance flags with evidence-driven checks (`16`-point gate) and enforce fail-closed durable SQLite lifecycle states (`RESERVED` -> `TRAINING` -> `TRAINED` -> `EVALUATING` -> `ACCEPTED`/`FAILED`), no silent ledger recreation, terminal state immutability, complete-attempt monotonic deadlines, worker-level hash checks, and integration-level negative testing.
+
+## D-021H — Controlled Scientific Reporting Without Composite Ranking Distortion (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Keep pooled raw OOF clean MAE and mean corrupted MAE across `16` conditions separate without composite weighting; report Track I and Track II leaderboards, enhancement contrasts, three Pareto frontiers, zero/positive-width reliability, subgroup summaries, measurement agreement, and independent NumPy verification.
+
+## D-021I — Deferral of Sensitivity, LOSO, Reference Track, and Final Statistical Inference (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Defer 5-fold sensitivity (`M08B`), Protocol C LOSO, Reference Track execution, cluster-aware inferential hypothesis testing (`M08C`), domain adaptation, final full-dataset refits, and manuscript edits (`M09`) to future authorized milestones; prepare their structured plans only as `PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION`.
+
+## D-021J — Environment Preservation and Controlled Archive Partitioning (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Preserve all `9` Python virtual environments untouched (`0` package changes), verify before/after hashes of environments and protected files, and partition `for_review` prediction evidence into model-group zip archives with `M08A_PREDICTION_ARCHIVE_INDEX.csv` and `SHA256SUMS.txt`.
+
+## D-021K — No-Optimization, No-Leakage, and Honest-Failure Governance (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Enforce zero hyperparameter retuning, zero test/validation leakage into training or augmentation, and honest `BLOCKED_*` / `FAILED` reporting on any resource, persistence, or parity failure without weakening criteria.
+
+## D-021L — M08A Stop Gate (2026-12-01)
+- Status: APPROVED BY RESEARCHER
+- Decision: Stop after Run 23 (`M08A`), record `EXP-020` in `docs/EXPERIMENT_LOG.md`, deliver `for_review/result_run_23_M08A.md`, and await explicit researcher review before `M08B`, `M08C`, Reference Track, or manuscript finalization.

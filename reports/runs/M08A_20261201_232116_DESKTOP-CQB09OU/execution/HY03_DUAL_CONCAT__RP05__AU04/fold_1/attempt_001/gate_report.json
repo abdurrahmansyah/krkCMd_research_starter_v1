@@ -1,0 +1,87 @@
+{
+  "accepted": true,
+  "passed_count": 16,
+  "total_gates": 16,
+  "gates": [
+    {
+      "gate_id": "G01_AUTHORIZATION",
+      "passed": true,
+      "reason": "OK"
+    },
+    {
+      "gate_id": "G02_ATTEMPT_IDENTITY",
+      "passed": true,
+      "reason": "OK"
+    },
+    {
+      "gate_id": "G03_WORKER_EVIDENCE",
+      "passed": true,
+      "reason": "OK"
+    },
+    {
+      "gate_id": "G04_RUNNER_EVIDENCE",
+      "passed": true,
+      "reason": "OK"
+    },
+    {
+      "gate_id": "G05_WATCHDOG_EVIDENCE",
+      "passed": true,
+      "reason": "OK"
+    },
+    {
+      "gate_id": "G06_FITTED_ARTIFACT",
+      "passed": true,
+      "reason": "OK"
+    },
+    {
+      "gate_id": "G07_SCIENTIFIC_IDENTITY",
+      "passed": true,
+      "reason": "OK"
+    },
+    {
+      "gate_id": "G08_RELOAD_PARITY",
+      "passed": true,
+      "reason": "OK"
+    },
+    {
+      "gate_id": "G09_PREDICTION_KEYS",
+      "passed": true,
+      "reason": "OK"
+    },
+    {
+      "gate_id": "G10_HELDOUT_IDENTITY",
+      "passed": true,
+      "reason": "OK"
+    },
+    {
+      "gate_id": "G11_EVALUATION_IDENTITY",
+      "passed": true,
+      "reason": "OK"
+    },
+    {
+      "gate_id": "G12_CONDITION_COVERAGE",
+      "passed": true,
+      "reason": "OK"
+    },
+    {
+      "gate_id": "G13_NUMERICAL_VALIDITY",
+      "passed": true,
+      "reason": "OK"
+    },
+    {
+      "gate_id": "G14_TARGET_AND_UNITS",
+      "passed": true,
+      "reason": "OK"
+    },
+    {
+      "gate_id": "G15_NONNEGATIVE_POLICY",
+      "passed": true,
+      "reason": "OK"
+    },
+    {
+      "gate_id": "G16_ATOMIC_ACCEPTANCE",
+      "passed": true,
+      "reason": "OK"
+    }
+  ]
+}

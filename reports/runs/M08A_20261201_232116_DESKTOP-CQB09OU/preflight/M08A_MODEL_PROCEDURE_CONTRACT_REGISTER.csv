@@ -1,0 +1,16 @@
+model_id,env_name,monitoring_split_rule,feature_preprocessing,target_transform,persistence_format,reload_parity_method,expected_device
+RF01,.venv,none,none,none,pickle,reload_sha256_and_probe,cpu
+RF02,.venv,none,StandardScaler_inside_pipeline,none,pickle,reload_sha256_and_probe,cpu
+ML01,.venv,none,none,none,pickle,reload_sha256_and_probe,cpu
+ML02,.venv,none,none,none,pickle,reload_sha256_and_probe,cpu
+ML04,.venv-boost,none,none,none,pickle,reload_sha256_and_probe,cpu
+ML05,.venv-boost,none,none,none,pickle,reload_sha256_and_probe,cpu
+ML06,.venv-boost,none,none,none,pickle,reload_sha256_and_probe,cpu
+DL03,.venv-deep,"none (val_fraction=0.0, 140 epochs)",pytabkit_internal,pytabkit_internal,pickle,reload_sha256_and_probe,cuda:0
+DL04,.venv-tabr,group_aware_20pct_image_group_seed42,train_only_zscore,zscore_unscale,torch_pt_plus_ctx_npz,reload_sha256_and_probe,cpu
+DL05,.venv-deep,group_aware_20pct_image_group_seed42,train_only_zscore,zscore_unscale,torch_pt,reload_sha256_and_probe,cuda:0
+FM03,.venv-foundation,none (in-context),tabicl_internal,tabicl_internal,context_npz_and_manifest,context_sha256_and_probe,cuda:0
+SG04,.venv-signal-tf,none (50 epochs),none (3d_channel_first),none,keras_saved_or_weights_plus_pkl_meta,reload_sha256_and_probe,cpu
+SG06,.venv-signal-hydra,none,none (3d_channel_first),none,pickle,reload_sha256_and_probe,cpu
+HY03_SINGLE_RAW,.venv-deep,none (fixed_epochs_100_or_50),train_only_channel_zscore,TargetStandardizer,hy03_v11_pt,strict_v11_reload_parity,cuda:0
+HY03_DUAL_CONCAT,.venv-deep,none (fixed_epochs_100_or_50),train_only_channel_zscore,TargetStandardizer,hy03_v11_pt,strict_v11_reload_parity,cuda:0

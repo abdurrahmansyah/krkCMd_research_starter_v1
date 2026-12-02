@@ -1,0 +1,2 @@
+partition,total_rows,fold_0_val,fold_1_val,fold_2_val,m05c_m07d_protocol_a_contamination,notes
+Protocol_B_3Fold_Grouped_CV,19098,6246,6444,6408,NONE_CLEAN_FRESH_EVAL,Fresh Protocol B 3-fold Series+Image grouped CV; fold-local augmentation namespace 80023; zero historical prediction reuse.

@@ -1,0 +1,479 @@
+run_id: M08A_20261201_232116_DESKTOP-CQB09OU
+n_unique_pipelines: 22
+track_slots:
+- track: Track_I
+  slot_id: B01
+  pipeline_id: ML01__RP00__AU00
+- track: Track_I
+  slot_id: B02
+  pipeline_id: ML02__RP00__AU00
+- track: Track_I
+  slot_id: B03
+  pipeline_id: ML04__RP00__AU00
+- track: Track_I
+  slot_id: B04
+  pipeline_id: ML05__RP00__AU00
+- track: Track_I
+  slot_id: B05
+  pipeline_id: ML06__RP00__AU00
+- track: Track_I
+  slot_id: B06
+  pipeline_id: DL03__RP00__AU00
+- track: Track_I
+  slot_id: B07
+  pipeline_id: DL04__RP00__AU00
+- track: Track_I
+  slot_id: B08
+  pipeline_id: DL05__RP00__AU00
+- track: Track_I
+  slot_id: B09
+  pipeline_id: FM03__RP00__AU00
+- track: Track_I
+  slot_id: B10
+  pipeline_id: SG04__RP00__AU00
+- track: Track_I
+  slot_id: B11
+  pipeline_id: SG06__RP00__AU00
+- track: Track_I
+  slot_id: B12
+  pipeline_id: RF01__RP00__AU00
+- track: Track_I
+  slot_id: B13
+  pipeline_id: RF02__RP00__AU00
+- track: Track_II
+  slot_id: E01
+  pipeline_id: ML01__RP00__AU00
+- track: Track_II
+  slot_id: E02
+  pipeline_id: ML05__RP00__AU00
+- track: Track_II
+  slot_id: E03
+  pipeline_id: ML01__RP05__AU04
+- track: Track_II
+  slot_id: E04
+  pipeline_id: ML05__RP05__AU04
+- track: Track_II
+  slot_id: E05
+  pipeline_id: ML01__RP02__AU00
+- track: Track_II
+  slot_id: E06
+  pipeline_id: DL03__RP05__AU04
+- track: Track_II
+  slot_id: E07
+  pipeline_id: DL03__RP05__AU00
+- track: Track_II
+  slot_id: E08
+  pipeline_id: HY03_SINGLE_RAW__RP00__AU04
+- track: Track_II
+  slot_id: E09
+  pipeline_id: HY03_DUAL_CONCAT__RP05__AU04
+- track: Track_II
+  slot_id: E10
+  pipeline_id: HY03_SINGLE_RAW__RP00__AU04_UM01
+- track: Track_II
+  slot_id: E11
+  pipeline_id: HY03_DUAL_CONCAT__RP05__AU04_UM01
+pipelines:
+- pipeline_id: ML01__RP00__AU00
+  track_i_slot: B01
+  track_ii_slot: E01
+  model_id: ML01
+  model_name: Extra Trees
+  paradigm: Tree Ensemble
+  env_name: .venv
+  representation: RP00
+  augmentation: AU00
+  epochs: null
+  artifact_type: sklearn_pkl
+  config: &id001
+    max_depth: 35
+    max_features: 1.0
+    min_samples_leaf: 3
+    n_estimators: 300
+    n_jobs: 16
+    random_state: 42
+  config_sha256: f784d248ac0d9fae26434bdfa0693fc2955e3ea92de107bd0df1fcb051dade65
+- pipeline_id: ML02__RP00__AU00
+  track_i_slot: B02
+  track_ii_slot: null
+  model_id: ML02
+  model_name: Random Forest
+  paradigm: Tree Ensemble
+  env_name: .venv
+  representation: RP00
+  augmentation: AU00
+  epochs: null
+  artifact_type: sklearn_pkl
+  config:
+    max_features: 0.3
+    min_samples_leaf: 2
+    n_estimators: 300
+    n_jobs: 16
+    random_state: 42
+  config_sha256: 01edcabd805339bbfa5ebffdec2cd61553ee3e3d20b9f28c9208c62d6cecd8f5
+- pipeline_id: ML04__RP00__AU00
+  track_i_slot: B03
+  track_ii_slot: null
+  model_id: ML04
+  model_name: XGBoost
+  paradigm: Gradient Boosting
+  env_name: .venv-boost
+  representation: RP00
+  augmentation: AU00
+  epochs: null
+  artifact_type: boost_pkl
+  config:
+    colsample_bytree: 0.75
+    device: cpu
+    learning_rate: 0.0273167691616576
+    max_depth: 8
+    n_estimators: 500
+    n_jobs: 16
+    random_state: 42
+    reg_lambda: 0.8224423652189125
+    subsample: 0.9
+    tree_method: hist
+  config_sha256: 77852034a0d5bdb12801dfcd674c6d03464ba8ca48dde5be3bb2c8c2630ebdf5
+- pipeline_id: ML05__RP00__AU00
+  track_i_slot: B04
+  track_ii_slot: E02
+  model_id: ML05
+  model_name: LightGBM
+  paradigm: Gradient Boosting
+  env_name: .venv-boost
+  representation: RP00
+  augmentation: AU00
+  epochs: null
+  artifact_type: boost_pkl
+  config: &id002
+    colsample_bytree: 1.0
+    device: cpu
+    learning_rate: 0.02273554961343805
+    min_child_samples: 40
+    n_estimators: 300
+    n_jobs: 16
+    num_leaves: 63
+    random_state: 42
+    subsample: 0.8
+    subsample_freq: 1
+    verbose: -1
+  config_sha256: 71dfbec5d4f5ac805373bd751d574a55ebcd9a12be0ff0cbceac1828288487f5
+- pipeline_id: ML06__RP00__AU00
+  track_i_slot: B05
+  track_ii_slot: null
+  model_id: ML06
+  model_name: CatBoost
+  paradigm: Gradient Boosting
+  env_name: .venv-boost
+  representation: RP00
+  augmentation: AU00
+  epochs: null
+  artifact_type: boost_pkl
+  config:
+    allow_writing_files: false
+    depth: 5
+    iterations: 1000
+    l2_leaf_reg: 1.0
+    learning_rate: 0.021458276598471618
+    random_seed: 42
+    task_type: CPU
+    thread_count: 16
+    verbose: 0
+  config_sha256: 5574295ecd21b0fd16995e14c85dd15cc182671e3084bbd36c50c1037329a0bc
+- pipeline_id: DL03__RP00__AU00
+  track_i_slot: B06
+  track_ii_slot: null
+  model_id: DL03
+  model_name: RealMLP
+  paradigm: Tabular Deep Learning
+  env_name: .venv-deep
+  representation: RP00
+  augmentation: AU00
+  epochs: 140
+  artifact_type: realmlp_pkl
+  config: &id003
+    batch_size: 128
+    device: cuda:0
+    hidden_sizes:
+    - 512
+    - 256
+    - 128
+    lr: 0.08
+    n_epochs: 140
+    random_state: 42
+    use_early_stopping: false
+    val_fraction: 0.0
+  config_sha256: ecc8530db96ea32775ba191ceafb576009f456c6ad36be23168f8b4a1f60ee62
+- pipeline_id: DL04__RP00__AU00
+  track_i_slot: B07
+  track_ii_slot: null
+  model_id: DL04
+  model_name: TabR
+  paradigm: Retrieval Tabular DL
+  env_name: .venv-tabr
+  representation: RP00
+  augmentation: AU00
+  epochs: 80
+  artifact_type: pytorch_tabr_pt
+  config:
+    batch_size: 64
+    context_size: 32
+    d_main: 64
+    d_multiplier: 2.0
+    early_stopping_patience: 12
+    encoder_n_blocks: 1
+    lr: 0.001
+    max_epochs: 80
+    predictor_n_blocks: 1
+    seed: 42
+    standardization: train_only_zscore
+  config_sha256: a6bd45e4fff9f3a2642732dbba21d0b7e729b87db911743b4d3ffb5288830968
+- pipeline_id: DL05__RP00__AU00
+  track_i_slot: B08
+  track_ii_slot: null
+  model_id: DL05
+  model_name: TabM
+  paradigm: Ensemble Tabular DL
+  env_name: .venv-deep
+  representation: RP00
+  augmentation: AU00
+  epochs: 100
+  artifact_type: pytorch_tabm_pt
+  config:
+    batch_size: 128
+    d_out: 1
+    early_stopping_patience: 15
+    k_ensemble_size: 8
+    lr: 0.001
+    max_epochs: 100
+    n_num_features: 501
+    seed: 42
+    standardization: train_only_zscore
+  config_sha256: e53930b4308ced7ba13e3cdc7f264ebc7690fe4749bdb6b530908e756336ce23
+- pipeline_id: FM03__RP00__AU00
+  track_i_slot: B09
+  track_ii_slot: null
+  model_id: FM03
+  model_name: TabICLv2
+  paradigm: Tabular Foundation
+  env_name: .venv-foundation
+  representation: RP00
+  augmentation: AU00
+  epochs: null
+  artifact_type: foundation_tabicl_ctx
+  config:
+    n_estimators: 16
+    batch_size: 1
+    offload_mode: cpu
+    use_amp: auto
+    use_fa3: false
+    random_state: 42
+  config_sha256: 347d01a67819204aca06c7ae8113d2f092207889ab145fd698cffbed6025e729
+- pipeline_id: SG04__RP00__AU00
+  track_i_slot: B10
+  track_ii_slot: null
+  model_id: SG04
+  model_name: LITETime
+  paradigm: Signal Deep Learning
+  env_name: .venv-signal-tf
+  representation: RP00
+  augmentation: AU00
+  epochs: 50
+  artifact_type: aeon_tf_keras
+  config:
+    batch_size: 64
+    n_epochs: 50
+    n_regressors: 1
+    random_state: 42
+    verbose: false
+  config_sha256: 294db6caa7f54f78c1e246a84d08a73003ca635a6b029112a913e08a8e942a08
+- pipeline_id: SG06__RP00__AU00
+  track_i_slot: B11
+  track_ii_slot: null
+  model_id: SG06
+  model_name: MultiROCKET-HYDRA
+  paradigm: Signal Convolution
+  env_name: .venv-signal-hydra
+  representation: RP00
+  augmentation: AU00
+  epochs: null
+  artifact_type: aeon_pkl
+  config:
+    n_kernels: 8
+    n_groups: 64
+    n_jobs: 16
+    random_state: 42
+  config_sha256: 0cb287ca8b7bbf85d50b289f45a7a3b6abe4b5417c5e93799fbdbdae36f14b3f
+- pipeline_id: RF01__RP00__AU00
+  track_i_slot: B12
+  track_ii_slot: null
+  model_id: RF01
+  model_name: Dummy Mean
+  paradigm: Reference Baseline
+  env_name: .venv
+  representation: RP00
+  augmentation: AU00
+  epochs: null
+  artifact_type: sklearn_pkl
+  config:
+    strategy: mean
+  config_sha256: 03b21a7d2a3aadeab2cad16e53834b5bd6a223bbde029002b63d953907eabd54
+- pipeline_id: RF02__RP00__AU00
+  track_i_slot: B13
+  track_ii_slot: null
+  model_id: RF02
+  model_name: Linear Regression
+  paradigm: Reference Baseline
+  env_name: .venv
+  representation: RP00
+  augmentation: AU00
+  epochs: null
+  artifact_type: sklearn_pkl
+  config:
+    fit_intercept: true
+  config_sha256: 6a746978e5f3b5437a9286c8efb779ae8a446cdab91bd57abf4e652499674cfc
+- pipeline_id: ML01__RP05__AU04
+  track_i_slot: null
+  track_ii_slot: E03
+  model_id: ML01
+  model_name: Extra Trees
+  paradigm: Tree Ensemble
+  env_name: .venv
+  representation: RP05
+  augmentation: AU04
+  epochs: null
+  artifact_type: sklearn_pkl
+  config: *id001
+  config_sha256: f784d248ac0d9fae26434bdfa0693fc2955e3ea92de107bd0df1fcb051dade65
+- pipeline_id: ML05__RP05__AU04
+  track_i_slot: null
+  track_ii_slot: E04
+  model_id: ML05
+  model_name: LightGBM
+  paradigm: Gradient Boosting
+  env_name: .venv-boost
+  representation: RP05
+  augmentation: AU04
+  epochs: null
+  artifact_type: boost_pkl
+  config: *id002
+  config_sha256: 71dfbec5d4f5ac805373bd751d574a55ebcd9a12be0ff0cbceac1828288487f5
+- pipeline_id: ML01__RP02__AU00
+  track_i_slot: null
+  track_ii_slot: E05
+  model_id: ML01
+  model_name: Extra Trees
+  paradigm: Tree Ensemble
+  env_name: .venv
+  representation: RP02
+  augmentation: AU00
+  epochs: null
+  artifact_type: sklearn_pkl
+  config: *id001
+  config_sha256: f784d248ac0d9fae26434bdfa0693fc2955e3ea92de107bd0df1fcb051dade65
+- pipeline_id: DL03__RP05__AU04
+  track_i_slot: null
+  track_ii_slot: E06
+  model_id: DL03
+  model_name: RealMLP
+  paradigm: Tabular Deep Learning
+  env_name: .venv-deep
+  representation: RP05
+  augmentation: AU04
+  epochs: 140
+  artifact_type: realmlp_pkl
+  config: *id003
+  config_sha256: ecc8530db96ea32775ba191ceafb576009f456c6ad36be23168f8b4a1f60ee62
+- pipeline_id: DL03__RP05__AU00
+  track_i_slot: null
+  track_ii_slot: E07
+  model_id: DL03
+  model_name: RealMLP
+  paradigm: Tabular Deep Learning
+  env_name: .venv-deep
+  representation: RP05
+  augmentation: AU00
+  epochs: 140
+  artifact_type: realmlp_pkl
+  config: *id003
+  config_sha256: ecc8530db96ea32775ba191ceafb576009f456c6ad36be23168f8b4a1f60ee62
+- pipeline_id: HY03_SINGLE_RAW__RP00__AU04
+  track_i_slot: null
+  track_ii_slot: E08
+  model_id: HY03_SINGLE_RAW
+  model_name: HY03-V01
+  paradigm: Custom Multiscale CNN
+  env_name: .venv-deep
+  representation: RP00
+  augmentation: AU04
+  epochs: 100
+  artifact_type: hy03_v11_pt
+  config:
+    architecture_version: HY03_v1.1_DeterministicEquivalentPooling
+    lr: 0.001
+    weight_decay: 0.0001
+    batch_size: 128
+    seed: 42
+    epochs: 100
+    variant: HY03-V01
+  config_sha256: c551c53ac274bc87e49482d11c0882ab353679cdd9b0636a5f3aa3f0a6c78359
+- pipeline_id: HY03_DUAL_CONCAT__RP05__AU04
+  track_i_slot: null
+  track_ii_slot: E09
+  model_id: HY03_DUAL_CONCAT
+  model_name: HY03-V06
+  paradigm: Custom Multiscale CNN
+  env_name: .venv-deep
+  representation: RP05
+  augmentation: AU04
+  epochs: 100
+  artifact_type: hy03_v11_pt
+  config:
+    architecture_version: HY03_v1.1_DeterministicEquivalentPooling
+    lr: 0.001
+    weight_decay: 0.0001
+    batch_size: 128
+    seed: 42
+    epochs: 100
+    variant: HY03-V06
+  config_sha256: 88492050fece02023991f58ccea2694ffc816eaeb9ecdd84c357d0f90712c3aa
+- pipeline_id: HY03_SINGLE_RAW__RP00__AU04_UM01
+  track_i_slot: null
+  track_ii_slot: E10
+  model_id: HY03_SINGLE_RAW
+  model_name: HY03-V01
+  paradigm: Custom Multiscale CNN
+  env_name: .venv-deep
+  representation: RP00
+  augmentation: AU04_UM01
+  epochs: 50
+  artifact_type: hy03_v11_pt
+  config:
+    architecture_version: HY03_v1.1_DeterministicEquivalentPooling
+    lr: 0.001
+    weight_decay: 0.0001
+    batch_size: 128
+    seed: 42
+    epochs: 50
+    variant: HY03-V01
+  config_sha256: 195c9b8dfe405bbc586b9c07262d9e1be0293912da27dbf47f18bcb47a5faf3c
+- pipeline_id: HY03_DUAL_CONCAT__RP05__AU04_UM01
+  track_i_slot: null
+  track_ii_slot: E11
+  model_id: HY03_DUAL_CONCAT
+  model_name: HY03-V06
+  paradigm: Custom Multiscale CNN
+  env_name: .venv-deep
+  representation: RP05
+  augmentation: AU04_UM01
+  epochs: 50
+  artifact_type: hy03_v11_pt
+  config:
+    architecture_version: HY03_v1.1_DeterministicEquivalentPooling
+    lr: 0.001
+    weight_decay: 0.0001
+    batch_size: 128
+    seed: 42
+    epochs: 50
+    variant: HY03-V06
+  config_sha256: af473f95489d8439706b688a3fa619f8ce2f5ef45e279bff5aabe86153c2565e

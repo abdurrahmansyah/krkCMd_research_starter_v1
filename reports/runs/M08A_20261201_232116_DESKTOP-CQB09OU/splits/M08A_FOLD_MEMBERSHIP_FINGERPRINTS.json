@@ -1,0 +1,20 @@
+{
+  "0": {
+    "n_train": 12852,
+    "n_val": 6246,
+    "train_ids_sha256": "5bd8e6b5092b8759f3ee7d93070fa9d48a1b62bcf3ed0891b91f9ac9ca86b410",
+    "val_ids_sha256": "1f968ff83f556a0727850c2777a9fe3b31fe7f4e3e9264e83d077294d7e1eb95"
+  },
+  "1": {
+    "n_train": 12654,
+    "n_val": 6444,
+    "train_ids_sha256": "59ebc475cc9084a1cff7f339ca2d8fad7fb8073860a56f88ca996227f3007f01",
+    "val_ids_sha256": "b7ae521e9709322722a2061bf4a35170675da02157e4d43f94d5e14dab73a451"
+  },
+  "2": {
+    "n_train": 12690,
+    "n_val": 6408,
+    "train_ids_sha256": "10a828f20b658a529c0fd9027915fb3be6e043e6068268e53d14e3b5731f1b7e",
+    "val_ids_sha256": "6dbf8dd7a037f86cb8b7166c35d03bae85e10ab51e72b7b142b3f122a793b0db"
+  }
+}

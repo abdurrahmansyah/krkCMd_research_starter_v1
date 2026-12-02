@@ -292,3 +292,20 @@ Append-only log. Do not rewrite old results.
   - **Update-Matched Augmentation (`AU04_UM01 - AU00`, `6,400 == 6,400` updates):** `HY03_SINGLE_RAW__AU04_UM01` (50 epochs) achieves `20.4119 µm` clean / `24.3435 µm` mean corrupted MAE (`-16.8387 µm` vs `AU00`) and enters Global Pareto Frontier C alongside `ML05__RP05__AU04` (`20.96 / 24.18`), `ML01__RP05__AU04` (`20.93 / 24.27`), `ML01__RP05__AU02` (`19.77 / 24.52`), `ML01__RP05__AU01` (`18.18 / 26.43`), `DL03__RP05__AU03` (`16.28 / 37.96`), and `ML01__RP00__AU00` (`14.68 / 38.97`).
 - Verification: Independent NumPy recomputation `PASS` (`1,453,704` rows, `max_mae_diff=2.842e-14 µm`, `max_rmse_diff=2.842e-14 µm`, `max_decomp_err=0.0`); `09_M07D_controlled_augmentation_attribution_analysis.ipynb` executed & exported to HTML (`exit=0`).
 - Next: Stop after Run 22 (`M07D`) and await explicit researcher approval of `M07D_PROPOSED_FINALIST_ROSTER.md` and `M08_RESEARCHER_APPROVAL_REQUIRED.md` before Protocol B, 5-fold sensitivity, LOSO, or Reference Track.
+
+## EXP-020 — Milestone M08A: Frozen Multi-Paradigm Benchmark & Stricter Grouped Internal Robustness Evaluation
+- Date: 2026-12-02
+- Run ID: `M08A_20261201_232116_DESKTOP-CQB09OU`
+- Parent Runs: `M07D_20261201_210337_DESKTOP-CQB09OU`, `M05C_20261130_113526_DESKTOP-CQB09OU`, `M03_20261126_132016_DESKTOP-CQB09OU`
+- Status: `COMPLETE` (`66 / 66` authorized grouped attempts executed in `18,400.47 s` / `57,600.0 s` cumulative cap; `62 / 66` `ACCEPTED` = `6,711,804` prediction rows covering `20 / 22` complete pipelines: `11 / 11` Track II finalists + `11 / 13` Track I baselines; `SG06__RP00__AU00` fold 0 and `FM03__RP00__AU00` folds 0–2 rejected honestly by `G08_RELOAD_PARITY` with zero retries).
+- Approved Governance: `D-009A–J` through `D-021A–L` (`docs/DECISIONS.md`).
+- Protocol & Data Integrity:
+  - Protocol B 3-fold `Series + Image` grouped CV (`protocol_b_series_image_3fold.csv`, `19,098` rows: `4,900` zero-width, `14,198` positive-width; `0` `image_group` cross-fold overlap).
+  - Fresh fold-local `AU04` (`namespace=80023`) and `51` canonical evaluation matrices (`3` folds x `17` conditions `CLEAN + P01–P16`) verified via worker-level `array_sha256` checks.
+  - All `9` virtual environments and protected files verified unchanged before/after (`env_unchanged=True`, `protected_unchanged=True`).
+- Key Scientific Findings (`19,098` OOF per condition; no composite weighting):
+  - **Track I Clean Accuracy Winner:** `B01 ML01__RP00__AU00` (`Extra Trees`) achieved `14.7992 µm` clean MAE (`CCC = 0.9737`), `39.0463 µm` mean corrupted MAE, and `132.7816 µm` worst-condition MAE (`P10_contrast_06`).
+  - **Track II Robustness Winner:** `E10 HY03_SINGLE_RAW__RP00__AU04_UM01` (`HY03-V01`, 50 epochs) achieved `24.0051 µm` mean corrupted MAE (`18.5311 µm` clean MAE, `34.2907 µm` worst-condition MAE), ahead of `E03 ML01__RP05__AU04` (`20.6025 / 24.1568 µm`), `E04 ML05__RP05__AU04` (`20.7530 / 24.2057 µm`), and `E06 DL03__RP05__AU04` (`22.3355 / 24.3254 µm`).
+  - **Pareto Frontier A (`clean_mae_um`, `mean_corrupted_mae_um`):** `ML01__RP00__AU00`, `ML02__RP00__AU00`, and `HY03_SINGLE_RAW__RP00__AU04_UM01`.
+- Verification: Pure-NumPy independent recomputation `PASS` (`20 / 20` pipelines, `max_abs_diff <= 1e-12`); `tests/test_m08a_governance_and_integration.py` `PASS` (`6 / 6` test suites); `10_M08A_protocol_b_multi_paradigm_robustness_analysis.ipynb` + `.html` generated; partitioned archives verified (`M08A_review_package.zip` + `4` `M08A_prediction_evidence_*.zip` + `M08A_PREDICTION_ARCHIVE_INDEX.csv` + `SHA256SUMS.txt`).
+- Next: Stop after Run 23 (`M08A`) and await explicit researcher review before `M08B` (5-fold sensitivity / LOSO), `M08C` (cluster-aware statistics), Reference Track, or `M09` manuscript finalization.

@@ -1,0 +1,24 @@
+{
+  "manifest_path": "reports\\runs\\M03_20261126_132016_DESKTOP-CQB09OU\\M03_PROPOSED_SPLIT_MANIFESTS\\protocol_b_series_image_3fold.csv",
+  "manifest_sha256": "6c4c73640447a90ca69e36b27635504cb2c525d43b1fb18de59c9ea27488ca6a",
+  "raw_csv_sha256": "ccca7965b225f77d35567573bb557a6e0476122c381e14ab1bda898df9f9b909",
+  "total_rows": 19098,
+  "fold_val_counts": {
+    "0": 6246,
+    "1": 6444,
+    "2": 6408
+  },
+  "fold_train_counts": {
+    "0": 12852,
+    "1": 12654,
+    "2": 12690
+  },
+  "image_group_overlaps": {
+    "0_1": 0,
+    "0_2": 0,
+    "1_2": 0
+  },
+  "zero_width_rows": 4900,
+  "positive_width_rows": 14198,
+  "status": "VERIFIED_ZERO_LEAKAGE"
+}

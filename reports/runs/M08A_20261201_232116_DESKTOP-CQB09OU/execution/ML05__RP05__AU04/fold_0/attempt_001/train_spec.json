@@ -1,0 +1,28 @@
+{
+  "pipeline_id": "ML05__RP05__AU04",
+  "model_id": "ML05",
+  "fold_id": 0,
+  "representation": "RP05",
+  "augmentation": "AU04",
+  "epochs": null,
+  "config": {
+    "colsample_bytree": 1.0,
+    "device": "cpu",
+    "learning_rate": 0.02273554961343805,
+    "min_child_samples": 40,
+    "n_estimators": 300,
+    "n_jobs": 16,
+    "num_leaves": 63,
+    "random_state": 42,
+    "subsample": 0.8,
+    "subsample_freq": 1,
+    "verbose": -1
+  },
+  "config_sha256": "71dfbec5d4f5ac805373bd751d574a55ebcd9a12be0ff0cbceac1828288487f5",
+  "train_npz_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\data_prep\\folds\\fold_0_train_AU04.npz",
+  "probe_npz_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\data_prep\\eval_matrices\\fold_0__CLEAN.npz",
+  "expected_fit_pop_hash": "9A6B75AAD06F83445835CAD12799CCB5B895E81E1807F80C440116620E66FD2D",
+  "expected_fit_y_hash": "6C46C24394A16D2554A48C042F6443DB45F20EE360226275255E9A80441FC5D5",
+  "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\artifacts\\ML05__RP05__AU04__fold_0.pkl",
+  "train_worker_json": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\execution\\ML05__RP05__AU04\\fold_0\\attempt_001\\train_worker_result.json"
+}

@@ -1,0 +1,105 @@
+{
+  "all_match": true,
+  "checks": [
+    {
+      "pipeline_id": "ML01__RP00__AU00",
+      "abs_diff_clean_mae": 0.0,
+      "match": true
+    },
+    {
+      "pipeline_id": "ML02__RP00__AU00",
+      "abs_diff_clean_mae": 0.0,
+      "match": true
+    },
+    {
+      "pipeline_id": "ML04__RP00__AU00",
+      "abs_diff_clean_mae": 0.0,
+      "match": true
+    },
+    {
+      "pipeline_id": "ML05__RP00__AU00",
+      "abs_diff_clean_mae": 0.0,
+      "match": true
+    },
+    {
+      "pipeline_id": "ML06__RP00__AU00",
+      "abs_diff_clean_mae": 0.0,
+      "match": true
+    },
+    {
+      "pipeline_id": "DL03__RP00__AU00",
+      "abs_diff_clean_mae": 0.0,
+      "match": true
+    },
+    {
+      "pipeline_id": "DL04__RP00__AU00",
+      "abs_diff_clean_mae": 0.0,
+      "match": true
+    },
+    {
+      "pipeline_id": "DL05__RP00__AU00",
+      "abs_diff_clean_mae": 0.0,
+      "match": true
+    },
+    {
+      "pipeline_id": "SG04__RP00__AU00",
+      "abs_diff_clean_mae": 0.0,
+      "match": true
+    },
+    {
+      "pipeline_id": "RF01__RP00__AU00",
+      "abs_diff_clean_mae": 0.0,
+      "match": true
+    },
+    {
+      "pipeline_id": "RF02__RP00__AU00",
+      "abs_diff_clean_mae": 0.0,
+      "match": true
+    },
+    {
+      "pipeline_id": "ML01__RP05__AU04",
+      "abs_diff_clean_mae": 0.0,
+      "match": true
+    },
+    {
+      "pipeline_id": "ML05__RP05__AU04",
+      "abs_diff_clean_mae": 0.0,
+      "match": true
+    },
+    {
+      "pipeline_id": "ML01__RP02__AU00",
+      "abs_diff_clean_mae": 0.0,
+      "match": true
+    },
+    {
+      "pipeline_id": "DL03__RP05__AU04",
+      "abs_diff_clean_mae": 0.0,
+      "match": true
+    },
+    {
+      "pipeline_id": "DL03__RP05__AU00",
+      "abs_diff_clean_mae": 0.0,
+      "match": true
+    },
+    {
+      "pipeline_id": "HY03_SINGLE_RAW__RP00__AU04",
+      "abs_diff_clean_mae": 0.0,
+      "match": true
+    },
+    {
+      "pipeline_id": "HY03_DUAL_CONCAT__RP05__AU04",
+      "abs_diff_clean_mae": 0.0,
+      "match": true
+    },
+    {
+      "pipeline_id": "HY03_SINGLE_RAW__RP00__AU04_UM01",
+      "abs_diff_clean_mae": 0.0,
+      "match": true
+    },
+    {
+      "pipeline_id": "HY03_DUAL_CONCAT__RP05__AU04_UM01",
+      "abs_diff_clean_mae": 0.0,
+      "match": true
+    }
+  ]
+}
