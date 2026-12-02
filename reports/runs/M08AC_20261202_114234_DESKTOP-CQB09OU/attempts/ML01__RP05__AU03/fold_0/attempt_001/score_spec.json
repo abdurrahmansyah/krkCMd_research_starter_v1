@@ -1,0 +1,8 @@
+{
+  "raw_predictions_csv": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AC_20261202_114234_DESKTOP-CQB09OU\\attempts\\ML01__RP05__AU03\\fold_0\\attempt_001\\raw_predictions.csv.gz",
+  "target_reference_npz_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\data_prep\\eval_matrices\\fold_0__CLEAN.npz",
+  "expected_val_ids_sha256": "81AEAFCB404AAED509079250499638E0EE0CD2BA9C8F72332A187357B75A9C64",
+  "expected_y_val_sha256": "B25198B099798D0914B8A7502D1BF1B97A5CF878094D3469F014325FF8B599B9",
+  "scored_predictions_csv": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AC_20261202_114234_DESKTOP-CQB09OU\\attempts\\ML01__RP05__AU03\\fold_0\\attempt_001\\staged_scored_predictions.csv.gz",
+  "score_worker_json": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AC_20261202_114234_DESKTOP-CQB09OU\\attempts\\ML01__RP05__AU03\\fold_0\\attempt_001\\score_worker_result.json"
+}

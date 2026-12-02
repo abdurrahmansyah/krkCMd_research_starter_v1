@@ -1,0 +1,16 @@
+pipeline_id,fold_id,train_worker_status,inf_worker_status,train_rc,inf_rc,train_timed_out,inf_timed_out,train_suspend,inf_suspend
+ML01__RP05__AU03,0,COMPLETE,COMPLETE,0,0,False,False,False,False
+ML01__RP05__AU03,1,COMPLETE,COMPLETE,0,0,False,False,False,False
+ML01__RP05__AU03,2,COMPLETE,COMPLETE,0,0,False,False,False,False
+ML01__RP05__AU01,0,COMPLETE,COMPLETE,0,0,False,False,False,False
+ML01__RP05__AU01,1,COMPLETE,COMPLETE,0,0,False,False,False,False
+ML01__RP05__AU01,2,COMPLETE,COMPLETE,0,0,False,False,False,False
+ML01__RP05__AU02,0,COMPLETE,COMPLETE,0,0,False,False,False,False
+ML01__RP05__AU02,1,COMPLETE,COMPLETE,0,0,False,False,False,False
+ML01__RP05__AU02,2,COMPLETE,COMPLETE,0,0,False,False,False,False
+DL03__RP05__AU03,0,COMPLETE,COMPLETE,0,0,False,False,False,False
+DL03__RP05__AU03,1,COMPLETE,COMPLETE,0,0,False,False,False,False
+DL03__RP05__AU03,2,COMPLETE,COMPLETE,0,0,False,False,False,False
+ML01__RP02__AU04,0,COMPLETE,COMPLETE,0,0,False,False,False,False
+ML01__RP02__AU04,1,COMPLETE,COMPLETE,0,0,False,False,False,False
+ML01__RP02__AU04,2,COMPLETE,COMPLETE,0,0,False,False,False,False

@@ -326,3 +326,19 @@ Append-only log. Do not rewrite old results.
   - Restored analytical tolerances `±5/±10/±20/±50 µm` (excluding `30 µm`) and corrected zero-width label (`zero_width_prediction_above_5um_rate`).
 - Verification: `tests/test_m08ar_analysis_only.py` `PASS` (`2/2`); `env_unchanged=True` (`9/9`); `all_protected_unchanged=True`; `M08AR_review_package.zip` (`1,677,272` B, `115` entries) & `M08AR_historical_execution_evidence.zip` (`686,378` B, `559` entries) verified with `INTERNAL_SHA256_MANIFEST.csv`; `11_M08AR_protocol_reconciliation_and_corrected_analysis.ipynb` + `.html` generated.
 - Next: Stop after Run 24 (`M08A-R`) and await explicit researcher approval for `M08A-C` (`5` missing approved pipelines) and/or conditional `SG06`/`FM03` recovery.
+
+## EXP-022 — Milestone M08A-C: Bounded Approved-Scope Completion & Corrected Execution Infrastructure
+- Date: 2026-12-02
+- Run ID: `M08AC_20261202_114234_DESKTOP-CQB09OU`
+- Parent Runs: `M08A_20261201_232116_DESKTOP-CQB09OU` (`PARTIAL_WITH_PROTOCOL_DEVIATION`), `M08AR_20261202_105208_DESKTOP-CQB09OU` (`COMPLETE_WITH_DOCUMENTED_LIMITATIONS`)
+- Status: `COMPLETE` (Bounded missing-scope completion: `5/5` authorized pipelines (`E03, E04, E05, E09, E10`), `15/15` grouped fits `ACCEPTED` via transactional `G16` verification, `255/255` evals, `1,623,330` new prediction rows, `3,506.81 s` / `10,800.0 s` cumulative cap, `0` failures, `0` retries).
+- Approved Governance: `D-023A–D-023L` (`docs/DECISIONS.md`), `M08AC_D021_AUTHORIZATION_MAPPING_ERRATUM.md`.
+- Infrastructure & Data Integrity:
+  - Immutable `D-023G` allowlist (`allowlist_sha256` bound to `m08ac_budget.sqlite`), append-only `lifecycle_events`, exclusive `attempt_001` dirs, synthetic 64-row deterministic probe (`max_diff <= 5.68e-14 µm` on readiness), label-free inference isolation, separate target scoring, and `tests/test_m08ac_governance_and_integration.py` `PASS` (`4/4`).
+  - Generated `9` fold-local `AU01–AU03` matrices (`namespace=80023`), reused verified `AU04` (`3` folds) and `51` canonical eval matrices; `env_unchanged=True` (`9/9`).
+- Integrated Protocol B Findings (`20/22` unique complete pipelines: `11/13` Track I, `11/11` Track II; `6,493,320` integrated approved complete rows; `SG06` partial `2/3` folds & `FM03` rejected `0/3` folds preserved unchanged):
+  - **Best Overall Raw Mean Corrupted MAE:** `E05 ML01__RP05__AU02` (`24.0839 µm` mean corrupted, `19.3038 µm` clean, `34.2177 µm` worst `P08_bright_m40`), ahead of `E07 ML01__RP05__AU04` (`24.1568 / 20.6025 µm`), `E08 ML05__RP05__AU04` (`24.3160 / 20.8631 µm`), and `E06 HY03_SINGLE_RAW__RP00__AU04_UM01` (`24.4514 / 18.9406 µm`).
+  - **Representation (`RP02` vs `RP05` under `AU04`):** `E10 ML01__RP02__AU04` achieved the lowest worst-condition MAE (`29.7698 µm` on `P11_gamma_07`), but degraded clean (`25.5706 vs 20.6025 µm`) and zero-width (`29.0170 vs 20.3237 µm`) MAE compared to `E07 ML01__RP05__AU04`.
+  - **Integrated Pareto Frontier C (`RAW` Primary):** `B01/E01 ML01__RP00__AU00` (`14.7992, 39.0463`), `B02 ML02__RP00__AU00` (`14.9483, 38.8854`), `E03 ML01__RP05__AU03` (`15.1808, 37.6387`), `E04 ML01__RP05__AU01` (`18.1481, 26.7822`), `E06 HY03_SINGLE_RAW__RP00__AU04_UM01` (`18.9406, 24.4514`), and `E05 ML01__RP05__AU02` (`19.3038, 24.0839`).
+- Verification & Deliverables: `M08AC_review_package.zip` (`1,315,802` B, `244` entries), `M08AC_execution_evidence.zip` (`204,460` B, `174` entries), `M08AC_prediction_evidence_ML01.zip` (`22,193,996` B, `13` entries), `M08AC_prediction_evidence_DL03.zip` (`4,938,222` B, `4` entries) all verified with `INTERNAL_SHA256_MANIFEST.csv`; `12_M08AC_approved_scope_completion_and_integrated_protocol_b_analysis.ipynb` + `.html` generated.
+- Next: Stop after Run 25 (`M08A-C`) and await explicit researcher review before `SG06`/`FM03` recovery, `M08B` (5-fold / LOSO), Reference Track, `M08C` statistical inference, or `M09`.

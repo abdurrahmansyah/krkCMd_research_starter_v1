@@ -1,0 +1,7 @@
+{
+  "reconciled": true,
+  "n_pipelines": 5,
+  "n_slots": 15,
+  "allowlist_sha256": "dcd6a7ba45b955d2962cb319f75717d8648f93d159016f59b38833c119e01364",
+  "manifest_sha256": "8c631cec95a5938e1c8aedfd7c106749c3d0f9b9e3b372d238d12ebf1283a93f"
+}

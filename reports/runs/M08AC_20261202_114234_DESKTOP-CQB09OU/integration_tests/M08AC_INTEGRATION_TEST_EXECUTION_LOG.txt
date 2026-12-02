@@ -1,0 +1,10 @@
+
+test_authorization_12_negative_cases (__main__.TestM08ACGovernanceAndIntegration.test_authorization_12_negative_cases) ... ok
+test_budget_lifecycle_exclusivity_and_transaction (__main__.TestM08ACGovernanceAndIntegration.test_budget_lifecycle_exclusivity_and_transaction) ... ok
+test_precommit_g01_to_g15_positive_and_negative (__main__.TestM08ACGovernanceAndIntegration.test_precommit_g01_to_g15_positive_and_negative) ... ok
+test_worker_isolation_and_resource_mapping (__main__.TestM08ACGovernanceAndIntegration.test_worker_isolation_and_resource_mapping) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.182s
+
+OK

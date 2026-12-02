@@ -1,0 +1,8 @@
+seed_sequence:
+- 42
+- 90025
+n_rows: 64
+n_features: 501
+dtype: float32
+probe_npz_path: C:\PROJECT\krkCMd_research_starter_v1\reports\runs\M08AC_20261202_114234_DESKTOP-CQB09OU\synthetic_readiness\synthetic_probe.npz
+probe_array_sha256: 95E2754BF6D868968A363F69F5653B9147D78B792BFE9FBE9DD45C428F302219

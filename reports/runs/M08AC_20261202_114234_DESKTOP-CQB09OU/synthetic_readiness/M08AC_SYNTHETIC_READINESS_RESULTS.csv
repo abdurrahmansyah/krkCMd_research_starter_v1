@@ -1,0 +1,4 @@
+pipeline_id,train_rc,inf_rc,reload_max_diff_um,measured_train_sec,measured_1cond_inf_sec,projected_full_attempt_sec,peak_rss_gib,ready
+ML01__RP02__AU04,0,0,5.684341886080802e-14,90.27,3.14,143.66,0.691,True
+ML01__RP05__AU03,0,0,2.842170943040401e-14,218.17,3.14,271.55,0.845,True
+DL03__RP05__AU03,0,0,0.0,29.97,6.94,537.5,1.671,True

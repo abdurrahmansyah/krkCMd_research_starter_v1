@@ -1,0 +1,45 @@
+{
+  "archives": [
+    {
+      "archive_name": "M08AC_review_package.zip",
+      "size_bytes": 1315802,
+      "member_count": 244,
+      "manifest_entries": 243,
+      "duplicate_names": false,
+      "zip_test_ok": true,
+      "internal_manifest_verified": true,
+      "sha256": "1145df6624fecaf5602538d920f4538339d66c44d05d0b314ebd8804def11beb"
+    },
+    {
+      "archive_name": "M08AC_execution_evidence.zip",
+      "size_bytes": 204460,
+      "member_count": 174,
+      "manifest_entries": 173,
+      "duplicate_names": false,
+      "zip_test_ok": true,
+      "internal_manifest_verified": true,
+      "sha256": "b56f98df0e58d1147a4963c75ed0e79ce46a5b1307929f9f94ed0133e430953d"
+    },
+    {
+      "archive_name": "M08AC_prediction_evidence_ML01.zip",
+      "size_bytes": 22193996,
+      "member_count": 13,
+      "manifest_entries": 12,
+      "duplicate_names": false,
+      "zip_test_ok": true,
+      "internal_manifest_verified": true,
+      "sha256": "52cd80468ae4ad271255c6fda9cc3f6e9e310818906f7ec38fe1322ef81c62c4"
+    },
+    {
+      "archive_name": "M08AC_prediction_evidence_DL03.zip",
+      "size_bytes": 4938222,
+      "member_count": 4,
+      "manifest_entries": 3,
+      "duplicate_names": false,
+      "zip_test_ok": true,
+      "internal_manifest_verified": true,
+      "sha256": "d226579f78e815996ae759ee480c07cc5e677967f366e7816aaa795105b9f371"
+    }
+  ],
+  "env_unchanged": true
+}

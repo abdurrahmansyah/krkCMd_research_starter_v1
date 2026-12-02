@@ -1,0 +1,3 @@
+limitation_id,description
+L01,"SG06 partial (2/3 folds) and FM03 rejected (0/3 folds) remain excluded from complete 19,098 rankings."
+L02,Historical Run 23 approved pipelines retain Run 23 acceptance provenance; only the 5 new Run 25 pipelines carry Run 25 transactional G16 acceptance.

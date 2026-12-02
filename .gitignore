@@ -20,6 +20,7 @@ venv-signal-tf/
 venv-tabr/
 __pycache__/
 .ipynb_checkpoints/
+*.pkl
 *.py[cod]
 .env
 data/raw/*

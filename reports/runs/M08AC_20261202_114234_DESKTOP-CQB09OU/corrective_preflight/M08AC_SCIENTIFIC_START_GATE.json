@@ -1,0 +1,9 @@
+{
+  "start_gate_passed": true,
+  "all_synthetic_ready": true,
+  "total_projected_sec": 4487.43,
+  "cumulative_cap_sec": 10800.0,
+  "new_augmentations_verified": 9,
+  "au04_reused_verified": 3,
+  "label_free_eval_inputs_verified": 51
+}

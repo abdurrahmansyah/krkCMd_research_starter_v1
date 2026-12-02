@@ -611,3 +611,51 @@
 ## D-022L — Mandatory M08A-R Stop Gate (2026-12-02)
 - Status: APPROVED BY RESEARCHER
 - Decision: Execute zero scientific fitting, inference, reload probes, augmentation generation, recovery retries, tolerance amendments, HPO, `M08B`, `LOSO`, Reference Track, inferential tests, or final refits; stop after Run 24 (`M08A-R`) and await explicit researcher review.
+
+## D-023A — M08A-R Corrective Closure Acceptance (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Accept Run 24 (`M08AR_20261202_105208_DESKTOP-CQB09OU`) as `COMPLETE_WITH_DOCUMENTED_LIMITATIONS`; preserve all `6,711,804` historical predictions, corrected raw/nonnegative metrics, corrected Pareto evidence, and parent Run 23 `PARTIAL_WITH_PROTOCOL_DEVIATION` status without repeating existing scientific procedures.
+
+## D-023B — HY03 Identity and Historical Provenance (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Accept `E11` as a naming discrepancy based on artifact audit evidence supporting `HY03-V06` gated architecture (`132,481` trainable parameters, `100` epochs) and accept `E06`/`E11` raw/SNV preprocessing evidence with historical-source limitations; do not refit `HY03`, and distinguish expected optimizer-update counts from measured counts.
+
+## D-023C — Governance and Exact Authorization Correction (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Create an append-only erratum for rewritten `D-021` decision mappings, preserve the exact researcher authorization snapshot, use an immutable pipeline-fingerprint allowlist, and block any planned execution roster containing missing, extra, or substituted scientific definitions.
+
+## D-023D — Acceptance and Persistent Budget Correction (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Correct `G01–G16` evidence integration by eliminating precommit `atomic_commit_ok=True` assumptions, binding worker/attempt/config/target/membership fingerprints, recomputing reload differences independently, verifying exact prediction keys and units, and enforcing durable SQLite reservations, exclusive attempt directories, lifecycle events, and complete-attempt accounting.
+
+## D-023E — Worker Isolation and Resource Correction (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Use predefined synthetic reload probes, label-free inference inputs, separate target scoring, exact existing evaluation profile fingerprints, exact source-row ordering, `peak_vram_delta_mib` mapping, and fail-closed missing-field handling while preserving rejected evidence.
+
+## D-023F — Mandatory Corrective Preflight and Readiness (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Authorize execution infrastructure corrections, safe integration-level negative tests, source dependency closure, bounded synthetic readiness, and representative synthetic resource profiling; freeze model-specific reload contracts before scientific launches without amending historical reload tolerances or recovering old models.
+
+## D-023G — Exact Missing-Scope Completion Roster (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Authorize only `E03` (`ML01__RP05__AU03`), `E04` (`ML01__RP05__AU01`), `E05` (`ML01__RP05__AU02`), `E09` (`DL03__RP05__AU03`), and `E10` (`ML01__RP02__AU04`) on the existing three Protocol B folds using frozen `M05C` configurations and `RealMLP` fixed `140` epochs.
+
+## D-023H — Fresh Augmentation and Canonical Evaluation Reuse (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Authorize `9` new fold-local `AU01–AU03` training augmentation realizations (`namespace=80023`, `PCG64`, frozen component RNG, exact training-only memberships, target duplication), reuse verified existing `AU04` matrices, and reuse existing `51` canonical evaluation profile matrices without regenerating corruptions.
+
+## D-023I — Bounded Compute Authorization (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Authorize at most `5` pipelines, `15` primary grouped fits, `255` evaluations, `1,623,330` new prediction rows, `15` primary fitted artifacts, `1,800 s` per complete attempt, and `10,800 s` cumulative scientific execution, subject to mandatory feasibility gate with no automatic retries, extensions, or historical budget transfer.
+
+## D-023J — Integrated Scientific Reporting (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Combine eligible new evidence with preserved historical approved-definition evidence without repeated inference; report raw primary objectives, separate nonnegative metrics, zero/positive-width reliability, analytical tolerances `±5/±10/±20/±50 µm`, subgroups, CCC, resource usage, prediction consistency, and exact Pareto A/B/C while keeping unauthorized evidence separate.
+
+## D-023K — Conditional Baseline Recovery Deferral (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Preserve historical failures (`SG06` fold 0, `FM03` folds 0–2); execute zero recovery, diagnostics, tolerance amendments, AMP modifications, or inference for `SG06`/`FM03`, and prepare a separate bounded recovery proposal only.
+
+## D-023L — Mandatory M08A-C Stop Gate (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Prohibit HPO, architecture development, `HY01/02/04/05`, stacking, new augmentation families, clean-duplication ablations, historical retraining, 5-fold sensitivity, LOSO, Reference Track, new inferential testing, and final refit; complete analysis, notebook, internal checksum manifests, and packages, then stop for researcher review.

@@ -1,0 +1,11 @@
+{
+  "consumed_attempts": 15,
+  "used_cumulative_sec": 3506.814999999973,
+  "accepted_prediction_rows": 1623330,
+  "accepted_attempts": 15,
+  "active_reserved_sec": 0.0,
+  "active_reserved_rows": 0,
+  "cumulative_cap_sec": 10800.0,
+  "max_attempts": 15,
+  "max_rows": 1623330
+}

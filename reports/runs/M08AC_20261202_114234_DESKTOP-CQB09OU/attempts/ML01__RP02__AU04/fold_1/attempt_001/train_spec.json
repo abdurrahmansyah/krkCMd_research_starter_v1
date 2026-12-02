@@ -1,0 +1,26 @@
+{
+  "run_id": "M08AC_20261202_114234_DESKTOP-CQB09OU",
+  "pipeline_id": "ML01__RP02__AU04",
+  "model_id": "ML01",
+  "fold_id": 1,
+  "attempt_id": "attempt_001",
+  "representation": "RP02",
+  "augmentation": "AU04",
+  "epochs": null,
+  "config": {
+    "max_depth": 35,
+    "max_features": 1.0,
+    "min_samples_leaf": 3,
+    "n_estimators": 300,
+    "n_jobs": 16,
+    "random_state": 42
+  },
+  "config_sha256": "8d1473d437d551462dc17f6ecc0864a56bb512719cda05fe9f9d30c0729b78da",
+  "train_npz_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\data_prep\\folds\\fold_1_train_AU04.npz",
+  "synthetic_probe_npz_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AC_20261202_114234_DESKTOP-CQB09OU\\synthetic_readiness\\synthetic_probe.npz",
+  "expected_fit_pop_hash": "7046CFCDC5EAB56F5E6AF6A20CD9645DAC6682B7E88B1E6241023D706EB5ACAF",
+  "expected_fit_y_hash": "225B1CF86DC5B3359435267A32FF81F0823D1A2B33B6604EC81EAEC396CB3726",
+  "expected_probe_hash": "95E2754BF6D868968A363F69F5653B9147D78B792BFE9FBE9DD45C428F302219",
+  "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AC_20261202_114234_DESKTOP-CQB09OU\\attempts\\ML01__RP02__AU04\\fold_1\\attempt_001\\ML01__RP02__AU04__fold_1.pkl",
+  "train_worker_json": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AC_20261202_114234_DESKTOP-CQB09OU\\attempts\\ML01__RP02__AU04\\fold_1\\attempt_001\\train_worker_result.json"
+}

@@ -1,0 +1,196 @@
+authorization_basis: D-021E_D-023G
+n_pipelines: 5
+n_slots: 15
+pipelines:
+  ML01__RP05__AU03:
+    approved_role: E03
+    model_id: ML01
+    pipeline_id: ML01__RP05__AU03
+    representation: RP05
+    n_features: 1002
+    augmentation: AU03
+    env_name: .venv
+    backend: cpu
+    epochs: null
+    folds:
+    - 0
+    - 1
+    - 2
+    config:
+      max_depth: 35
+      max_features: 1.0
+      min_samples_leaf: 3
+      n_estimators: 300
+      n_jobs: 16
+      random_state: 42
+    config_sha256: 8d1473d437d551462dc17f6ecc0864a56bb512719cda05fe9f9d30c0729b78da
+    rep_source_sha256: ed7b46475c4f12b571b780a5867690b0df2b94a0d31d6c8ec0fe6a07582884de
+    aug_source_sha256: 6ee361eaf05a172796c4f1321a5bb03ecd1c38c9b6001185d6f8a3e5ff9b3380
+    pipeline_fingerprint: 4b166421bb25d6536fbb8243bf49c31a992ac460de224c9908793f742a5de4d6
+  ML01__RP05__AU01:
+    approved_role: E04
+    model_id: ML01
+    pipeline_id: ML01__RP05__AU01
+    representation: RP05
+    n_features: 1002
+    augmentation: AU01
+    env_name: .venv
+    backend: cpu
+    epochs: null
+    folds:
+    - 0
+    - 1
+    - 2
+    config:
+      max_depth: 35
+      max_features: 1.0
+      min_samples_leaf: 3
+      n_estimators: 300
+      n_jobs: 16
+      random_state: 42
+    config_sha256: 8d1473d437d551462dc17f6ecc0864a56bb512719cda05fe9f9d30c0729b78da
+    rep_source_sha256: ed7b46475c4f12b571b780a5867690b0df2b94a0d31d6c8ec0fe6a07582884de
+    aug_source_sha256: 6ee361eaf05a172796c4f1321a5bb03ecd1c38c9b6001185d6f8a3e5ff9b3380
+    pipeline_fingerprint: a9e4ed73619450ccaa44073206554d13bd6da299d7375ac04981188f07b1c4e2
+  ML01__RP05__AU02:
+    approved_role: E05
+    model_id: ML01
+    pipeline_id: ML01__RP05__AU02
+    representation: RP05
+    n_features: 1002
+    augmentation: AU02
+    env_name: .venv
+    backend: cpu
+    epochs: null
+    folds:
+    - 0
+    - 1
+    - 2
+    config:
+      max_depth: 35
+      max_features: 1.0
+      min_samples_leaf: 3
+      n_estimators: 300
+      n_jobs: 16
+      random_state: 42
+    config_sha256: 8d1473d437d551462dc17f6ecc0864a56bb512719cda05fe9f9d30c0729b78da
+    rep_source_sha256: ed7b46475c4f12b571b780a5867690b0df2b94a0d31d6c8ec0fe6a07582884de
+    aug_source_sha256: 6ee361eaf05a172796c4f1321a5bb03ecd1c38c9b6001185d6f8a3e5ff9b3380
+    pipeline_fingerprint: 750634a2924355a094679922d761467f151c75166fb70a34f769413234130ea0
+  DL03__RP05__AU03:
+    approved_role: E09
+    model_id: DL03
+    pipeline_id: DL03__RP05__AU03
+    representation: RP05
+    n_features: 1002
+    augmentation: AU03
+    env_name: .venv-deep
+    backend: cuda:0
+    epochs: 140
+    folds:
+    - 0
+    - 1
+    - 2
+    config:
+      batch_size: 128
+      device: cuda:0
+      hidden_sizes:
+      - 512
+      - 256
+      - 128
+      lr: 0.08
+      n_epochs: 140
+      random_state: 42
+      use_early_stopping: false
+      val_fraction: 0.0
+    config_sha256: 2b4f5bea2f9a1f12c4fc6d9f248ed7491f1ca4d1bea99bc5b4002cd39f9af66a
+    rep_source_sha256: ed7b46475c4f12b571b780a5867690b0df2b94a0d31d6c8ec0fe6a07582884de
+    aug_source_sha256: 6ee361eaf05a172796c4f1321a5bb03ecd1c38c9b6001185d6f8a3e5ff9b3380
+    pipeline_fingerprint: 4b290e8a81a14aa558d1877e24851d674500e13b07adb0999e8a8777582d0dd0
+  ML01__RP02__AU04:
+    approved_role: E10
+    model_id: ML01
+    pipeline_id: ML01__RP02__AU04
+    representation: RP02
+    n_features: 501
+    augmentation: AU04
+    env_name: .venv
+    backend: cpu
+    epochs: null
+    folds:
+    - 0
+    - 1
+    - 2
+    config:
+      max_depth: 35
+      max_features: 1.0
+      min_samples_leaf: 3
+      n_estimators: 300
+      n_jobs: 16
+      random_state: 42
+    config_sha256: 8d1473d437d551462dc17f6ecc0864a56bb512719cda05fe9f9d30c0729b78da
+    rep_source_sha256: ed7b46475c4f12b571b780a5867690b0df2b94a0d31d6c8ec0fe6a07582884de
+    aug_source_sha256: 6ee361eaf05a172796c4f1321a5bb03ecd1c38c9b6001185d6f8a3e5ff9b3380
+    pipeline_fingerprint: dadaabb0a7db05773558287c7310b55fab6d898595f15e4d451907683f1bf0b9
+slots:
+- pipeline_id: ML01__RP05__AU03
+  fold_id: 0
+  approved_role: E03
+  pipeline_fingerprint: 4b166421bb25d6536fbb8243bf49c31a992ac460de224c9908793f742a5de4d6
+- pipeline_id: ML01__RP05__AU03
+  fold_id: 1
+  approved_role: E03
+  pipeline_fingerprint: 4b166421bb25d6536fbb8243bf49c31a992ac460de224c9908793f742a5de4d6
+- pipeline_id: ML01__RP05__AU03
+  fold_id: 2
+  approved_role: E03
+  pipeline_fingerprint: 4b166421bb25d6536fbb8243bf49c31a992ac460de224c9908793f742a5de4d6
+- pipeline_id: ML01__RP05__AU01
+  fold_id: 0
+  approved_role: E04
+  pipeline_fingerprint: a9e4ed73619450ccaa44073206554d13bd6da299d7375ac04981188f07b1c4e2
+- pipeline_id: ML01__RP05__AU01
+  fold_id: 1
+  approved_role: E04
+  pipeline_fingerprint: a9e4ed73619450ccaa44073206554d13bd6da299d7375ac04981188f07b1c4e2
+- pipeline_id: ML01__RP05__AU01
+  fold_id: 2
+  approved_role: E04
+  pipeline_fingerprint: a9e4ed73619450ccaa44073206554d13bd6da299d7375ac04981188f07b1c4e2
+- pipeline_id: ML01__RP05__AU02
+  fold_id: 0
+  approved_role: E05
+  pipeline_fingerprint: 750634a2924355a094679922d761467f151c75166fb70a34f769413234130ea0
+- pipeline_id: ML01__RP05__AU02
+  fold_id: 1
+  approved_role: E05
+  pipeline_fingerprint: 750634a2924355a094679922d761467f151c75166fb70a34f769413234130ea0
+- pipeline_id: ML01__RP05__AU02
+  fold_id: 2
+  approved_role: E05
+  pipeline_fingerprint: 750634a2924355a094679922d761467f151c75166fb70a34f769413234130ea0
+- pipeline_id: DL03__RP05__AU03
+  fold_id: 0
+  approved_role: E09
+  pipeline_fingerprint: 4b290e8a81a14aa558d1877e24851d674500e13b07adb0999e8a8777582d0dd0
+- pipeline_id: DL03__RP05__AU03
+  fold_id: 1
+  approved_role: E09
+  pipeline_fingerprint: 4b290e8a81a14aa558d1877e24851d674500e13b07adb0999e8a8777582d0dd0
+- pipeline_id: DL03__RP05__AU03
+  fold_id: 2
+  approved_role: E09
+  pipeline_fingerprint: 4b290e8a81a14aa558d1877e24851d674500e13b07adb0999e8a8777582d0dd0
+- pipeline_id: ML01__RP02__AU04
+  fold_id: 0
+  approved_role: E10
+  pipeline_fingerprint: dadaabb0a7db05773558287c7310b55fab6d898595f15e4d451907683f1bf0b9
+- pipeline_id: ML01__RP02__AU04
+  fold_id: 1
+  approved_role: E10
+  pipeline_fingerprint: dadaabb0a7db05773558287c7310b55fab6d898595f15e4d451907683f1bf0b9
+- pipeline_id: ML01__RP02__AU04
+  fold_id: 2
+  approved_role: E10
+  pipeline_fingerprint: dadaabb0a7db05773558287c7310b55fab6d898595f15e4d451907683f1bf0b9
+allowlist_sha256: dcd6a7ba45b955d2962cb319f75717d8648f93d159016f59b38833c119e01364

@@ -1,0 +1,7 @@
+run_id: M08AC_20261202_114234_DESKTOP-CQB09OU
+max_pipelines: 5
+max_fits: 15
+max_evals: 255
+max_rows: 1623330
+attempt_cap_sec: 1800
+cumulative_cap_sec: 10800

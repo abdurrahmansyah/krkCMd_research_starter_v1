@@ -1,0 +1,11 @@
+models:
+  ML01:
+    tolerance_type: same_artifact_reload_parity
+    absolute_tolerance_um: 1.0e-05
+    units: um
+    provenance: M08A_ExtraTrees_exact_pickle_reload
+  DL03:
+    tolerance_type: same_artifact_reload_parity
+    absolute_tolerance_um: 1.0e-05
+    units: um
+    provenance: M08A_RealMLP_exact_pickle_reload
