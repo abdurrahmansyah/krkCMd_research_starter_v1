@@ -1,0 +1,2 @@
+pipeline_id,fold_id,artifact_exists,artifact_path,size_bytes,actual_sha256,persistence_format,historical_state
+SG06__RP00__AU00,0,True,C:\PROJECT\krkCMd_research_starter_v1\reports\runs\M08A_20261201_232116_DESKTOP-CQB09OU\artifacts\SG06__RP00__AU00__fold_0.pkl,1663935,1d7511e56690c59831a686d39bb24e608c34977f99313649482f6c46cbf94f8c,pickle (aeon MultiRocketHydraRegressor),FAILED_GATE (G08_RELOAD_PARITY)

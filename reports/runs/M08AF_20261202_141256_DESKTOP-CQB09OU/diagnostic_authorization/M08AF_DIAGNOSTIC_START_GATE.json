@@ -1,0 +1,7 @@
+{
+  "start_gate_passed": true,
+  "n_registered_jobs": 12,
+  "ckpt_verified": true,
+  "corrective_tests_passed": true,
+  "zero_actual_data_execution": true
+}

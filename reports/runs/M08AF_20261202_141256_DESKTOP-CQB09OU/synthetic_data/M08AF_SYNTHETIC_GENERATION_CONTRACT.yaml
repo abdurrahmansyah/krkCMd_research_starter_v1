@@ -1,0 +1,10 @@
+base_seed: 42
+namespace: 26026
+rng: PCG64
+tiers:
+  S:
+  - 1024
+  - 64
+  R:
+  - 12852
+  - 128

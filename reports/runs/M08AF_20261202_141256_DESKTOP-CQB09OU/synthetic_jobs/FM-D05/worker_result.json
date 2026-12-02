@@ -1,0 +1,13 @@
+{
+  "status": "COMPLETE",
+  "job_id": "FM-D05",
+  "model_id": "FM03",
+  "use_amp": "auto",
+  "n_ctx": 2,
+  "n_preds": 4,
+  "ctx_sec": 7.206397700007074,
+  "predict_sec": 265.4856188999838,
+  "peak_cuda_alloc_mb": 12142.29052734375,
+  "peak_cuda_res_mb": 18446.0,
+  "context_sha256": "d344b8130aa188fa8ec8c5e09ba328f289d2a627f4c9af8472d34c08d701da40"
+}

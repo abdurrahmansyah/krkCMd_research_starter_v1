@@ -1,0 +1,17 @@
+comparison_id,model_id,ref_dtype,max_abs_diff_um,float32_ulp_at_max_ref,max_diff_in_f32_ulps
+SG06_same_object_0_vs_1,SG06,float32,0.0,1.52587890625e-05,0.0
+SG06_same_object_0_vs_2,SG06,float32,0.0,1.52587890625e-05,0.0
+SG06_reloaded_0_vs_1,SG06,float32,0.0,1.52587890625e-05,0.0
+SG06_orig_vs_reloaded_TierS,SG06,float32,0.0,1.52587890625e-05,0.0
+SG06_dtype_f32_vs_f64,SG06,float32,0.0,1.52587890625e-05,0.0
+SG06_layout_C_vs_F,SG06,float32,0.0,1.52587890625e-05,0.0
+SG06_thread_16_vs_1,SG06,float32,0.0,1.52587890625e-05,0.0
+SG06_TierR_same_object,SG06,float32,0.0,3.0517578125e-05,0.0
+SG06_TierR_orig_vs_reloaded,SG06,float32,0.0,3.0517578125e-05,0.0
+FM03_AMP_auto_same_ctx_0_vs_1,FM03,float32,0.0,1.52587890625e-05,0.0
+FM03_AMP_disabled_same_ctx_0_vs_1,FM03,float32,0.0,1.52587890625e-05,0.0
+FM03_AMP_auto_orig_vs_reconstructed_TierS,FM03,float32,0.0,1.52587890625e-05,0.0
+FM03_AMP_disabled_orig_vs_reconstructed_TierS,FM03,float32,4.57763671875e-05,1.52587890625e-05,3.0
+FM03_AMP_auto_vs_disabled_TierS,FM03,float32,0.4076690673828125,1.52587890625e-05,26717.0
+FM03_TierR_AMP_auto_same_ctx,FM03,float32,0.0,3.0517578125e-05,0.0
+FM03_TierR_AMP_auto_orig_vs_reconstructed,FM03,float32,0.06356048583984375,3.0517578125e-05,2082.75

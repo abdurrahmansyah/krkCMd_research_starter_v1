@@ -1,0 +1,10 @@
+comparison_id,model_id,tier,comparison_type,n_pairs,ref_dtype,max_abs_diff_um,mean_abs_diff_um,median_abs_diff_um,rmse_diff_um,p90_abs_diff_um,p95_abs_diff_um,p99_abs_diff_um,max_signed_diff_um,min_signed_diff_um,n_exact_equal,n_above_1e5_um,n_nonfinite,float32_ulp_at_max_ref,max_diff_in_f32_ulps
+SG06_same_object_0_vs_1,SG06,S,same_object_repeat,64,float32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,64,0,0,1.52587890625e-05,0.0
+SG06_same_object_0_vs_2,SG06,S,same_object_repeat,64,float32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,64,0,0,1.52587890625e-05,0.0
+SG06_reloaded_0_vs_1,SG06,S,reloaded_object_repeat,64,float32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,64,0,0,1.52587890625e-05,0.0
+SG06_orig_vs_reloaded_TierS,SG06,S,orig_vs_reloaded,64,float32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,64,0,0,1.52587890625e-05,0.0
+SG06_dtype_f32_vs_f64,SG06,S,input_dtype,64,float32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,64,0,0,1.52587890625e-05,0.0
+SG06_layout_C_vs_F,SG06,S,memory_layout,64,float32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,64,0,0,1.52587890625e-05,0.0
+SG06_thread_16_vs_1,SG06,S,threading,64,float32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,64,0,0,1.52587890625e-05,0.0
+SG06_TierR_same_object,SG06,R,same_object_repeat,128,float32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,128,0,0,3.0517578125e-05,0.0
+SG06_TierR_orig_vs_reloaded,SG06,R,orig_vs_reloaded,128,float32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,128,0,0,3.0517578125e-05,0.0

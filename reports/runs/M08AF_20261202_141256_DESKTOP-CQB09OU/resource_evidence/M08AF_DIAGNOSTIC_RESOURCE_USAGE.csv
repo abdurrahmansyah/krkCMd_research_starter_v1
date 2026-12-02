@@ -1,0 +1,13 @@
+job_id,model_id,tier,elapsed_sec,peak_rss_gib,peak_vram_delta_mib,peak_cuda_alloc_mb,peak_cuda_res_mb,timed_out,violation_reason
+SG-D01,SG06,S,13.02,4.91,,,,False,
+FM-D01,FM03,S,26.64,1.585,,1929.611328125,2794.0,False,
+SG-D02,SG06,S,5.92,0.94,,,,False,
+FM-D02,FM03,S,40.47,1.576,,3127.841796875,4778.0,False,
+FM-D03,FM03,S,26.08,1.583,,1929.611328125,2794.0,False,
+FM-D04,FM03,S,40.62,1.587,,3127.841796875,4778.0,False,
+SG-D03,SG06,S,6.38,0.929,,,,False,
+SG-D04,SG06,S,6.36,0.932,,,,False,
+SG-D05,SG06,S,6.39,0.928,,,,False,
+FM-D05,FM03,R,278.16,11.415,,12142.29052734375,18446.0,False,
+FM-D06,FM03,R,13.81,5.692,,,,False,GPU_VRAM_BUDGET_EXCEEDED (22678.0 MiB > 19545.8 MiB)
+SG-D06,SG06,R,333.03,26.868,,,,False,

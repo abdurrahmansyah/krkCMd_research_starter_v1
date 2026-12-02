@@ -1,0 +1,41 @@
+{
+  "run25_archives": [
+    {
+      "archive": "M08AC_review_package.zip",
+      "exists": true,
+      "size_bytes": 1315802,
+      "expected_entries": 244,
+      "actual_sha256": "1145df6624fecaf5602538d920f4538339d66c44d05d0b314ebd8804def11beb",
+      "expected_sha256": "1145df6624fecaf5602538d920f4538339d66c44d05d0b314ebd8804def11beb",
+      "match": true
+    },
+    {
+      "archive": "M08AC_execution_evidence.zip",
+      "exists": true,
+      "size_bytes": 204460,
+      "expected_entries": 174,
+      "actual_sha256": "b56f98df0e58d1147a4963c75ed0e79ce46a5b1307929f9f94ed0133e430953d",
+      "expected_sha256": "b56f98df0e58d1147a4963c75ed0e79ce46a5b1307929f9f94ed0133e430953d",
+      "match": true
+    },
+    {
+      "archive": "M08AC_prediction_evidence_ML01.zip",
+      "exists": true,
+      "size_bytes": 22193996,
+      "expected_entries": 13,
+      "actual_sha256": "52cd80468ae4ad271255c6fda9cc3f6e9e310818906f7ec38fe1322ef81c62c4",
+      "expected_sha256": "52cd80468ae4ad271255c6fda9cc3f6e9e310818906f7ec38fe1322ef81c62c4",
+      "match": true
+    },
+    {
+      "archive": "M08AC_prediction_evidence_DL03.zip",
+      "exists": true,
+      "size_bytes": 4938222,
+      "expected_entries": 4,
+      "actual_sha256": "d226579f78e815996ae759ee480c07cc5e677967f366e7816aaa795105b9f371",
+      "expected_sha256": "d226579f78e815996ae759ee480c07cc5e677967f366e7816aaa795105b9f371",
+      "match": true
+    }
+  ],
+  "all_match": true
+}

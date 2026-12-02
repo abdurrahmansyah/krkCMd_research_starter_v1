@@ -1,0 +1,343 @@
+{
+  "run_id": "M08AF_20261202_141256_DESKTOP-CQB09OU",
+  "n_jobs": 12,
+  "jobs": [
+    {
+      "job_id": "SG-D01",
+      "model_id": "SG06",
+      "env_name": ".venv-signal-hydra",
+      "tier": "S",
+      "diagnostic_mode": "same_artifact_repeatability_and_persist",
+      "config": {
+        "n_kernels": 8,
+        "n_groups": 64,
+        "n_jobs": 16,
+        "random_state": 42
+      },
+      "depends_on": null,
+      "max_fits": 1,
+      "max_preds": 3,
+      "timeout_sec": 600,
+      "inputs": {
+        "fit_npz": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_data\\tier_S_fit.npz",
+        "probe_npz": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_data\\tier_S_probe.npz",
+        "fit_x_sha": "8BB1A235650E52E44494DF459A87EC6321E6ECBF26F34A5C7F5FECB286019774",
+        "fit_y_sha": "44C220D08B3A239E7F034CBC0CA8F4A5B83580DABB2D9BE117A630288DE7794C",
+        "probe_x_sha": "B7861F856AB0180B782671ECE4CF7D522F047DAF83206643D96F249BDA9FD3B8",
+        "probe_ids_sha": "C3CF3DC80D041AB9B4C8749584D4DD3E09B7ADBDD6BCE88F6B3A266BDF137365"
+      },
+      "checkpoint_path": null,
+      "checkpoint_sha256": null
+    },
+    {
+      "job_id": "FM-D01",
+      "model_id": "FM03",
+      "env_name": ".venv-foundation",
+      "tier": "S",
+      "diagnostic_mode": "amp_auto_repeatability_and_persist",
+      "config": {
+        "n_estimators": 16,
+        "batch_size": 1,
+        "offload_mode": "cpu",
+        "use_amp": "auto",
+        "use_fa3": false,
+        "random_state": 42
+      },
+      "depends_on": null,
+      "max_fits": 1,
+      "max_preds": 3,
+      "timeout_sec": 600,
+      "inputs": {
+        "fit_npz": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_data\\tier_S_fit.npz",
+        "probe_npz": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_data\\tier_S_probe.npz",
+        "fit_x_sha": "8BB1A235650E52E44494DF459A87EC6321E6ECBF26F34A5C7F5FECB286019774",
+        "fit_y_sha": "44C220D08B3A239E7F034CBC0CA8F4A5B83580DABB2D9BE117A630288DE7794C",
+        "probe_x_sha": "B7861F856AB0180B782671ECE4CF7D522F047DAF83206643D96F249BDA9FD3B8",
+        "probe_ids_sha": "C3CF3DC80D041AB9B4C8749584D4DD3E09B7ADBDD6BCE88F6B3A266BDF137365"
+      },
+      "checkpoint_path": "C:\\Users\\Nur Ridho A\\.cache\\huggingface\\hub\\models--jingang--TabICL\\snapshots\\4dcd344ece2c00be9e831fdd35bed57b5ad83e19\\tabicl-regressor-v2-20260212.ckpt",
+      "checkpoint_sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a"
+    },
+    {
+      "job_id": "SG-D02",
+      "model_id": "SG06",
+      "env_name": ".venv-signal-hydra",
+      "tier": "S",
+      "diagnostic_mode": "reloaded_artifact_repeatability",
+      "config": {
+        "n_kernels": 8,
+        "n_groups": 64,
+        "n_jobs": 16,
+        "random_state": 42
+      },
+      "depends_on": "SG-D01",
+      "max_fits": 0,
+      "max_preds": 3,
+      "timeout_sec": 600,
+      "inputs": {
+        "fit_npz": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_data\\tier_S_fit.npz",
+        "probe_npz": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_data\\tier_S_probe.npz",
+        "fit_x_sha": "8BB1A235650E52E44494DF459A87EC6321E6ECBF26F34A5C7F5FECB286019774",
+        "fit_y_sha": "44C220D08B3A239E7F034CBC0CA8F4A5B83580DABB2D9BE117A630288DE7794C",
+        "probe_x_sha": "B7861F856AB0180B782671ECE4CF7D522F047DAF83206643D96F249BDA9FD3B8",
+        "probe_ids_sha": "C3CF3DC80D041AB9B4C8749584D4DD3E09B7ADBDD6BCE88F6B3A266BDF137365"
+      },
+      "checkpoint_path": null,
+      "checkpoint_sha256": null
+    },
+    {
+      "job_id": "FM-D02",
+      "model_id": "FM03",
+      "env_name": ".venv-foundation",
+      "tier": "S",
+      "diagnostic_mode": "amp_disabled_repeatability_and_persist",
+      "config": {
+        "n_estimators": 16,
+        "batch_size": 1,
+        "offload_mode": "cpu",
+        "use_amp": "auto",
+        "use_fa3": false,
+        "random_state": 42
+      },
+      "depends_on": null,
+      "max_fits": 1,
+      "max_preds": 3,
+      "timeout_sec": 600,
+      "inputs": {
+        "fit_npz": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_data\\tier_S_fit.npz",
+        "probe_npz": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_data\\tier_S_probe.npz",
+        "fit_x_sha": "8BB1A235650E52E44494DF459A87EC6321E6ECBF26F34A5C7F5FECB286019774",
+        "fit_y_sha": "44C220D08B3A239E7F034CBC0CA8F4A5B83580DABB2D9BE117A630288DE7794C",
+        "probe_x_sha": "B7861F856AB0180B782671ECE4CF7D522F047DAF83206643D96F249BDA9FD3B8",
+        "probe_ids_sha": "C3CF3DC80D041AB9B4C8749584D4DD3E09B7ADBDD6BCE88F6B3A266BDF137365"
+      },
+      "checkpoint_path": "C:\\Users\\Nur Ridho A\\.cache\\huggingface\\hub\\models--jingang--TabICL\\snapshots\\4dcd344ece2c00be9e831fdd35bed57b5ad83e19\\tabicl-regressor-v2-20260212.ckpt",
+      "checkpoint_sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a"
+    },
+    {
+      "job_id": "FM-D03",
+      "model_id": "FM03",
+      "env_name": ".venv-foundation",
+      "tier": "S",
+      "diagnostic_mode": "amp_auto_context_reconstruction",
+      "config": {
+        "n_estimators": 16,
+        "batch_size": 1,
+        "offload_mode": "cpu",
+        "use_amp": "auto",
+        "use_fa3": false,
+        "random_state": 42
+      },
+      "depends_on": "FM-D01",
+      "max_fits": 1,
+      "max_preds": 3,
+      "timeout_sec": 600,
+      "inputs": {
+        "fit_npz": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_data\\tier_S_fit.npz",
+        "probe_npz": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_data\\tier_S_probe.npz",
+        "fit_x_sha": "8BB1A235650E52E44494DF459A87EC6321E6ECBF26F34A5C7F5FECB286019774",
+        "fit_y_sha": "44C220D08B3A239E7F034CBC0CA8F4A5B83580DABB2D9BE117A630288DE7794C",
+        "probe_x_sha": "B7861F856AB0180B782671ECE4CF7D522F047DAF83206643D96F249BDA9FD3B8",
+        "probe_ids_sha": "C3CF3DC80D041AB9B4C8749584D4DD3E09B7ADBDD6BCE88F6B3A266BDF137365"
+      },
+      "checkpoint_path": "C:\\Users\\Nur Ridho A\\.cache\\huggingface\\hub\\models--jingang--TabICL\\snapshots\\4dcd344ece2c00be9e831fdd35bed57b5ad83e19\\tabicl-regressor-v2-20260212.ckpt",
+      "checkpoint_sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a"
+    },
+    {
+      "job_id": "FM-D04",
+      "model_id": "FM03",
+      "env_name": ".venv-foundation",
+      "tier": "S",
+      "diagnostic_mode": "amp_disabled_context_reconstruction",
+      "config": {
+        "n_estimators": 16,
+        "batch_size": 1,
+        "offload_mode": "cpu",
+        "use_amp": "auto",
+        "use_fa3": false,
+        "random_state": 42
+      },
+      "depends_on": "FM-D02",
+      "max_fits": 1,
+      "max_preds": 3,
+      "timeout_sec": 600,
+      "inputs": {
+        "fit_npz": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_data\\tier_S_fit.npz",
+        "probe_npz": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_data\\tier_S_probe.npz",
+        "fit_x_sha": "8BB1A235650E52E44494DF459A87EC6321E6ECBF26F34A5C7F5FECB286019774",
+        "fit_y_sha": "44C220D08B3A239E7F034CBC0CA8F4A5B83580DABB2D9BE117A630288DE7794C",
+        "probe_x_sha": "B7861F856AB0180B782671ECE4CF7D522F047DAF83206643D96F249BDA9FD3B8",
+        "probe_ids_sha": "C3CF3DC80D041AB9B4C8749584D4DD3E09B7ADBDD6BCE88F6B3A266BDF137365"
+      },
+      "checkpoint_path": "C:\\Users\\Nur Ridho A\\.cache\\huggingface\\hub\\models--jingang--TabICL\\snapshots\\4dcd344ece2c00be9e831fdd35bed57b5ad83e19\\tabicl-regressor-v2-20260212.ckpt",
+      "checkpoint_sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a"
+    },
+    {
+      "job_id": "SG-D03",
+      "model_id": "SG06",
+      "env_name": ".venv-signal-hydra",
+      "tier": "S",
+      "diagnostic_mode": "input_dtype_comparison",
+      "config": {
+        "n_kernels": 8,
+        "n_groups": 64,
+        "n_jobs": 16,
+        "random_state": 42
+      },
+      "depends_on": "SG-D01",
+      "max_fits": 0,
+      "max_preds": 4,
+      "timeout_sec": 600,
+      "inputs": {
+        "fit_npz": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_data\\tier_S_fit.npz",
+        "probe_npz": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_data\\tier_S_probe.npz",
+        "fit_x_sha": "8BB1A235650E52E44494DF459A87EC6321E6ECBF26F34A5C7F5FECB286019774",
+        "fit_y_sha": "44C220D08B3A239E7F034CBC0CA8F4A5B83580DABB2D9BE117A630288DE7794C",
+        "probe_x_sha": "B7861F856AB0180B782671ECE4CF7D522F047DAF83206643D96F249BDA9FD3B8",
+        "probe_ids_sha": "C3CF3DC80D041AB9B4C8749584D4DD3E09B7ADBDD6BCE88F6B3A266BDF137365"
+      },
+      "checkpoint_path": null,
+      "checkpoint_sha256": null
+    },
+    {
+      "job_id": "SG-D04",
+      "model_id": "SG06",
+      "env_name": ".venv-signal-hydra",
+      "tier": "S",
+      "diagnostic_mode": "memory_layout_comparison",
+      "config": {
+        "n_kernels": 8,
+        "n_groups": 64,
+        "n_jobs": 16,
+        "random_state": 42
+      },
+      "depends_on": "SG-D01",
+      "max_fits": 0,
+      "max_preds": 4,
+      "timeout_sec": 600,
+      "inputs": {
+        "fit_npz": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_data\\tier_S_fit.npz",
+        "probe_npz": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_data\\tier_S_probe.npz",
+        "fit_x_sha": "8BB1A235650E52E44494DF459A87EC6321E6ECBF26F34A5C7F5FECB286019774",
+        "fit_y_sha": "44C220D08B3A239E7F034CBC0CA8F4A5B83580DABB2D9BE117A630288DE7794C",
+        "probe_x_sha": "B7861F856AB0180B782671ECE4CF7D522F047DAF83206643D96F249BDA9FD3B8",
+        "probe_ids_sha": "C3CF3DC80D041AB9B4C8749584D4DD3E09B7ADBDD6BCE88F6B3A266BDF137365"
+      },
+      "checkpoint_path": null,
+      "checkpoint_sha256": null
+    },
+    {
+      "job_id": "SG-D05",
+      "model_id": "SG06",
+      "env_name": ".venv-signal-hydra",
+      "tier": "S",
+      "diagnostic_mode": "threading_comparison",
+      "config": {
+        "n_kernels": 8,
+        "n_groups": 64,
+        "n_jobs": 16,
+        "random_state": 42
+      },
+      "depends_on": "SG-D01",
+      "max_fits": 0,
+      "max_preds": 4,
+      "timeout_sec": 600,
+      "inputs": {
+        "fit_npz": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_data\\tier_S_fit.npz",
+        "probe_npz": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_data\\tier_S_probe.npz",
+        "fit_x_sha": "8BB1A235650E52E44494DF459A87EC6321E6ECBF26F34A5C7F5FECB286019774",
+        "fit_y_sha": "44C220D08B3A239E7F034CBC0CA8F4A5B83580DABB2D9BE117A630288DE7794C",
+        "probe_x_sha": "B7861F856AB0180B782671ECE4CF7D522F047DAF83206643D96F249BDA9FD3B8",
+        "probe_ids_sha": "C3CF3DC80D041AB9B4C8749584D4DD3E09B7ADBDD6BCE88F6B3A266BDF137365"
+      },
+      "checkpoint_path": null,
+      "checkpoint_sha256": null
+    },
+    {
+      "job_id": "FM-D05",
+      "model_id": "FM03",
+      "env_name": ".venv-foundation",
+      "tier": "R",
+      "diagnostic_mode": "tier_r_amp_auto_resource_and_repeat",
+      "config": {
+        "n_estimators": 16,
+        "batch_size": 1,
+        "offload_mode": "cpu",
+        "use_amp": "auto",
+        "use_fa3": false,
+        "random_state": 42
+      },
+      "depends_on": null,
+      "max_fits": 2,
+      "max_preds": 4,
+      "timeout_sec": 600,
+      "inputs": {
+        "fit_npz": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_data\\tier_R_fit.npz",
+        "probe_npz": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_data\\tier_R_probe.npz",
+        "fit_x_sha": "53C0363F3C058813CDE313D8525FB97278D778B6A76EECE6C1D5CAAA2D747E8C",
+        "fit_y_sha": "8D15BD8AB8F8D16C2A4A344A08D73B2BB6B51696101817AD9DA1E6E6CA44113D",
+        "probe_x_sha": "1101DBE096EED83B04198B8FE94F2421CF49AF1BF5BAC96FDEDF6880C192EB56",
+        "probe_ids_sha": "D205A68631D2D6180AC2CA268F4E6D9EDCFC0FC326E003C31C2FD3C166EFCCFE"
+      },
+      "checkpoint_path": "C:\\Users\\Nur Ridho A\\.cache\\huggingface\\hub\\models--jingang--TabICL\\snapshots\\4dcd344ece2c00be9e831fdd35bed57b5ad83e19\\tabicl-regressor-v2-20260212.ckpt",
+      "checkpoint_sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a"
+    },
+    {
+      "job_id": "FM-D06",
+      "model_id": "FM03",
+      "env_name": ".venv-foundation",
+      "tier": "R",
+      "diagnostic_mode": "tier_r_amp_disabled_resource_and_repeat",
+      "config": {
+        "n_estimators": 16,
+        "batch_size": 1,
+        "offload_mode": "cpu",
+        "use_amp": "auto",
+        "use_fa3": false,
+        "random_state": 42
+      },
+      "depends_on": null,
+      "max_fits": 2,
+      "max_preds": 4,
+      "timeout_sec": 600,
+      "inputs": {
+        "fit_npz": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_data\\tier_R_fit.npz",
+        "probe_npz": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_data\\tier_R_probe.npz",
+        "fit_x_sha": "53C0363F3C058813CDE313D8525FB97278D778B6A76EECE6C1D5CAAA2D747E8C",
+        "fit_y_sha": "8D15BD8AB8F8D16C2A4A344A08D73B2BB6B51696101817AD9DA1E6E6CA44113D",
+        "probe_x_sha": "1101DBE096EED83B04198B8FE94F2421CF49AF1BF5BAC96FDEDF6880C192EB56",
+        "probe_ids_sha": "D205A68631D2D6180AC2CA268F4E6D9EDCFC0FC326E003C31C2FD3C166EFCCFE"
+      },
+      "checkpoint_path": "C:\\Users\\Nur Ridho A\\.cache\\huggingface\\hub\\models--jingang--TabICL\\snapshots\\4dcd344ece2c00be9e831fdd35bed57b5ad83e19\\tabicl-regressor-v2-20260212.ckpt",
+      "checkpoint_sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a"
+    },
+    {
+      "job_id": "SG-D06",
+      "model_id": "SG06",
+      "env_name": ".venv-signal-hydra",
+      "tier": "R",
+      "diagnostic_mode": "tier_r_sg06_resource_and_repeat",
+      "config": {
+        "n_kernels": 8,
+        "n_groups": 64,
+        "n_jobs": 16,
+        "random_state": 42
+      },
+      "depends_on": null,
+      "max_fits": 1,
+      "max_preds": 4,
+      "timeout_sec": 600,
+      "inputs": {
+        "fit_npz": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_data\\tier_R_fit.npz",
+        "probe_npz": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_data\\tier_R_probe.npz",
+        "fit_x_sha": "53C0363F3C058813CDE313D8525FB97278D778B6A76EECE6C1D5CAAA2D747E8C",
+        "fit_y_sha": "8D15BD8AB8F8D16C2A4A344A08D73B2BB6B51696101817AD9DA1E6E6CA44113D",
+        "probe_x_sha": "1101DBE096EED83B04198B8FE94F2421CF49AF1BF5BAC96FDEDF6880C192EB56",
+        "probe_ids_sha": "D205A68631D2D6180AC2CA268F4E6D9EDCFC0FC326E003C31C2FD3C166EFCCFE"
+      },
+      "checkpoint_path": null,
+      "checkpoint_sha256": null
+    }
+  ],
+  "manifest_sha256": "c120feab5297b5065feeed88cc8c14f05dabba9c5cf336a42b9906dfe1647353"
+}

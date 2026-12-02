@@ -1,0 +1,3 @@
+limitation_id,description
+H01,Run 25 gate_report.json precommit bytes overwritten by postcommit write (0/15 SQLite gate hash match; 15/15 prediction hashes match).
+H02,SG06 fold 0 & FM03 folds 0-2 rejected predictions were deleted by Run 23 controller on gate failure.

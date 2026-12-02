@@ -1,0 +1,5 @@
+finding_id,issue,m08af_fix
+R25-F01,Gate report rewritten after precommit hash registered (0/15 match),"Separate immutable gate_precommit.json, acceptance_transaction_record.json, gate_postcommit_verification.json"
+R25-F02,Hard-coded heldout_contamination=False in training worker,Derive contamination check from ordered source_row_id vs heldout set
+R25-F03,actual_epochs populated from configured n_epochs,Separate requested/configured/observed_epochs (NOT_RECORDED if uninstrumented)
+R25-F04,Scoring used independent timeout & G08 checked after inference,G08-before-scientific-inference & complete-attempt remaining deadline across all stages

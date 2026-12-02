@@ -1,0 +1,8 @@
+comparison_id,model_id,tier,comparison_type,n_pairs,ref_dtype,max_abs_diff_um,mean_abs_diff_um,median_abs_diff_um,rmse_diff_um,p90_abs_diff_um,p95_abs_diff_um,p99_abs_diff_um,max_signed_diff_um,min_signed_diff_um,n_exact_equal,n_above_1e5_um,n_nonfinite,float32_ulp_at_max_ref,max_diff_in_f32_ulps
+FM03_AMP_auto_same_ctx_0_vs_1,FM03,S,same_object_repeat,64,float32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,64,0,0,1.52587890625e-05,0.0
+FM03_AMP_disabled_same_ctx_0_vs_1,FM03,S,same_object_repeat,64,float32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,64,0,0,1.52587890625e-05,0.0
+FM03_AMP_auto_orig_vs_reconstructed_TierS,FM03,S,orig_vs_reconstructed_ctx,64,float32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,64,0,0,1.52587890625e-05,0.0
+FM03_AMP_disabled_orig_vs_reconstructed_TierS,FM03,S,orig_vs_reconstructed_ctx,64,float32,4.57763671875e-05,7.12275505065918e-06,9.5367431640625e-07,1.1496127558938211e-05,1.52587890625e-05,1.52587890625e-05,3.616333007812496e-05,4.57763671875e-05,-2.288818359375e-05,32,22,0,1.52587890625e-05,3.0
+FM03_AMP_auto_vs_disabled_TierS,FM03,S,amp_mode_comparison,64,float32,0.4076690673828125,0.07857517898082733,0.03851318359375,0.12340604461750625,0.21679153442382817,0.30231342315673804,0.39715240478515623,0.4076690673828125,-0.3909759521484375,0,64,0,1.52587890625e-05,26717.0
+FM03_TierR_AMP_auto_same_ctx,FM03,R,same_object_repeat,128,float32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,128,0,0,3.0517578125e-05,0.0
+FM03_TierR_AMP_auto_orig_vs_reconstructed,FM03,R,orig_vs_reconstructed_ctx,128,float32,0.06356048583984375,0.011038299649953842,0.0070343017578125,0.016423174003815294,0.026491737365722648,0.037514877319335935,0.052022514343261744,0.06356048583984375,-0.0468902587890625,9,117,0,3.0517578125e-05,2082.75

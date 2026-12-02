@@ -1,0 +1,5 @@
+pipeline_id,fold_id,classification,reason
+SG06__RP00__AU00,0,EXISTING_ARTIFACT_RECOVERY_POTENTIALLY_FEASIBLE,Full pickled MultiRocketHydraRegressor exists on disk (fold 0).
+FM03__RP00__AU00,0,EXISTING_CONTEXT_RECONSTRUCTION_POTENTIALLY_FEASIBLE,Context .npz bundle and local checkpoint verified; TabICLv2 uses context reconstruction.
+FM03__RP00__AU00,1,EXISTING_CONTEXT_RECONSTRUCTION_POTENTIALLY_FEASIBLE,Context .npz bundle and local checkpoint verified; TabICLv2 uses context reconstruction.
+FM03__RP00__AU00,2,EXISTING_CONTEXT_RECONSTRUCTION_POTENTIALLY_FEASIBLE,Context .npz bundle and local checkpoint verified; TabICLv2 uses context reconstruction.

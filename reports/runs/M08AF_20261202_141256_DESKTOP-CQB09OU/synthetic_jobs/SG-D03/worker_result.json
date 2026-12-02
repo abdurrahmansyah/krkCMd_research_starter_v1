@@ -1,0 +1,10 @@
+{
+  "status": "COMPLETE",
+  "job_id": "SG-D03",
+  "model_id": "SG06",
+  "n_fits": 0,
+  "n_preds": 4,
+  "fit_sec": 0.0,
+  "predict_sec": 1.3903714999905787,
+  "artifact_sha256": "d157dc3a425c78852530a21f26fa8b21053c7042ec4536a5af6c0665a7107866"
+}

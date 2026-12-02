@@ -1,0 +1,13 @@
+job_id,model_id,tier,diagnostic_mode,status,elapsed_sec,n_fits,n_preds,predictions_csv
+SG-D01,SG06,S,same_artifact_repeatability_and_persist,COMPLETED,13.02,1,3,C:\PROJECT\krkCMd_research_starter_v1\reports\runs\M08AF_20261202_141256_DESKTOP-CQB09OU\synthetic_jobs\SG-D01\SG-D01_preds.csv.gz
+FM-D01,FM03,S,amp_auto_repeatability_and_persist,COMPLETED,26.64,1,3,C:\PROJECT\krkCMd_research_starter_v1\reports\runs\M08AF_20261202_141256_DESKTOP-CQB09OU\synthetic_jobs\FM-D01\FM-D01_preds.csv.gz
+SG-D02,SG06,S,reloaded_artifact_repeatability,COMPLETED,5.92,0,3,C:\PROJECT\krkCMd_research_starter_v1\reports\runs\M08AF_20261202_141256_DESKTOP-CQB09OU\synthetic_jobs\SG-D02\SG-D02_preds.csv.gz
+FM-D02,FM03,S,amp_disabled_repeatability_and_persist,COMPLETED,40.47,1,3,C:\PROJECT\krkCMd_research_starter_v1\reports\runs\M08AF_20261202_141256_DESKTOP-CQB09OU\synthetic_jobs\FM-D02\FM-D02_preds.csv.gz
+FM-D03,FM03,S,amp_auto_context_reconstruction,COMPLETED,26.08,1,3,C:\PROJECT\krkCMd_research_starter_v1\reports\runs\M08AF_20261202_141256_DESKTOP-CQB09OU\synthetic_jobs\FM-D03\FM-D03_preds.csv.gz
+FM-D04,FM03,S,amp_disabled_context_reconstruction,COMPLETED,40.62,1,3,C:\PROJECT\krkCMd_research_starter_v1\reports\runs\M08AF_20261202_141256_DESKTOP-CQB09OU\synthetic_jobs\FM-D04\FM-D04_preds.csv.gz
+SG-D03,SG06,S,input_dtype_comparison,COMPLETED,6.38,0,4,C:\PROJECT\krkCMd_research_starter_v1\reports\runs\M08AF_20261202_141256_DESKTOP-CQB09OU\synthetic_jobs\SG-D03\SG-D03_preds.csv.gz
+SG-D04,SG06,S,memory_layout_comparison,COMPLETED,6.36,0,4,C:\PROJECT\krkCMd_research_starter_v1\reports\runs\M08AF_20261202_141256_DESKTOP-CQB09OU\synthetic_jobs\SG-D04\SG-D04_preds.csv.gz
+SG-D05,SG06,S,threading_comparison,COMPLETED,6.39,0,4,C:\PROJECT\krkCMd_research_starter_v1\reports\runs\M08AF_20261202_141256_DESKTOP-CQB09OU\synthetic_jobs\SG-D05\SG-D05_preds.csv.gz
+FM-D05,FM03,R,tier_r_amp_auto_resource_and_repeat,COMPLETED,278.16,2,4,C:\PROJECT\krkCMd_research_starter_v1\reports\runs\M08AF_20261202_141256_DESKTOP-CQB09OU\synthetic_jobs\FM-D05\FM-D05_preds.csv.gz
+FM-D06,FM03,R,tier_r_amp_disabled_resource_and_repeat,FAILED,13.81,0,0,
+SG-D06,SG06,R,tier_r_sg06_resource_and_repeat,COMPLETED,333.03,1,4,C:\PROJECT\krkCMd_research_starter_v1\reports\runs\M08AF_20261202_141256_DESKTOP-CQB09OU\synthetic_jobs\SG-D06\SG-D06_preds.csv.gz

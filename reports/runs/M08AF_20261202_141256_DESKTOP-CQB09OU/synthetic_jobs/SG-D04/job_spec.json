@@ -1,0 +1,18 @@
+{
+  "job_id": "SG-D04",
+  "tier": "S",
+  "diagnostic_mode": "memory_layout_comparison",
+  "config": {
+    "n_kernels": 8,
+    "n_groups": 64,
+    "n_jobs": 16,
+    "random_state": 42
+  },
+  "fit_npz": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_data\\tier_S_fit.npz",
+  "probe_npz": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_data\\tier_S_probe.npz",
+  "expected_fit_sha256": "8BB1A235650E52E44494DF459A87EC6321E6ECBF26F34A5C7F5FECB286019774",
+  "expected_probe_sha256": "B7861F856AB0180B782671ECE4CF7D522F047DAF83206643D96F249BDA9FD3B8",
+  "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_artifacts\\SG-D01_synth.pkl",
+  "predictions_csv": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_jobs\\SG-D04\\SG-D04_preds.csv.gz",
+  "worker_json": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_jobs\\SG-D04\\worker_result.json"
+}

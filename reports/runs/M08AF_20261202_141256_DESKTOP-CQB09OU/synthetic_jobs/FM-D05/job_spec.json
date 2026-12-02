@@ -1,0 +1,22 @@
+{
+  "job_id": "FM-D05",
+  "tier": "R",
+  "diagnostic_mode": "tier_r_amp_auto_resource_and_repeat",
+  "config": {
+    "n_estimators": 16,
+    "batch_size": 1,
+    "offload_mode": "cpu",
+    "use_amp": "auto",
+    "use_fa3": false,
+    "random_state": 42
+  },
+  "fit_npz": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_data\\tier_R_fit.npz",
+  "probe_npz": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_data\\tier_R_probe.npz",
+  "expected_fit_sha256": "53C0363F3C058813CDE313D8525FB97278D778B6A76EECE6C1D5CAAA2D747E8C",
+  "expected_probe_sha256": "1101DBE096EED83B04198B8FE94F2421CF49AF1BF5BAC96FDEDF6880C192EB56",
+  "checkpoint_path": "C:\\Users\\Nur Ridho A\\.cache\\huggingface\\hub\\models--jingang--TabICL\\snapshots\\4dcd344ece2c00be9e831fdd35bed57b5ad83e19\\tabicl-regressor-v2-20260212.ckpt",
+  "checkpoint_sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+  "context_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_artifacts\\FM-D05_ctx.npz",
+  "predictions_csv": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_jobs\\FM-D05\\FM-D05_preds.csv.gz",
+  "worker_json": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_jobs\\FM-D05\\worker_result.json"
+}

@@ -1,0 +1,4 @@
+limitation_id,description
+L01,"FM-D06 (Tier R 12,852 rows, use_amp=False) failed in 13.81s within 24 GiB VRAM."
+L02,Run 25 gate_report.json precommit bytes unavailable (0/15 SQLite gate hash match; 15/15 prediction hashes match).
+L03,Synthetic diagnostics cannot prove historical root cause without original process state.

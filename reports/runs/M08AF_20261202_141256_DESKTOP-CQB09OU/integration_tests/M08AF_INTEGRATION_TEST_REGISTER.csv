@@ -1,0 +1,2 @@
+test_file,tests_passed,status
+tests/test_m08af_corrective_infrastructure.py,4,PASS

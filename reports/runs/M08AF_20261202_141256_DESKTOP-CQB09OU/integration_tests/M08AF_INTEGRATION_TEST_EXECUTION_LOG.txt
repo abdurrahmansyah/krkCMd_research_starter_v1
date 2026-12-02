@@ -1,0 +1,10 @@
+
+test_effective_procedure_never_fabricates_observed_epochs (__main__.TestM08AFCorrectiveInfrastructure.test_effective_procedure_never_fabricates_observed_epochs) ... ok
+test_g08_before_inference_blocks_excess_diff_and_tampered_abs_diff (__main__.TestM08AFCorrectiveInfrastructure.test_g08_before_inference_blocks_excess_diff_and_tampered_abs_diff) ... ok
+test_immutable_precommit_postcommit_idempotent_publish_and_overrun (__main__.TestM08AFCorrectiveInfrastructure.test_immutable_precommit_postcommit_idempotent_publish_and_overrun) ... ok
+test_ordered_membership_derives_contamination_without_hardcoding (__main__.TestM08AFCorrectiveInfrastructure.test_ordered_membership_derives_contamination_without_hardcoding) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.050s
+
+OK

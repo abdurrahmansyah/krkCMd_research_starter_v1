@@ -1,0 +1,16 @@
+{
+  "actual_data_scientific_fits": 0,
+  "actual_context_reconstructions": 0,
+  "actual_heldout_inferences": 0,
+  "historical_reload_probe_inferences": 0,
+  "new_scientific_prediction_rows": 0,
+  "new_scientific_artifacts": 0,
+  "new_actual_data_augmentations": 0,
+  "tolerance_amendments": 0,
+  "hpo_trials": 0,
+  "five_fold": 0,
+  "loso": 0,
+  "reference_track": 0,
+  "m08c_inferential": 0,
+  "final_refit": 0
+}

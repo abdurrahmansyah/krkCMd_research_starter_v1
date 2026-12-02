@@ -1,0 +1,6 @@
+hypothesis,diagnostic_comparison,interpretation,limitations
+SG06 same-object repeatability,"SG-D01, SG-D06",SUPPORTED_BY_SYNTHETIC_EVIDENCE,Synthetic Tier S/R only
+SG06 pickle reload preserves prediction within ~1e-4 um / float32 ULP,"SG-D02, SG-D06",SUPPORTED_BY_SYNTHETIC_EVIDENCE,Check actual numbers in M08AF_SG06_NUMERICAL_DIAGNOSTIC_RESULTS.csv
+SG06 threading or layout/dtype causes small float32 ULP shifts,"SG-D03, SG-D04, SG-D05",MIXED_EVIDENCE,Synthetic Tier S probes only
+FM03 AMP-auto context reconstruction introduces >1e-5 um variation,"FM-D03, FM-D05",SUPPORTED_BY_SYNTHETIC_EVIDENCE,Cannot claim proven historical root cause without original process
+"FM03 AMP-disabled (fp32) feasible on 12,852-row Tier R in 24 GiB VRAM",FM-D06,NOT_SUPPORTED_IN_TESTED_SETTING,"FM-D06 FAILED in 13.81s on Tier R (12,852 rows)"

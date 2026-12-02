@@ -659,3 +659,51 @@
 ## D-023L — Mandatory M08A-C Stop Gate (2026-12-02)
 - Status: APPROVED BY RESEARCHER
 - Decision: Prohibit HPO, architecture development, `HY01/02/04/05`, stacking, new augmentation families, clean-duplication ablations, historical retraining, 5-fold sensitivity, LOSO, Reference Track, new inferential testing, and final refit; complete analysis, notebook, internal checksum manifests, and packages, then stop for researcher review.
+
+## D-024A — M08A-C Numerical Scientific Acceptance (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Accept the `5` completed approved pipelines, `15` recorded accepted grouped fits, `255` condition evaluations, and all `1,623,330` independently verified new prediction rows from Run 25 (`M08AC_20261202_114234_DESKTOP-CQB09OU`) without repeating `M08A-C`.
+
+## D-024B — Integrated Protocol B Checkpoint Acceptance (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Accept Run 25 as `COMPLETE_WITH_DOCUMENTED_LIMITATIONS` (`20/22` complete approved unique definitions, Track I `11/13`, Track II `11/11`, `6,493,320` complete approved prediction rows) while preserving all historical deviations and provenance caveats.
+
+## D-024C — Integrated Scientific Findings Preservation (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Accept the corrected raw metric evidence, observed `6`-member integrated Pareto frontier, `E05` mean-robustness result, `E10` worst-condition result, and `E09` zero-width findings as descriptive internal evaluation evidence without claiming statistical superiority.
+
+## D-024D — Corrective Infrastructure Closure (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Fix immutable precommit/postcommit gate-report separation, actual `G16` hash linkage, restart publication, ordered membership evidence, actual effective procedure records, `G08`-before-scientific-inference ordering, and complete-attempt deadline accounting without modifying historical ledgers or reports.
+
+## D-024E — Actual Source and Analysis Closure (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Complete recursive source dependency coverage, actual augmentation preparation source, exact researcher authorization snapshots, independent saved-prediction verification, and substantive reproducible analysis notebook without repeating historical fitting or inference.
+
+## D-024F — Bounded SG06 Synthetic Numerical Diagnostics (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Authorize synthetic-only `MultiROCKET-HYDRA` (`SG06`) diagnostics on same-artifact repeatability, persistence/reload, dtype, memory layout, and threading while preserving the original scientific configuration and historical failed fold 0.
+
+## D-024G — Bounded FM03 Synthetic Numerical Diagnostics (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Authorize synthetic-only `TabICLv2` (`FM03`) diagnostics using historical `use_amp="auto"` and diagnostic `use_amp=False`, checkpoint/context identity, preprocessing, offload, ensemble behavior, persistence/reconstruction, and repeatability without actual held-out profiles or labels.
+
+## D-024H — Existing Artifact and Context Inventory (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Conduct read-only audit of existing `SG06` fold 0 artifact and `FM03` folds 0–2 contexts, paired probes, actual source, and persistence metadata to identify artifact-based recovery feasibility without actual-data inference or refitting.
+
+## D-024I — Prospective Numerical Acceptance Planning (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Prepare model-specific prospective reload/repeatability contracts grounded in synthetic diagnostic evidence, precision considerations, and resource feasibility without freezing or applying any new scientific tolerance without subsequent researcher approval.
+
+## D-024J — Bounded Technical Diagnostic Authorization (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Limit Run 26 to one technical diagnostic cycle, maximum `12` explicitly registered synthetic jobs, `600 s` per job, and `3,600 s` cumulative diagnostic execution, with zero automatic retries, environment modifications, checkpoint downloads, or budget extensions.
+
+## D-024K — Scientific Recovery and Sensitivity Planning (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Prepare exact bounded proposals for potential `SG06` fold 0 and `FM03` folds 0–2 recovery (`430,848` max missing accepted predictions) plus preliminary 5-fold sensitivity, `LOSO`, and Reference Track plans without scientific execution.
+
+## D-024L — M08A-F Mandatory Stop Gate (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Execute zero actual-data fitting, held-out inference, historical reload-probe inference, tolerance amendments, scientific AMP/backend changes, HPO, augmentation generation, architecture development, 5-fold, `LOSO`, Reference Track, inferential testing, or final refits; stop after Run 26 technical diagnostics for researcher review.
