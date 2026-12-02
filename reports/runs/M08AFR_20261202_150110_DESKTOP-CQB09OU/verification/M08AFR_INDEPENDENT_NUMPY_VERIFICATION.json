@@ -1,0 +1,93 @@
+{
+  "coverage": {
+    "approved_unique_complete": 22,
+    "approved_unique_total": 22,
+    "track_i_complete": 13,
+    "track_i_total": 13,
+    "track_ii_complete": 11,
+    "track_ii_total": 11,
+    "new_accepted_slots": 4,
+    "new_accepted_rows": 430848,
+    "integrated_approved_complete_rows": 7142652
+  },
+  "recovered_pipelines": [
+    "FM03__RP00__AU00",
+    "SG06__RP00__AU00"
+  ],
+  "pareto_a_winners": [
+    {
+      "pipeline_id": "ML01__RP00__AU00",
+      "raw_clean_mae_um": 14.799236815076984,
+      "raw_mean_corrupted_mae_um": 39.0462503766891
+    },
+    {
+      "pipeline_id": "ML02__RP00__AU00",
+      "raw_clean_mae_um": 14.948337613177603,
+      "raw_mean_corrupted_mae_um": 38.88536471174963
+    },
+    {
+      "pipeline_id": "DL04__RP00__AU00",
+      "raw_clean_mae_um": 24.102768551875688,
+      "raw_mean_corrupted_mae_um": 37.98820387596504
+    }
+  ],
+  "pareto_b_winners": [
+    {
+      "pipeline_id": "ML01__RP00__AU00",
+      "raw_clean_mae_um": 14.799236815076984,
+      "raw_mean_corrupted_mae_um": 39.0462503766891
+    },
+    {
+      "pipeline_id": "ML01__RP05__AU03",
+      "raw_clean_mae_um": 15.180805084175535,
+      "raw_mean_corrupted_mae_um": 37.63867333011416
+    },
+    {
+      "pipeline_id": "ML01__RP05__AU01",
+      "raw_clean_mae_um": 18.14813753902204,
+      "raw_mean_corrupted_mae_um": 26.7822481066001
+    },
+    {
+      "pipeline_id": "HY03_SINGLE_RAW__RP00__AU04_UM01",
+      "raw_clean_mae_um": 18.94064361256293,
+      "raw_mean_corrupted_mae_um": 24.451352037797225
+    },
+    {
+      "pipeline_id": "ML01__RP05__AU02",
+      "raw_clean_mae_um": 19.303845410340628,
+      "raw_mean_corrupted_mae_um": 24.083935697304124
+    }
+  ],
+  "pareto_c_winners": [
+    {
+      "pipeline_id": "ML01__RP00__AU00",
+      "raw_clean_mae_um": 14.799236815076984,
+      "raw_mean_corrupted_mae_um": 39.0462503766891
+    },
+    {
+      "pipeline_id": "ML02__RP00__AU00",
+      "raw_clean_mae_um": 14.948337613177603,
+      "raw_mean_corrupted_mae_um": 38.88536471174963
+    },
+    {
+      "pipeline_id": "ML01__RP05__AU03",
+      "raw_clean_mae_um": 15.180805084175535,
+      "raw_mean_corrupted_mae_um": 37.63867333011416
+    },
+    {
+      "pipeline_id": "ML01__RP05__AU01",
+      "raw_clean_mae_um": 18.14813753902204,
+      "raw_mean_corrupted_mae_um": 26.7822481066001
+    },
+    {
+      "pipeline_id": "HY03_SINGLE_RAW__RP00__AU04_UM01",
+      "raw_clean_mae_um": 18.94064361256293,
+      "raw_mean_corrupted_mae_um": 24.451352037797225
+    },
+    {
+      "pipeline_id": "ML01__RP05__AU02",
+      "raw_clean_mae_um": 19.303845410340628,
+      "raw_mean_corrupted_mae_um": 24.083935697304124
+    }
+  ]
+}

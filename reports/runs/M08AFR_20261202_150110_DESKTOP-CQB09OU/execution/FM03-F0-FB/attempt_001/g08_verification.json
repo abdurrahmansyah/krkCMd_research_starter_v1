@@ -1,0 +1,75 @@
+{
+  "gate": "G08",
+  "model_id": "FM03",
+  "passed": true,
+  "context_max_abs_diff_um": 0.0,
+  "tolerance_um": 0.1,
+  "checks": [
+    {
+      "check": "context_constructions_le_2",
+      "passed": true,
+      "value": 2
+    },
+    {
+      "check": "context_b_live",
+      "passed": true,
+      "value": true
+    },
+    {
+      "check": "checkpoint_sha256_match",
+      "passed": true,
+      "value": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a"
+    },
+    {
+      "check": "use_amp_auto",
+      "passed": true,
+      "value": "auto"
+    },
+    {
+      "check": "offload_mode_cpu",
+      "passed": true,
+      "value": "cpu"
+    },
+    {
+      "check": "batch_size_1",
+      "passed": true,
+      "value": 1
+    },
+    {
+      "check": "n_estimators_16",
+      "passed": true,
+      "value": 16
+    },
+    {
+      "check": "use_fa3_false",
+      "passed": true,
+      "value": false
+    },
+    {
+      "check": "random_state_42",
+      "passed": true,
+      "value": 42
+    },
+    {
+      "check": "allow_auto_download_false",
+      "passed": true,
+      "value": false
+    },
+    {
+      "check": "device_cuda",
+      "passed": true,
+      "value": "cuda"
+    },
+    {
+      "check": "synthetic_probe_finite_64",
+      "passed": true,
+      "value": 64
+    },
+    {
+      "check": "context_a_vs_b_tol",
+      "passed": true,
+      "value": 0.0,
+      "tolerance": 0.1
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "slot_id": "SG06-F0-SA",
+  "verified": true,
+  "scored_predictions_sha256": "f4c5c5bc455858b63bf29305f5da14d35373b3fafe33c6c81d54e72e5fec5c13",
+  "overall_rmse_raw": 82.99829713655252,
+  "overall_rmse_nonneg": 82.38860125930442
+}

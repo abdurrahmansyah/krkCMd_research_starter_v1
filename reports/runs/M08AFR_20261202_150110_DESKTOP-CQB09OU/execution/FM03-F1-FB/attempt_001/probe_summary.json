@@ -1,0 +1,23 @@
+{
+  "slot_id": "FM03-F1-FB",
+  "model_id": "FM03",
+  "fold_id": 1,
+  "checkpoint_sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+  "context_constructions": 2,
+  "context_b_kept_alive": true,
+  "device": "cuda",
+  "config": {
+    "n_estimators": 16,
+    "batch_size": 1,
+    "offload_mode": "cpu",
+    "use_amp": "auto",
+    "use_fa3": false,
+    "random_state": 42,
+    "allow_auto_download": false
+  },
+  "context_a_sec": 70.70300000000861,
+  "context_b_sec": 69.15599999998813,
+  "probe_wall_sec": 139.9210000000021,
+  "peak_vram_delta_mib": 12121.087890625,
+  "context_max_abs_diff_um": 0.0086669921875
+}

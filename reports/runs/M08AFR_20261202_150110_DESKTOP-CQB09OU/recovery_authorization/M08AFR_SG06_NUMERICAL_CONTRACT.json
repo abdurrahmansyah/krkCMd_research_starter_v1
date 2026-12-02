@@ -1,0 +1,10 @@
+{
+  "model_id": "SG06",
+  "slot_id": "SG06-F0-SA",
+  "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\artifacts\\SG06__RP00__AU00__fold_0.pkl",
+  "artifact_sha256": "1d7511e56690c59831a686d39bb24e608c34977f99313649482f6c46cbf94f8c",
+  "prospective_tolerance_um": 0.0001,
+  "probe_protocol": "Load A vs Load B on predefined 64-row synthetic probe + 1 historical replay vs M08A fold 0 reload_probe.csv",
+  "historical_replay_reference_csv": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\execution\\SG06__RP00__AU00\\fold_0\\attempt_001\\reload_probe.csv",
+  "historical_replay_reference_sha256": "ee1d70e73116956c4d317cb486f1b4152a05a4213b4e1c630bd469394780aa4c"
+}

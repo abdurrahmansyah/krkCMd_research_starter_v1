@@ -1,0 +1,5 @@
+slot_id,pipeline_id,fold_id,recovery_mode,venv,expected_predictions,wall_clock_cap_s,static_inputs_verified,feasible
+SG06-F0-SA,SG06__RP00__AU00,0,ARTIFACT_RELOAD,.venv-signal-hydra,106182,1800,True,True
+FM03-F0-FB,FM03__RP00__AU00,0,EXACT_CONTEXT_RECONSTRUCTION_OPTION_FB,.venv-foundation,106182,7200,True,True
+FM03-F1-FB,FM03__RP00__AU00,1,EXACT_CONTEXT_RECONSTRUCTION_OPTION_FB,.venv-foundation,109548,7200,True,True
+FM03-F2-FB,FM03__RP00__AU00,2,EXACT_CONTEXT_RECONSTRUCTION_OPTION_FB,.venv-foundation,108936,7200,True,True

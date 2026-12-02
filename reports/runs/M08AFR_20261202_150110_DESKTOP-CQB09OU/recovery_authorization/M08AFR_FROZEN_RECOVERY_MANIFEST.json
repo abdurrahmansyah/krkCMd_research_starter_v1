@@ -1,0 +1,13 @@
+{
+  "run_id": "M08AFR_20261202_150110_DESKTOP-CQB09OU",
+  "run_dir": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AFR_20261202_150110_DESKTOP-CQB09OU",
+  "created_at": "2026-12-02T15:01:21.478807",
+  "allowlist_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AFR_20261202_150110_DESKTOP-CQB09OU\\recovery_authorization\\M08AFR_AUTHORIZATION_ALLOWLIST.json",
+  "sg06_contract_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AFR_20261202_150110_DESKTOP-CQB09OU\\recovery_authorization\\M08AFR_SG06_NUMERICAL_CONTRACT.json",
+  "fm03_contract_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AFR_20261202_150110_DESKTOP-CQB09OU\\recovery_authorization\\M08AFR_FM03_NUMERICAL_CONTRACT.json",
+  "probe_manifest_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AFR_20261202_150110_DESKTOP-CQB09OU\\recovery_authorization\\M08AFR_PROBE_MANIFEST.json",
+  "checkpoint_sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+  "sg06_artifact_sha256": "1d7511e56690c59831a686d39bb24e608c34977f99313649482f6c46cbf94f8c",
+  "eval_matrices_verified": 51,
+  "total_authorized_new_predictions": 430848
+}

@@ -1,0 +1,10 @@
+{
+  "slot_id": "SG06-F0-SA",
+  "model_id": "SG06",
+  "fold_id": 0,
+  "artifact_sha256": "1d7511e56690c59831a686d39bb24e608c34977f99313649482f6c46cbf94f8c",
+  "refits_count": 0,
+  "historical_replays": 1,
+  "synthetic_max_abs_diff_um": 0.0,
+  "probe_wall_sec": 5.452999999979511
+}

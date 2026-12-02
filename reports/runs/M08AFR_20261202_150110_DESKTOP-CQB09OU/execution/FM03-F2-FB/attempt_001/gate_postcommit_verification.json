@@ -1,0 +1,7 @@
+{
+  "slot_id": "FM03-F2-FB",
+  "verified": true,
+  "scored_predictions_sha256": "b14a74261df280307c5c4929eae1d5e4201d77d008deccd2862bcff68fcf32ec",
+  "overall_rmse_raw": 54.85743176730877,
+  "overall_rmse_nonneg": 54.85731070437867
+}

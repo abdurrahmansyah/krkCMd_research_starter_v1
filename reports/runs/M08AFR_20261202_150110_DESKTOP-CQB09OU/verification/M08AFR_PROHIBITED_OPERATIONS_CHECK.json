@@ -1,0 +1,10 @@
+{
+  "sg06_refits": 0,
+  "auto_retries": 0,
+  "tolerance_widening": false,
+  "amp_disabled_recovery": false,
+  "checkpoint_downloads": 0,
+  "env_unchanged": true,
+  "unauthorized_m08b_or_m08c_executed": false,
+  "prohibited_operations_count": 0
+}

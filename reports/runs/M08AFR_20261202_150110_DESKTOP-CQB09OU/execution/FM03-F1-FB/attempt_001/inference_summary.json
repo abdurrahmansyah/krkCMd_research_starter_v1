@@ -1,0 +1,9 @@
+{
+  "slot_id": "FM03-F1-FB",
+  "n_conditions": 17,
+  "n_rows": 109548,
+  "inference_wall_sec": 1457.484999999986,
+  "peak_vram_delta_mib": 12121.087890625,
+  "staged_predictions_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AFR_20261202_150110_DESKTOP-CQB09OU\\execution\\FM03-F1-FB\\attempt_001\\staged_predictions.csv.gz",
+  "staged_predictions_sha256": "3cfd4419068f0ce30f100055079fe76f9a005a0cb9a23eca131fb1f44a1a8736"
+}

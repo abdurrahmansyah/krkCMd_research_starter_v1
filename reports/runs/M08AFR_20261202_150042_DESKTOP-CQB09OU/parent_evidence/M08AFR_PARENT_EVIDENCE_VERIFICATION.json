@@ -1,0 +1,94 @@
+{
+  "run_id": "M08AFR_20261202_150042_DESKTOP-CQB09OU",
+  "parent_runs": {
+    "M08A": "M08A_20261201_232116_DESKTOP-CQB09OU",
+    "M08A-R": "M08AR_20261202_105208_DESKTOP-CQB09OU",
+    "M08A-C": "M08AC_20261202_114234_DESKTOP-CQB09OU",
+    "M08A-F": "M08AF_20261202_141256_DESKTOP-CQB09OU"
+  },
+  "run26_archives": [
+    {
+      "archive": "M08AF_review_package.zip",
+      "exists": true,
+      "size_bytes": 399075,
+      "expected_entries": 65,
+      "actual_entries": 65,
+      "expected_sha256": "2d63f70d945d4be30603156e32a5bcbdc238049b3d06627eeca119bf848bf5f3",
+      "actual_sha256": "2d63f70d945d4be30603156e32a5bcbdc238049b3d06627eeca119bf848bf5f3",
+      "match": true
+    },
+    {
+      "archive": "M08AF_execution_evidence.zip",
+      "exists": true,
+      "size_bytes": 53010,
+      "expected_entries": 37,
+      "actual_entries": 37,
+      "expected_sha256": "e8e2ac5628ff3c2a137cd7c923eb9e6bf46d8ac3ca0f185ae1bb306604cd69c4",
+      "actual_sha256": "e8e2ac5628ff3c2a137cd7c923eb9e6bf46d8ac3ca0f185ae1bb306604cd69c4",
+      "match": true
+    },
+    {
+      "archive": "M08AF_synthetic_prediction_evidence.zip",
+      "exists": true,
+      "size_bytes": 22781,
+      "expected_entries": 13,
+      "actual_entries": 13,
+      "expected_sha256": "e688bcea6854f9660bd4604b0d1a388cf055300256cac145d6cd0705885e8283",
+      "actual_sha256": "e688bcea6854f9660bd4604b0d1a388cf055300256cac145d6cd0705885e8283",
+      "match": true
+    },
+    {
+      "archive": "M08AF_historical_readonly_evidence.zip",
+      "exists": true,
+      "size_bytes": 20466,
+      "expected_entries": 17,
+      "actual_entries": 17,
+      "expected_sha256": "bddf5d1b317683910ef1faa90f2e823e292efc214f31546ae14fcea0f1f7a936",
+      "actual_sha256": "bddf5d1b317683910ef1faa90f2e823e292efc214f31546ae14fcea0f1f7a936",
+      "match": true
+    }
+  ],
+  "run25_archives": [
+    {
+      "archive": "M08AC_review_package.zip",
+      "exists": true,
+      "size_bytes": 1315802,
+      "expected_entries": 244,
+      "actual_entries": 244,
+      "expected_sha256": "1145df6624fecaf5602538d920f4538339d66c44d05d0b314ebd8804def11beb",
+      "actual_sha256": "1145df6624fecaf5602538d920f4538339d66c44d05d0b314ebd8804def11beb",
+      "match": true
+    },
+    {
+      "archive": "M08AC_execution_evidence.zip",
+      "exists": true,
+      "size_bytes": 204460,
+      "expected_entries": 174,
+      "actual_entries": 174,
+      "expected_sha256": "b56f98df0e58d1147a4963c75ed0e79ce46a5b1307929f9f94ed0133e430953d",
+      "actual_sha256": "b56f98df0e58d1147a4963c75ed0e79ce46a5b1307929f9f94ed0133e430953d",
+      "match": true
+    },
+    {
+      "archive": "M08AC_prediction_evidence_ML01.zip",
+      "exists": true,
+      "size_bytes": 22193996,
+      "expected_entries": 13,
+      "actual_entries": 13,
+      "expected_sha256": "52cd80468ae4ad271255c6fda9cc3f6e9e310818906f7ec38fe1322ef81c62c4",
+      "actual_sha256": "52cd80468ae4ad271255c6fda9cc3f6e9e310818906f7ec38fe1322ef81c62c4",
+      "match": true
+    },
+    {
+      "archive": "M08AC_prediction_evidence_DL03.zip",
+      "exists": true,
+      "size_bytes": 4938222,
+      "expected_entries": 4,
+      "actual_entries": 4,
+      "expected_sha256": "d226579f78e815996ae759ee480c07cc5e677967f366e7816aaa795105b9f371",
+      "actual_sha256": "d226579f78e815996ae759ee480c07cc5e677967f366e7816aaa795105b9f371",
+      "match": true
+    }
+  ],
+  "all_match": true
+}

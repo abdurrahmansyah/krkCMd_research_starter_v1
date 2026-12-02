@@ -1,0 +1,8 @@
+{
+  "slot_id": "SG06-F0-SA",
+  "n_conditions": 17,
+  "n_rows": 106182,
+  "inference_wall_sec": 530.8280000000086,
+  "staged_predictions_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AFR_20261202_150110_DESKTOP-CQB09OU\\execution\\SG06-F0-SA\\attempt_001\\staged_predictions.csv.gz",
+  "staged_predictions_sha256": "481e3913089c4e9be5b6df2de2ca7398d8cc5156fc525451dfe03ff31d46ef8e"
+}

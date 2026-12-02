@@ -359,3 +359,22 @@ Append-only log. Do not rewrite old results.
 - Prospective Recovery Proposals (`PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION`): `SG06` Option S-A (`1e-4 µm` same-artifact reload contract) and `FM03` Option F-B (`use_amp='auto'` context reconstruction under prospective `<= 0.10 µm` contract) or fallback preservation (`S-D`/`F-D`).
 - Verification & Deliverables: `env_unchanged=True` (`9/9`); `M08AF_review_package.zip` (`399,075` B, `65` entries), `M08AF_execution_evidence.zip` (`53,010` B, `37` entries), `M08AF_synthetic_prediction_evidence.zip` (`22,781` B, `13` entries), `M08AF_historical_readonly_evidence.zip` (`20,466` B, `17` entries) verified with `INTERNAL_SHA256_MANIFEST.csv`; `13_M08AF_foundation_signal_numerical_diagnostics.ipynb` + `.html` generated.
 - Next: Stop after Run 26 (`M08A-F`) and await explicit researcher review before `M08A-FR`, `M08B1`, `M08B2`, Reference Track, `M08C`, or `M09`.
+
+## EXP-024 — Milestone M08A-FR: Bounded Foundation & Signal Scientific Recovery, Executable Acceptance Closure and Integrated Protocol B Final Evaluation
+- Date: 2026-12-02
+- Run ID: `M08AFR_20261202_150110_DESKTOP-CQB09OU`
+- Parent Runs: `M08A_20261201_232116_DESKTOP-CQB09OU`, `M08AR_20261202_105208_DESKTOP-CQB09OU`, `M08AC_20261202_114234_DESKTOP-CQB09OU`, `M08AF_20261202_141256_DESKTOP-CQB09OU`
+- Status: `COMPLETE_FULL_APPROVED_PROTOCOL_B_CLOSURE` (`4/4` authorized slots `FINALIZATION_VERIFIED`, `430,848` new accepted predictions, `5,377.24 s` / `23,400.0 s` cumulative cap).
+- Approved Governance: `D-025A–D-025L` (`docs/DECISIONS.md`).
+- Corrective Infrastructure & Start Gate (`D-025E`):
+  - Implemented `src/evaluation/m08afr_ledger.py` (11-state recovery lifecycle, strict caps, monotonic deadlines, immutable `gate_precommit.json` / `acceptance_transaction_record.json` / `gate_postcommit_verification.json` / `publication_verification.json`, idempotent publish), `src/evaluation/m08afr_gates.py`, `scripts/m08afr_sg06_worker.py`, `scripts/m08afr_fm03_worker.py`, `scripts/m08afr_scoring_worker.py`, and `scripts/run_m08afr_controller.py`.
+  - `tests/test_m08afr_controller_integration.py` `PASS` (`5/5` test groups) -> `M08AFR_CORRECTIVE_START_GATE.json`.
+- Bounded Scientific Recovery Results:
+  - **`SG06-F0-SA` (`SG06__RP00__AU00` fold 0):** `G08` `PASS` (`synthetic_max_abs_diff = 0.0 µm`, `historical_replay_max_abs_diff = 3.0517578125e-05 µm <= 1e-4 µm`; `0` refits, `1` replay, `540.02 s`, `106,182` rows).
+  - **`FM03-F0-FB`..`F2-FB` (`FM03__RP00__AU00` folds 0–2):** `G08` `PASS` (`context_max_abs_diff = 0.0, 0.008667, 0.009163 µm <= 0.10 µm`; `6` context constructions, `Context B` kept alive through `G08` & 17-condition inference; `1,625.83 s`, `1,604.69 s`, `1,606.70 s`; `324,666` rows).
+- Integrated Protocol B Closure (`D-025H`):
+  - **Coverage:** `22/22` unique approved complete pipelines (`13/13` Track I, `11/11` Track II, `7,142,652` rows).
+  - **Recovered Pipelines:** `FM03__RP00__AU00` (`B09`: `raw_clean_mae = 14.9588 µm`, `raw_clean_ccc = 0.9728`, `raw_mean_corrupted_mae = 41.6852 µm`) and `SG06__RP00__AU00` (`B11`: `raw_clean_mae = 23.8174 µm`, `raw_clean_ccc = 0.9673`, `raw_mean_corrupted_mae = 50.5938 µm`).
+  - **Pareto Frontier C (`RAW` Primary):** Unchanged `6` winners (`ML01__RP00__AU00`, `ML02__RP00__AU00`, `ML01__RP05__AU03`, `ML01__RP05__AU01`, `HY03_SINGLE_RAW__RP00__AU04_UM01`, `ML01__RP05__AU02`).
+- Verification & Deliverables: `env_unchanged=True` (`9/9`), `prohibited_operations_count=0`; `M08AFR_review_package.zip`, `M08AFR_execution_evidence.zip`, `M08AFR_prediction_evidence_SG06.zip`, `M08AFR_prediction_evidence_FM03.zip`, `M08AFR_numerical_probe_evidence.zip` verified with `INTERNAL_SHA256_MANIFEST.csv` & `M08AFR_SHA256SUMS.txt`; `14_M08AFR_protocol_b_recovery_and_integrated_closure.ipynb` + `.html` generated; future `M08B1`/`M08B2`/Reference Track/`M08C` plans marked `PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION`.
+- Next: Stop cleanly after Run 27 (`M08A-FR`, `D-025L`) and await explicit researcher authorization before `M08B1`, `M08B2`, Reference Track, `M08C`, or `M09`.

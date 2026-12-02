@@ -1,0 +1,77 @@
+{
+  "run_id": "M08AFR_20261202_150110_DESKTOP-CQB09OU",
+  "decision_ref": [
+    "D-025B",
+    "D-025C",
+    "D-025D",
+    "D-025F"
+  ],
+  "allowed_slots": [
+    {
+      "slot_id": "SG06-F0-SA",
+      "pipeline_id": "SG06__RP00__AU00",
+      "model_id": "SG06",
+      "fold_id": 0,
+      "recovery_mode": "ARTIFACT_RELOAD",
+      "venv": ".venv-signal-hydra",
+      "max_refits": 0,
+      "max_context_constructions": 0,
+      "max_historical_replays": 1,
+      "expected_eval_conditions": 17,
+      "expected_predictions": 106182,
+      "wall_clock_cap_s": 1800
+    },
+    {
+      "slot_id": "FM03-F0-FB",
+      "pipeline_id": "FM03__RP00__AU00",
+      "model_id": "FM03",
+      "fold_id": 0,
+      "recovery_mode": "EXACT_CONTEXT_RECONSTRUCTION_OPTION_FB",
+      "venv": ".venv-foundation",
+      "max_refits": 0,
+      "max_context_constructions": 2,
+      "max_historical_replays": 0,
+      "expected_eval_conditions": 17,
+      "expected_predictions": 106182,
+      "wall_clock_cap_s": 7200
+    },
+    {
+      "slot_id": "FM03-F1-FB",
+      "pipeline_id": "FM03__RP00__AU00",
+      "model_id": "FM03",
+      "fold_id": 1,
+      "recovery_mode": "EXACT_CONTEXT_RECONSTRUCTION_OPTION_FB",
+      "venv": ".venv-foundation",
+      "max_refits": 0,
+      "max_context_constructions": 2,
+      "max_historical_replays": 0,
+      "expected_eval_conditions": 17,
+      "expected_predictions": 109548,
+      "wall_clock_cap_s": 7200
+    },
+    {
+      "slot_id": "FM03-F2-FB",
+      "pipeline_id": "FM03__RP00__AU00",
+      "model_id": "FM03",
+      "fold_id": 2,
+      "recovery_mode": "EXACT_CONTEXT_RECONSTRUCTION_OPTION_FB",
+      "venv": ".venv-foundation",
+      "max_refits": 0,
+      "max_context_constructions": 2,
+      "max_historical_replays": 0,
+      "expected_eval_conditions": 17,
+      "expected_predictions": 108936,
+      "wall_clock_cap_s": 7200
+    }
+  ],
+  "global_caps": {
+    "max_slots": 4,
+    "max_sg06_refits": 0,
+    "max_fm03_context_constructions": 6,
+    "max_sg06_historical_replays": 1,
+    "max_fold_condition_evals": 68,
+    "max_new_predictions": 430848,
+    "cumulative_wall_clock_cap_s": 23400,
+    "auto_retries_allowed": 0
+  }
+}

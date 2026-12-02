@@ -1,0 +1,9 @@
+{
+  "gate": "G09_G11",
+  "passed": true,
+  "n_rows": 106182,
+  "expected_rows": 106182,
+  "n_conditions": 17,
+  "expected_conditions": 17,
+  "all_finite": true
+}

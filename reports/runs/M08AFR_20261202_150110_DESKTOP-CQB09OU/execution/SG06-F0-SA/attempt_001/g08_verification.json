@@ -1,0 +1,42 @@
+{
+  "gate": "G08",
+  "model_id": "SG06",
+  "passed": true,
+  "synthetic_max_abs_diff_um": 0.0,
+  "historical_replay_max_abs_diff_um": 3.0517578125e-05,
+  "tolerance_um": 0.0001,
+  "checks": [
+    {
+      "check": "refits_count_zero",
+      "passed": true,
+      "value": 0
+    },
+    {
+      "check": "historical_replays_one",
+      "passed": true,
+      "value": 1
+    },
+    {
+      "check": "artifact_sha256_match",
+      "passed": true,
+      "value": "1d7511e56690c59831a686d39bb24e608c34977f99313649482f6c46cbf94f8c"
+    },
+    {
+      "check": "synthetic_probe_finite_64",
+      "passed": true,
+      "value": 64
+    },
+    {
+      "check": "synthetic_load_a_vs_b_tol",
+      "passed": true,
+      "value": 0.0,
+      "tolerance": 0.0001
+    },
+    {
+      "check": "historical_replay_tol",
+      "passed": true,
+      "value": 3.0517578125e-05,
+      "tolerance": 0.0001
+    }
+  ]
+}

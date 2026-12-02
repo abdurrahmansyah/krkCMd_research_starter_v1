@@ -1,0 +1,332 @@
+{
+  "run_id": "M08AFR_20261202_150110_DESKTOP-CQB09OU",
+  "results": [
+    {
+      "slot_id": "SG06-F0-SA",
+      "status": "FINALIZATION_VERIFIED",
+      "accepted": true,
+      "g08": {
+        "gate": "G08",
+        "model_id": "SG06",
+        "passed": true,
+        "synthetic_max_abs_diff_um": 0.0,
+        "historical_replay_max_abs_diff_um": 3.0517578125e-05,
+        "tolerance_um": 0.0001,
+        "checks": [
+          {
+            "check": "refits_count_zero",
+            "passed": true,
+            "value": 0
+          },
+          {
+            "check": "historical_replays_one",
+            "passed": true,
+            "value": 1
+          },
+          {
+            "check": "artifact_sha256_match",
+            "passed": true,
+            "value": "1d7511e56690c59831a686d39bb24e608c34977f99313649482f6c46cbf94f8c"
+          },
+          {
+            "check": "synthetic_probe_finite_64",
+            "passed": true,
+            "value": 64
+          },
+          {
+            "check": "synthetic_load_a_vs_b_tol",
+            "passed": true,
+            "value": 0.0,
+            "tolerance": 0.0001
+          },
+          {
+            "check": "historical_replay_tol",
+            "passed": true,
+            "value": 3.0517578125e-05,
+            "tolerance": 0.0001
+          }
+        ]
+      },
+      "score_summary": {
+        "status": "COMPLETE",
+        "n_scored_rows": 106182,
+        "scored_predictions_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AFR_20261202_150110_DESKTOP-CQB09OU\\execution\\SG06-F0-SA\\attempt_001\\staged_scored_predictions.csv.gz",
+        "scored_predictions_sha256": "f4c5c5bc455858b63bf29305f5da14d35373b3fafe33c6c81d54e72e5fec5c13",
+        "overall_rmse_raw": 82.99829713655252,
+        "overall_mae_raw": 57.56582023870817,
+        "overall_rmse_nonneg": 82.38860125930442,
+        "overall_mae_nonneg": 55.99861465662208
+      }
+    },
+    {
+      "slot_id": "FM03-F0-FB",
+      "status": "FINALIZATION_VERIFIED",
+      "accepted": true,
+      "g08": {
+        "gate": "G08",
+        "model_id": "FM03",
+        "passed": true,
+        "context_max_abs_diff_um": 0.0,
+        "tolerance_um": 0.1,
+        "checks": [
+          {
+            "check": "context_constructions_le_2",
+            "passed": true,
+            "value": 2
+          },
+          {
+            "check": "context_b_live",
+            "passed": true,
+            "value": true
+          },
+          {
+            "check": "checkpoint_sha256_match",
+            "passed": true,
+            "value": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a"
+          },
+          {
+            "check": "use_amp_auto",
+            "passed": true,
+            "value": "auto"
+          },
+          {
+            "check": "offload_mode_cpu",
+            "passed": true,
+            "value": "cpu"
+          },
+          {
+            "check": "batch_size_1",
+            "passed": true,
+            "value": 1
+          },
+          {
+            "check": "n_estimators_16",
+            "passed": true,
+            "value": 16
+          },
+          {
+            "check": "use_fa3_false",
+            "passed": true,
+            "value": false
+          },
+          {
+            "check": "random_state_42",
+            "passed": true,
+            "value": 42
+          },
+          {
+            "check": "allow_auto_download_false",
+            "passed": true,
+            "value": false
+          },
+          {
+            "check": "device_cuda",
+            "passed": true,
+            "value": "cuda"
+          },
+          {
+            "check": "synthetic_probe_finite_64",
+            "passed": true,
+            "value": 64
+          },
+          {
+            "check": "context_a_vs_b_tol",
+            "passed": true,
+            "value": 0.0,
+            "tolerance": 0.1
+          }
+        ]
+      },
+      "score_summary": {
+        "status": "COMPLETE",
+        "n_scored_rows": 106182,
+        "scored_predictions_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AFR_20261202_150110_DESKTOP-CQB09OU\\execution\\FM03-F0-FB\\attempt_001\\staged_scored_predictions.csv.gz",
+        "scored_predictions_sha256": "0b8e8c3259a1c84f6ea0293fb4bd3fbe92f865f8a52f6cf32f498792e99f7b23",
+        "overall_rmse_raw": 95.70443837642812,
+        "overall_mae_raw": 52.41011104230859,
+        "overall_rmse_nonneg": 95.70441106494816,
+        "overall_mae_nonneg": 52.40660799555628
+      }
+    },
+    {
+      "slot_id": "FM03-F1-FB",
+      "status": "FINALIZATION_VERIFIED",
+      "accepted": true,
+      "g08": {
+        "gate": "G08",
+        "model_id": "FM03",
+        "passed": true,
+        "context_max_abs_diff_um": 0.0086669921875,
+        "tolerance_um": 0.1,
+        "checks": [
+          {
+            "check": "context_constructions_le_2",
+            "passed": true,
+            "value": 2
+          },
+          {
+            "check": "context_b_live",
+            "passed": true,
+            "value": true
+          },
+          {
+            "check": "checkpoint_sha256_match",
+            "passed": true,
+            "value": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a"
+          },
+          {
+            "check": "use_amp_auto",
+            "passed": true,
+            "value": "auto"
+          },
+          {
+            "check": "offload_mode_cpu",
+            "passed": true,
+            "value": "cpu"
+          },
+          {
+            "check": "batch_size_1",
+            "passed": true,
+            "value": 1
+          },
+          {
+            "check": "n_estimators_16",
+            "passed": true,
+            "value": 16
+          },
+          {
+            "check": "use_fa3_false",
+            "passed": true,
+            "value": false
+          },
+          {
+            "check": "random_state_42",
+            "passed": true,
+            "value": 42
+          },
+          {
+            "check": "allow_auto_download_false",
+            "passed": true,
+            "value": false
+          },
+          {
+            "check": "device_cuda",
+            "passed": true,
+            "value": "cuda"
+          },
+          {
+            "check": "synthetic_probe_finite_64",
+            "passed": true,
+            "value": 64
+          },
+          {
+            "check": "context_a_vs_b_tol",
+            "passed": true,
+            "value": 0.0086669921875,
+            "tolerance": 0.1
+          }
+        ]
+      },
+      "score_summary": {
+        "status": "COMPLETE",
+        "n_scored_rows": 109548,
+        "scored_predictions_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AFR_20261202_150110_DESKTOP-CQB09OU\\execution\\FM03-F1-FB\\attempt_001\\staged_scored_predictions.csv.gz",
+        "scored_predictions_sha256": "798a4bd594a46295b2442a25c1f156ebc751a8918d0ec5b05f85007da46f2f60",
+        "overall_rmse_raw": 70.881404109706,
+        "overall_mae_raw": 40.40444437637069,
+        "overall_rmse_nonneg": 70.88139538834156,
+        "overall_mae_nonneg": 40.402402309453386
+      }
+    },
+    {
+      "slot_id": "FM03-F2-FB",
+      "status": "FINALIZATION_VERIFIED",
+      "accepted": true,
+      "g08": {
+        "gate": "G08",
+        "model_id": "FM03",
+        "passed": true,
+        "context_max_abs_diff_um": 0.00916290283203125,
+        "tolerance_um": 0.1,
+        "checks": [
+          {
+            "check": "context_constructions_le_2",
+            "passed": true,
+            "value": 2
+          },
+          {
+            "check": "context_b_live",
+            "passed": true,
+            "value": true
+          },
+          {
+            "check": "checkpoint_sha256_match",
+            "passed": true,
+            "value": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a"
+          },
+          {
+            "check": "use_amp_auto",
+            "passed": true,
+            "value": "auto"
+          },
+          {
+            "check": "offload_mode_cpu",
+            "passed": true,
+            "value": "cpu"
+          },
+          {
+            "check": "batch_size_1",
+            "passed": true,
+            "value": 1
+          },
+          {
+            "check": "n_estimators_16",
+            "passed": true,
+            "value": 16
+          },
+          {
+            "check": "use_fa3_false",
+            "passed": true,
+            "value": false
+          },
+          {
+            "check": "random_state_42",
+            "passed": true,
+            "value": 42
+          },
+          {
+            "check": "allow_auto_download_false",
+            "passed": true,
+            "value": false
+          },
+          {
+            "check": "device_cuda",
+            "passed": true,
+            "value": "cuda"
+          },
+          {
+            "check": "synthetic_probe_finite_64",
+            "passed": true,
+            "value": 64
+          },
+          {
+            "check": "context_a_vs_b_tol",
+            "passed": true,
+            "value": 0.00916290283203125,
+            "tolerance": 0.1
+          }
+        ]
+      },
+      "score_summary": {
+        "status": "COMPLETE",
+        "n_scored_rows": 108936,
+        "scored_predictions_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AFR_20261202_150110_DESKTOP-CQB09OU\\execution\\FM03-F2-FB\\attempt_001\\staged_scored_predictions.csv.gz",
+        "scored_predictions_sha256": "b14a74261df280307c5c4929eae1d5e4201d77d008deccd2862bcff68fcf32ec",
+        "overall_rmse_raw": 54.85743176730877,
+        "overall_mae_raw": 27.833984972145952,
+        "overall_rmse_nonneg": 54.85731070437867,
+        "overall_mae_nonneg": 27.826605086903637
+      }
+    }
+  ]
+}

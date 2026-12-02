@@ -1,0 +1,27 @@
+{
+  "protocol_b_series_image_5fold": {
+    "path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M03_20261126_132016_DESKTOP-CQB09OU\\M03_PROPOSED_SPLIT_MANIFESTS\\protocol_b_series_image_5fold.csv",
+    "sha256": "5bdcdf7056d0272463e4919cfacea964bcb7404ab0b4f76a763848e66891a7c9",
+    "rows": 19098,
+    "columns": [
+      "source_row_id",
+      "Series",
+      "Image",
+      "Gridline",
+      "Stage",
+      "image_group",
+      "fold"
+    ]
+  },
+  "protocol_c_leave_one_series_out": {
+    "path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M03_20261126_132016_DESKTOP-CQB09OU\\M03_PROPOSED_SPLIT_MANIFESTS\\protocol_c_leave_one_series_out.csv",
+    "sha256": "91c4d158981984f8b1841cb0a892850ec01bfbba518bbbc9f172eded7f60838b",
+    "rows": 19098,
+    "columns": [
+      "source_row_id",
+      "Series",
+      "image_group",
+      "test_series_fold"
+    ]
+  }
+}

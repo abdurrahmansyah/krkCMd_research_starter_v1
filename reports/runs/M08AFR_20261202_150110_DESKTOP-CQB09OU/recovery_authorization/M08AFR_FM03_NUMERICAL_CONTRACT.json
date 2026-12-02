@@ -1,0 +1,79 @@
+{
+  "model_id": "FM03",
+  "slots": [
+    "FM03-F0-FB",
+    "FM03-F1-FB",
+    "FM03-F2-FB"
+  ],
+  "checkpoint_path": "C:\\Users\\Nur Ridho A\\.cache\\huggingface\\hub\\models--jingang--TabICL\\snapshots\\4dcd344ece2c00be9e831fdd35bed57b5ad83e19\\tabicl-regressor-v2-20260212.ckpt",
+  "checkpoint_size_bytes": 114324594,
+  "checkpoint_sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+  "hyperparameters": {
+    "n_estimators": 16,
+    "batch_size": 1,
+    "offload_mode": "cpu",
+    "use_amp": "auto",
+    "use_fa3": false,
+    "random_state": 42,
+    "allow_auto_download": false
+  },
+  "device_requirement": "cuda",
+  "prospective_tolerance_um": 0.1,
+  "probe_protocol": "Context A (released) vs Context B (kept alive through controller G08 readiness & 17-condition held-out inference) on predefined 64-row synthetic probe",
+  "contexts": {
+    "0": {
+      "path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\contexts\\FM03__RP00__AU00__fold_0.npz",
+      "sha256": "7c1cda5299e83a2c645a1e0218432c7e67f103bc49ddb72169bb8004e86ce43b",
+      "size_bytes": 25859468,
+      "keys": [
+        "X_tr_full",
+        "config_json",
+        "y_tr_full"
+      ],
+      "X_tr_full_shape": [
+        12852,
+        501
+      ],
+      "y_tr_full_shape": [
+        12852
+      ],
+      "config_json": "{\"batch_size\": 1, \"n_estimators\": 16, \"offload_mode\": \"cpu\", \"random_state\": 42, \"use_amp\": \"auto\", \"use_fa3\": false}"
+    },
+    "1": {
+      "path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\contexts\\FM03__RP00__AU00__fold_1.npz",
+      "sha256": "525eaaf1a6e5e42a18f320f10456c3b20799fa45cb33f116e89a6ad2de1c4cd5",
+      "size_bytes": 25461092,
+      "keys": [
+        "X_tr_full",
+        "config_json",
+        "y_tr_full"
+      ],
+      "X_tr_full_shape": [
+        12654,
+        501
+      ],
+      "y_tr_full_shape": [
+        12654
+      ],
+      "config_json": "{\"batch_size\": 1, \"n_estimators\": 16, \"offload_mode\": \"cpu\", \"random_state\": 42, \"use_amp\": \"auto\", \"use_fa3\": false}"
+    },
+    "2": {
+      "path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\contexts\\FM03__RP00__AU00__fold_2.npz",
+      "sha256": "5e31191a4e0ddd902a4b94e4bf27f4d110362654fa8e10e9cc53df82a87f8a1f",
+      "size_bytes": 25533524,
+      "keys": [
+        "X_tr_full",
+        "config_json",
+        "y_tr_full"
+      ],
+      "X_tr_full_shape": [
+        12690,
+        501
+      ],
+      "y_tr_full_shape": [
+        12690
+      ],
+      "config_json": "{\"batch_size\": 1, \"n_estimators\": 16, \"offload_mode\": \"cpu\", \"random_state\": 42, \"use_amp\": \"auto\", \"use_fa3\": false}"
+    }
+  }
+}
