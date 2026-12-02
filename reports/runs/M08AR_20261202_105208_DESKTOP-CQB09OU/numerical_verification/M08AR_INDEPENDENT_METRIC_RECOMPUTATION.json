@@ -1,0 +1,31 @@
+{
+  "total_saved_prediction_rows": 6711804,
+  "n_saved_files": 62,
+  "all_keys_unique": true,
+  "all_finite": true,
+  "all_clip_exact": true,
+  "complete_pipelines": 20,
+  "partial_pipelines": 1,
+  "observed_pareto_winners": [
+    {
+      "pipeline_id": "ML01__RP00__AU00",
+      "raw_clean_mae_um": 14.799236815076984,
+      "raw_mean_corrupted_mae_um": 39.0462503766891
+    },
+    {
+      "pipeline_id": "ML02__RP00__AU00",
+      "raw_clean_mae_um": 14.948337613177603,
+      "raw_mean_corrupted_mae_um": 38.88536471174963
+    },
+    {
+      "pipeline_id": "HY03_SINGLE_RAW__RP00__AU04_UM01",
+      "raw_clean_mae_um": 18.94064361256293,
+      "raw_mean_corrupted_mae_um": 24.451352037797225
+    },
+    {
+      "pipeline_id": "ML01__RP05__AU04",
+      "raw_clean_mae_um": 20.602450857842296,
+      "raw_mean_corrupted_mae_um": 24.156792255233597
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+status: PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION
+missing_pipelines:
+- role: E03
+  pipeline_id: ML01__RP05__AU03
+  folds:
+  - 0
+  - 1
+  - 2
+  env: .venv
+- role: E04
+  pipeline_id: ML01__RP05__AU01
+  folds:
+  - 0
+  - 1
+  - 2
+  env: .venv
+- role: E05
+  pipeline_id: ML01__RP05__AU02
+  folds:
+  - 0
+  - 1
+  - 2
+  env: .venv
+- role: E09
+  pipeline_id: DL03__RP05__AU03
+  folds:
+  - 0
+  - 1
+  - 2
+  env: .venv-deep
+- role: E10
+  pipeline_id: ML01__RP02__AU04
+  folds:
+  - 0
+  - 1
+  - 2
+  env: .venv

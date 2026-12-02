@@ -1,0 +1,26 @@
+{
+  "archives": [
+    {
+      "archive_name": "M08AR_review_package.zip",
+      "size_bytes": 1677272,
+      "member_count": 115,
+      "manifest_entries": 114,
+      "duplicate_names": false,
+      "zip_test_ok": true,
+      "internal_manifest_verified": true,
+      "sha256": "c3fda19740caf957e9dee0f94c858e2561447f44690f81e83565f513fe2ea432"
+    },
+    {
+      "archive_name": "M08AR_historical_execution_evidence.zip",
+      "size_bytes": 686378,
+      "member_count": 559,
+      "manifest_entries": 558,
+      "duplicate_names": false,
+      "zip_test_ok": true,
+      "internal_manifest_verified": true,
+      "sha256": "148ebdf4c6e4cf442bfd72c62767926a6ef5805c2b2d1619cc58c1778cc3257d"
+    }
+  ],
+  "env_unchanged": true,
+  "all_protected_unchanged": true
+}

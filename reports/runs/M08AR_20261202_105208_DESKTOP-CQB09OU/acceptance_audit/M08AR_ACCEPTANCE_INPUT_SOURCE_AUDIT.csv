@@ -1,0 +1,2 @@
+gate_group,module,evidence_driven,hard_coded_flags,notes
+G01_G16,src/evaluation/m08a_acceptance.py,True,0,G01 checked Run 23 authoritative register (which contained 5 unauthorized substitutes) rather than D-021E directly.

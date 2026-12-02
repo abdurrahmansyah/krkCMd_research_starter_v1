@@ -1,0 +1,4 @@
+limitation_id,category,description
+L01,Roster,5 approved D-021E pipelines missing; 5 unauthorized substitutes executed instead.
+L02,G08_Reload,"SG06 fold 0 and FM03 folds 0-2 rejected by G08_RELOAD_PARITY (1e-5 um); FM03 absent from complete rankings, SG06 partial (2/3 folds)."
+L03,Metric_Policy,"Original Run 23 report used nonnegative-clipped predictions for primary metrics, reversing HY03 vs Extra Trees robustness rank."

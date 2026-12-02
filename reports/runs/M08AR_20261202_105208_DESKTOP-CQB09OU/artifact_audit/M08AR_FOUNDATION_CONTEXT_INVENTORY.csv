@@ -1,0 +1,4 @@
+fold_id,context_exists,size_bytes,context_sha256,X_matches_clean_train,y_matches_clean_train
+0,True,25859468,7c1cda5299e83a2c645a1e0218432c7e67f103bc49ddb72169bb8004e86ce43b,True,True
+1,True,25461092,525eaaf1a6e5e42a18f320f10456c3b20799fa45cb33f116e89a6ad2de1c4cd5,True,True
+2,True,25533524,5e31191a4e0ddd902a4b94e4bf27f4d110362654fa8e10e9cc53df82a87f8a1f,True,True

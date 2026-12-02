@@ -563,3 +563,51 @@
 ## D-021L — M08A Stop Gate (2026-12-01)
 - Status: APPROVED BY RESEARCHER
 - Decision: Stop after Run 23 (`M08A`), record `EXP-020` in `docs/EXPERIMENT_LOG.md`, deliver `for_review/result_run_23_M08A.md`, and await explicit researcher review before `M08B`, `M08C`, Reference Track, or manuscript finalization.
+
+## D-022A — M08A Numerical Integrity Acceptance (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Accept the numerical integrity of the `6,711,804` existing Run 23 prediction rows, exact original `MANwidth` values, canonical held-out ordering, and nonnegative clipping; this acceptance does not establish full procedure compliance or approved-roster completion.
+
+## D-022B — Protocol Deviation Classification (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Classify researcher-reviewed Run 23 (`M08A_20261201_232116_DESKTOP-CQB09OU`) as `PARTIAL_WITH_PROTOCOL_DEVIATION` in a separate researcher acceptance addendum while preserving the original Run 23 `COMPLETE` report and all historical evidence unchanged.
+
+## D-022C — Approved Roster Reconciliation (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Preserve exact `D-021E` (`E01–E11`) and `D-021F` (`B01–B13`) as authoritative scientific authorization; independently reconcile matching definitions, unresolved `E11`, `5` missing approved pipelines, and `5` unauthorized substitute pipelines without retrospectively authorizing substitutes.
+
+## D-022D — Primary Metric Correction (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Recompute all saved prediction evidence using raw MAE, raw RMSE, raw Lin's CCC, and raw clean/corrupted robustness objectives as primary metrics, report nonnegative-clipped metrics separately, restore analytical tolerances `±5/±10/±20/±50 µm` (excluding `30 µm` from primary reporting), and correct zero-width terminology.
+
+## D-022E — Pareto and Scientific Reporting Correction (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Recompute exact mathematical Pareto Frontiers A, B, and C using unrounded raw objectives and correct roster subsets, and separate strict procedure-verified, provisional matching-definition, unauthorized exploratory, and partial/rejected tables without repeating fitting or inference.
+
+## D-022F — Actual Procedure Provenance Audit (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Audit actual `HY03 v1.1` architecture (`V06` vs `dual-concat`), raw/SNV preprocessing, frozen configurations, training histories, epoch/update counts, `TabR`/`TabM` monitoring and retrieval memberships, and model-specific procedures strictly from existing historical evidence.
+
+## D-022G — Foundation and Signal Reload Audit (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Preserve all four historical `G08` failures (`SG06` fold 0, `FM03` folds 0–2), audit existing artifacts, contexts, paired reload probes, frozen tolerance provenance, and any rejected predictions without widening tolerances or running new reload probes.
+
+## D-022H — Execution Infrastructure Evidence Closure (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Audit actual Run 23 controller, budget ledger, acceptance gate, workers, integration tests, SQLite database (read-only), complete-attempt deadlines, all `1,056` (`66 × 16`) gate assessments, and resource records without fabricating missing evidence.
+
+## D-022I — Data Identity and Packaging Correction (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Verify existing Protocol B fitting, monitoring, retrieval, and context memberships, `AU04` matrices, `51` evaluation matrices, target hashes, and source dependency closure; add internal checksum manifests to new corrective packages without modifying historical archives.
+
+## D-022J — Missing-Scope Completion Planning (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Prepare a bounded `PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION` completion proposal (`M08A-C`) for the `5` missing approved pipelines (`15` fits, `255` evals, `1,623,330` rows) and any audit-established conditional scope; no future scientific execution is authorized.
+
+## D-022K — M08A-R Read-Only Scope (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Authorize strictly read-only historical auditing, saved-prediction metric recomputation, corrective documentation, analysis-only notebook, safe non-scientific tests, and evidence packaging.
+
+## D-022L — Mandatory M08A-R Stop Gate (2026-12-02)
+- Status: APPROVED BY RESEARCHER
+- Decision: Execute zero scientific fitting, inference, reload probes, augmentation generation, recovery retries, tolerance amendments, HPO, `M08B`, `LOSO`, Reference Track, inferential tests, or final refits; stop after Run 24 (`M08A-R`) and await explicit researcher review.

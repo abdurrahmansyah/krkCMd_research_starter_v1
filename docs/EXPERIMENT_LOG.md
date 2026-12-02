@@ -309,3 +309,20 @@ Append-only log. Do not rewrite old results.
   - **Pareto Frontier A (`clean_mae_um`, `mean_corrupted_mae_um`):** `ML01__RP00__AU00`, `ML02__RP00__AU00`, and `HY03_SINGLE_RAW__RP00__AU04_UM01`.
 - Verification: Pure-NumPy independent recomputation `PASS` (`20 / 20` pipelines, `max_abs_diff <= 1e-12`); `tests/test_m08a_governance_and_integration.py` `PASS` (`6 / 6` test suites); `10_M08A_protocol_b_multi_paradigm_robustness_analysis.ipynb` + `.html` generated; partitioned archives verified (`M08A_review_package.zip` + `4` `M08A_prediction_evidence_*.zip` + `M08A_PREDICTION_ARCHIVE_INDEX.csv` + `SHA256SUMS.txt`).
 - Next: Stop after Run 23 (`M08A`) and await explicit researcher review before `M08B` (5-fold sensitivity / LOSO), `M08C` (cluster-aware statistics), Reference Track, or `M09` manuscript finalization.
+
+## EXP-021 — Milestone M08A-R: Read-Only Protocol Reconciliation, Metric Correction & Reproducibility Closure
+- Date: 2026-12-02
+- Run ID: `M08AR_20261202_105208_DESKTOP-CQB09OU`
+- Parent Run: `M08A_20261201_232116_DESKTOP-CQB09OU` (`PARTIAL_WITH_PROTOCOL_DEVIATION` per `D-022B`)
+- Status: `COMPLETE` (Strictly read-only corrective audit: `0` new scientific fits, `0` new inferences, `0` new reload probes, `0` new augmentations).
+- Approved Governance: `D-022A–D-022L` (`docs/DECISIONS.md`).
+- Reconciliation & Provenance Outcomes:
+  - Verified `5/5` parent Run 23 ZIP archives and `62/62` prediction `.csv.gz` members (`6,711,804` rows, `0` duplicate keys, `0` NaNs, exact `MANwidth` & clipping).
+  - Reconciled exact `D-021E`/`D-021F` roster (`22` unique approved): `16` matching definitions, `1` `E11` naming-only discrepancy resolved via `.pt` audit (`HY03_DUAL_CONCAT__RP05__AU04` is `HY03-V06` Dual Gated, `132,481` trainable params, `100` epochs), `5` missing approved (`E03, E04, E05, E09, E10`), `5` unauthorized substitutes separated (`15` slots, `1,623,330` rows).
+  - Audited `12/12` `HY03` `.pt` target standardizers (`ddof=0`, `epsilon=1e-08`, `float64` exact match), `51/51` evaluation matrices, `3/3` `AU04` matrices (`namespace=80023`), read-only `m08a_budget.sqlite` (`66` rows: `62 ACCEPTED`, `4 FAILED`), and `1,056` (`66 × 16`) gate records.
+- Corrected Scientific Findings (`RAW` primary policy per `D-022D`/`D-022E`):
+  - **Raw vs Nonnegative Erratum:** Under primary `RAW` metrics, `ML01__RP05__AU04` (`24.1568 µm` raw mean corrupted MAE, `20.6025 µm` clean) outperforms `ML05__RP05__AU04` (`24.3160 / 20.8631 µm`) and `HY03_SINGLE_RAW__RP00__AU04_UM01` (`24.4514 / 18.9406 µm`).
+  - **Observed 20-Pipeline Raw Pareto Frontier:** `ML01__RP00__AU00`, `ML02__RP00__AU00`, `HY03_SINGLE_RAW__RP00__AU04_UM01`, and `ML01__RP05__AU04`.
+  - Restored analytical tolerances `±5/±10/±20/±50 µm` (excluding `30 µm`) and corrected zero-width label (`zero_width_prediction_above_5um_rate`).
+- Verification: `tests/test_m08ar_analysis_only.py` `PASS` (`2/2`); `env_unchanged=True` (`9/9`); `all_protected_unchanged=True`; `M08AR_review_package.zip` (`1,677,272` B, `115` entries) & `M08AR_historical_execution_evidence.zip` (`686,378` B, `559` entries) verified with `INTERNAL_SHA256_MANIFEST.csv`; `11_M08AR_protocol_reconciliation_and_corrected_analysis.ipynb` + `.html` generated.
+- Next: Stop after Run 24 (`M08A-R`) and await explicit researcher approval for `M08A-C` (`5` missing approved pipelines) and/or conditional `SG06`/`FM03` recovery.

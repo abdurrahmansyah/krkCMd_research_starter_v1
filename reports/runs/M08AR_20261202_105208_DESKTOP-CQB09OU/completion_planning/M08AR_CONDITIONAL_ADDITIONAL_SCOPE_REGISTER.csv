@@ -1,0 +1,5 @@
+item,category,pipeline_id,evidence,new_fits_needed
+E11_naming,A_DOCUMENTATION_ONLY,HY03_DUAL_CONCAT__RP05__AU04,"Actual .pt is HY03-V06 (132,481 trainable params + gate params, 100 epochs); naming error only.",0
+HY03_preprocessing_label,A_DOCUMENTATION_ONLY,HY03_*,Actual worker used HY03 v1.1 raw/255 + RP02; register text mislabeled.,0
+SG06_fold_0,E_HISTORICAL_GATE_REJECTION,SG06__RP00__AU00,G08_RELOAD_PARITY 3.05e-5 > 1e-5.,1
+FM03_folds_0_2,E_HISTORICAL_GATE_REJECTION,FM03__RP00__AU00,G08_RELOAD_PARITY > 1e-5 under CUDA AMP.,3

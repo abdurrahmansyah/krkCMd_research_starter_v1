@@ -1,0 +1,12 @@
+{
+  "new_scientific_fitting_calls": 0,
+  "new_scientific_inference_calls": 0,
+  "new_reload_probe_inference_calls": 0,
+  "new_augmentation_matrices": 0,
+  "new_evaluation_matrices": 0,
+  "new_primary_artifacts": 0,
+  "new_hpo_trials": 0,
+  "recovery_attempts": 0,
+  "tolerance_amendments": 0,
+  "verified_read_only": true
+}

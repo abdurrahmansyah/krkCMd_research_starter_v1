@@ -1,0 +1,21 @@
+{
+  "raw_csv_sha256": "ccca7965b225f77d35567573bb557a6e0476122c381e14ab1bda898df9f9b909",
+  "raw_rows": 19098,
+  "zero_width_rows": 4900,
+  "positive_width_rows": 14198,
+  "series_image_groups": 36,
+  "gridline_groups": 3183,
+  "n_series": 4,
+  "pb_manifest_sha256": "6c4c73640447a90ca69e36b27635504cb2c525d43b1fb18de59c9ea27488ca6a",
+  "pb_rows": 19098,
+  "fold_val_counts": {
+    "0": 6246,
+    "1": 6444,
+    "2": 6408
+  },
+  "image_group_overlaps": {
+    "0_1": 0,
+    "0_2": 0,
+    "1_2": 0
+  }
+}

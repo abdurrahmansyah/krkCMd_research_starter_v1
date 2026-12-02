@@ -1,0 +1,13 @@
+{
+  "db_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU\\execution\\m08a_budget.sqlite",
+  "integrity_check": "ok",
+  "total_rows": 66,
+  "unique_slots": 66,
+  "state_counts": {
+    "ACCEPTED": 62,
+    "FAILED": 4
+  },
+  "total_elapsed_sec": 18400.470000000045,
+  "total_prediction_rows": 6711804,
+  "any_retry": false
+}

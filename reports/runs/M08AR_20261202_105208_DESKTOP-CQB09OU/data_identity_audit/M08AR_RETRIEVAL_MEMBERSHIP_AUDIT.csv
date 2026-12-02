@@ -1,0 +1,2 @@
+model_id,tabr_commit,expected_commit,commit_match,retrieval_scope
+DL04,17baa9082506f8e7a0f8d11bb1e08212926a1507,17baa9082506f8e7a0f8d11bb1e08212926a1507,True,"inner_train_mask (Protocol B fitting fold only, zero heldout contamination)"

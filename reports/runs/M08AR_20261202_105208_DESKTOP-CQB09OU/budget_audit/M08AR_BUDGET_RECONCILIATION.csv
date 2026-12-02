@@ -1,0 +1,2 @@
+authorized_slots_cap,executed_slots,accepted_slots,failed_slots,cumulative_cap_sec,used_cumulative_sec,unused_sec,prediction_rows_cap,used_prediction_rows
+66,66,62,4,57600.0,18400.470000000045,39199.529999999955,7142652,6711804

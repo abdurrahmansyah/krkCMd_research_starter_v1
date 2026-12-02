@@ -1,0 +1,11 @@
+{
+  "parent_run_id": "M08A_20261201_232116_DESKTOP-CQB09OU",
+  "parent_run_dir": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU",
+  "historical_references": {
+    "M03": "reports/runs/M03_20261126_132016_DESKTOP-CQB09OU",
+    "M04A": "reports/runs/M04A_20261126_145808_DESKTOP-CQB09OU",
+    "M05C": "reports/runs/M05C_20261130_113526_DESKTOP-CQB09OU",
+    "M07D": "reports/runs/M07D_20261201_210337_DESKTOP-CQB09OU",
+    "M08A": "reports\\runs\\M08A_20261201_232116_DESKTOP-CQB09OU"
+  }
+}

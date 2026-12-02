@@ -1,0 +1,6 @@
+pipeline_id,n_folds_accepted,n_obs_per_condition,raw_clean_mae_um,raw_mean_corrupted_mae_um,raw_worst_condition_mae_um,raw_worst_condition_id,fold_id,historical_state,failure_reason,recorded_max_diff_um,recomputed_max_diff_um,tolerance_um
+SG06__RP00__AU00,2.0,12852.0,23.148054504376482,46.22217249058267,103.41330456582291,P14_impulse_002,,,,,,
+SG06__RP00__AU00,,,,,,,0.0,FAILED,Gate failed (14/16) or deadline (835.9s > 1800.0s),3.0517578125e-05,3.0517578125e-05,1e-05
+FM03__RP00__AU00,,,,,,,0.0,FAILED,Gate failed (14/16) or deadline (1620.4s > 7200.0s),6.103515625e-05,6.103515625e-05,1e-05
+FM03__RP00__AU00,,,,,,,1.0,FAILED,Gate failed (14/16) or deadline (1616.0s > 7200.0s),0.01739501953125,0.01739501953125,1e-05
+FM03__RP00__AU00,,,,,,,2.0,FAILED,Gate failed (14/16) or deadline (1618.2s > 7200.0s),0.0045928955078125,0.0045928955078125,1e-05
