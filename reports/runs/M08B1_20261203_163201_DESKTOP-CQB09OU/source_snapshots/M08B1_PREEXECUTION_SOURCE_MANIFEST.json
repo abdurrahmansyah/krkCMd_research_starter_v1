@@ -1,0 +1,13 @@
+{
+  "frozen_sources": {
+    "scripts\\run_m08b1_controller.py": "36c25cd505dc8f58bd01a4f1b8d00a7f7382a26b73064fab8c3ace8b8c251e95",
+    "scripts\\m08b1_fit_worker.py": "e5aa94028cc63f77452bd7ed80dbf68884ed782635a09399b175f893c164563f",
+    "scripts\\m08b1_fm03_worker.py": "720b49d72ace1fe1d5b22ecacad13cff46198e4154f432054cdc75d9ef0194d1",
+    "scripts\\m08b1_scoring_worker.py": "1ab8f5ee872448312f61692ad23cf1d82cff67dd36f14ee2aba6db202137f40d",
+    "src\\evaluation\\m08b1_ledger.py": "ee9ae417a22256603328b40e0ad51caeffde4460e26fa41bbb212f80b010b3a9",
+    "src\\evaluation\\m08b1_gates.py": "e876aa2f2c7efb513b4df35a32867ed6ece2e1b4949beebbed89e3182023293a",
+    "src\\features\\m07a_representations.py": "ed7b46475c4f12b571b780a5867690b0df2b94a0d31d6c8ec0fe6a07582884de",
+    "src\\features\\m08b1_augmentation.py": "8d115256d17f98d9400af53f8f916fefa079f42b7a47dba34d281722266f3c19",
+    "tests\\test_m08b1_controller_integration.py": "8da64552d9b42237173531d28b61106a443c7ff06684982705a90523ddbd263f"
+  }
+}

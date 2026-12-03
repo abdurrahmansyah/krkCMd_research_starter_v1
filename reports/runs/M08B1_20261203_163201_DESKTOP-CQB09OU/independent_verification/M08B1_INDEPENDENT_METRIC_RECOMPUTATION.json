@@ -1,0 +1,75 @@
+{
+  "coverage": {
+    "complete_pipelines": 10,
+    "authorized_pipelines": 12,
+    "partial_pipelines": 2,
+    "total_verified_prediction_rows": 3246660,
+    "all_keys_unique": true,
+    "all_manwidth_exact": true,
+    "all_nonneg_clip_exact": true
+  },
+  "pareto_c5_winners": [
+    {
+      "pipeline_id": "ML01__RP00__AU00",
+      "role_id": "E01/B01",
+      "raw_clean_mae_um": 14.834581656146682,
+      "raw_mean_corrupted_mae_um": 39.13094068444223
+    },
+    {
+      "pipeline_id": "ML02__RP00__AU00",
+      "role_id": "B02",
+      "raw_clean_mae_um": 14.86399571660581,
+      "raw_mean_corrupted_mae_um": 38.647585726672425
+    },
+    {
+      "pipeline_id": "ML01__RP05__AU03",
+      "role_id": "E03",
+      "raw_clean_mae_um": 15.106533322474663,
+      "raw_mean_corrupted_mae_um": 37.79854285419617
+    },
+    {
+      "pipeline_id": "ML01__RP05__AU01",
+      "role_id": "E04",
+      "raw_clean_mae_um": 17.887047567319193,
+      "raw_mean_corrupted_mae_um": 26.45150110217518
+    },
+    {
+      "pipeline_id": "ML01__RP05__AU02",
+      "role_id": "E05",
+      "raw_clean_mae_um": 19.146818680922756,
+      "raw_mean_corrupted_mae_um": 23.90120165444131
+    }
+  ],
+  "pareto_c3_matched_winners": [
+    {
+      "pipeline_id": "ML01__RP00__AU00",
+      "role_id": "E01/B01",
+      "raw_clean_mae_um": 14.799236815076984,
+      "raw_mean_corrupted_mae_um": 39.0462503766891
+    },
+    {
+      "pipeline_id": "ML02__RP00__AU00",
+      "role_id": "B02",
+      "raw_clean_mae_um": 14.948337613177603,
+      "raw_mean_corrupted_mae_um": 38.88536471174963
+    },
+    {
+      "pipeline_id": "ML01__RP05__AU03",
+      "role_id": "E03",
+      "raw_clean_mae_um": 15.180805084175535,
+      "raw_mean_corrupted_mae_um": 37.63867333011416
+    },
+    {
+      "pipeline_id": "ML01__RP05__AU01",
+      "role_id": "E04",
+      "raw_clean_mae_um": 18.14813753902204,
+      "raw_mean_corrupted_mae_um": 26.782248106600097
+    },
+    {
+      "pipeline_id": "ML01__RP05__AU02",
+      "role_id": "E05",
+      "raw_clean_mae_um": 19.303845410340628,
+      "raw_mean_corrupted_mae_um": 24.08393569730412
+    }
+  ]
+}

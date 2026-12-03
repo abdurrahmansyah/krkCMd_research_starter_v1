@@ -1,0 +1,11 @@
+pipeline_id,role_id,is_pareto_efficient_5f,is_pareto_efficient_3f_matched
+ML01__RP00__AU00,E01/B01,True,True
+ML02__RP00__AU00,B02,True,True
+ML01__RP05__AU03,E03,True,True
+DL03__RP05__AU03,E09,False,False
+ML01__RP05__AU01,E04,True,True
+ML01__RP05__AU02,E05,True,True
+ML01__RP05__AU04,E07,False,False
+ML05__RP05__AU04,E08,False,False
+SG06__RP00__AU00,B11,False,False
+ML01__RP02__AU04,E10,False,False

@@ -1,0 +1,26 @@
+{
+  "gate": "G08",
+  "model_id": "DL03",
+  "passed": true,
+  "tolerance_um": 0.0001,
+  "comparisons": [
+    {
+      "pair": "orig_vs_reloaded",
+      "passed": true,
+      "tolerance_um": 0.0001,
+      "max_abs_diff_um": 0.0,
+      "mean_abs_diff_um": 0.0,
+      "median_abs_diff_um": 0.0,
+      "pairwise_rmse_um": 0.0,
+      "p95_abs_diff_um": 0.0,
+      "p99_abs_diff_um": 0.0,
+      "exact_equal_count": 64,
+      "above_threshold_count": 0,
+      "units": "um"
+    }
+  ],
+  "evidence_hashes": {
+    "probe_orig.csv": "9aa3ff48b25f18d7e620adcbb504fcd55a799a635e634d1161e67bffb6288183",
+    "probe_reload.csv": "9aa3ff48b25f18d7e620adcbb504fcd55a799a635e634d1161e67bffb6288183"
+  }
+}

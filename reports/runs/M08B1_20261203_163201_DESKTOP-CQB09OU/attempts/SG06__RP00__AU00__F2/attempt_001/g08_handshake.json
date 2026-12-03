@@ -1,0 +1,14 @@
+{
+  "run_id": "M08B1_20261203_163201_DESKTOP-CQB09OU",
+  "attempt_id": "SG06__RP00__AU00__F2__attempt_001",
+  "pipeline_id": "SG06__RP00__AU00",
+  "fold_id": 2,
+  "designated_state_id": "SG06__RP00__AU00__F2:a79ba2b824cbefa0",
+  "numerical_contract_sha256": "df17ec63ae91fecbc99ce0b513287adc29bedcc8287905a5ff403cec2257abe6",
+  "probe_input_hash": "B7861F856AB0180B782671ECE4CF7D522F047DAF83206643D96F249BDA9FD3B8",
+  "paired_prediction_evidence_hash": "36cb020e8ccbb99356d320691ee664c27fde02596ef3222bf0981c434b8c1605",
+  "independent_verification_result_hash": "b5f441c9da9c4228031d9d1a1245c7308dd17b72bbadc4821913b65c7b24efd6",
+  "authorized_next_state": "SCIENTIFIC_INFERENCE",
+  "decision": "PROCEED",
+  "token_sha256": "e570ae5bc3f9ff92c6b2c9abd82b1215ec81e3d36c679fac3536687faaf52251"
+}

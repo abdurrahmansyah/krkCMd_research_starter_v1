@@ -1,0 +1,26 @@
+{
+  "gate": "G08",
+  "model_id": "ML01",
+  "passed": true,
+  "tolerance_um": 1e-06,
+  "comparisons": [
+    {
+      "pair": "orig_vs_reloaded",
+      "passed": true,
+      "tolerance_um": 1e-06,
+      "max_abs_diff_um": 2.842170943040401e-14,
+      "mean_abs_diff_um": 2.041552690790205e-15,
+      "median_abs_diff_um": 4.85722573273506e-17,
+      "pairwise_rmse_um": 5.188288218424838e-15,
+      "p95_abs_diff_um": 1.3145040611561813e-14,
+      "p99_abs_diff_um": 1.946887095982671e-14,
+      "exact_equal_count": 24,
+      "above_threshold_count": 0,
+      "units": "um"
+    }
+  ],
+  "evidence_hashes": {
+    "probe_orig.csv": "8e8e433bc511f85a7005c249dd1d5360e62425783bb296411e82d75d0cf3323b",
+    "probe_reload.csv": "8a7fe096da388b8d095159bfcedf2847aa959d1c02d2bac5e1f1a3ff7797cffd"
+  }
+}

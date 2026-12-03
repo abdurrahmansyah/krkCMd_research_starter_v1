@@ -1,0 +1,9 @@
+{
+  "slot_id": "SG06__RP00__AU00__F3",
+  "precommit_elapsed_sec": 746.984999999986,
+  "complete_elapsed_sec": 747.0,
+  "precommit_sha256": "d4da49007f6e8a732b29f4647c366d0e8f4cb469016e99d52a04d454f794a380",
+  "transaction_sha256": "5f0ccbf2c7edcccf3c53031a7247e58ecef9050118770406d574d2df237e02e6",
+  "postcommit_sha256": "b4a03d4a241cc02c1b28db58df21977ccd2cccfc828db06c7fec59af2df85b80",
+  "publication_sha256": "ef4bc6fe4525c2031461e4ef98b9154b54eca79c4d023256adf08ded18b40519"
+}

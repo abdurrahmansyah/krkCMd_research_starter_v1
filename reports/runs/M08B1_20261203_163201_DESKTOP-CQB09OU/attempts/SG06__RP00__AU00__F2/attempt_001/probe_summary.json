@@ -1,0 +1,15 @@
+{
+  "run_id": "M08B1_20261203_163201_DESKTOP-CQB09OU",
+  "attempt_id": "SG06__RP00__AU00__F2__attempt_001",
+  "pipeline_id": "SG06__RP00__AU00",
+  "model_id": "SG06",
+  "fold_id": 2,
+  "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08B1_20261203_163201_DESKTOP-CQB09OU\\fitted_artifacts\\SG06__RP00__AU00__F2.pkl",
+  "artifact_sha256": "a79ba2b824cbefa02cb65c1acbd9224561504931f0ae06f74d7eaa7e4de53e82",
+  "device": "cpu",
+  "actual_epochs": null,
+  "param_count": null,
+  "peak_cuda_alloc_mb": null,
+  "fit_and_probe_sec": 492.0,
+  "reload_max_abs_diff_um": 0.0
+}

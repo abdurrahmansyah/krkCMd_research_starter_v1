@@ -1,0 +1,41 @@
+{
+  "gate": "G08",
+  "model_id": "SG06",
+  "passed": true,
+  "tolerance_um": 0.0001,
+  "comparisons": [
+    {
+      "pair": "orig_vs_reloaded",
+      "passed": true,
+      "tolerance_um": 0.0001,
+      "max_abs_diff_um": 0.0,
+      "mean_abs_diff_um": 0.0,
+      "median_abs_diff_um": 0.0,
+      "pairwise_rmse_um": 0.0,
+      "p95_abs_diff_um": 0.0,
+      "p99_abs_diff_um": 0.0,
+      "exact_equal_count": 64,
+      "above_threshold_count": 0,
+      "units": "um"
+    },
+    {
+      "pair": "reloaded_1_vs_reloaded_2",
+      "passed": true,
+      "tolerance_um": 0.0001,
+      "max_abs_diff_um": 0.0,
+      "mean_abs_diff_um": 0.0,
+      "median_abs_diff_um": 0.0,
+      "pairwise_rmse_um": 0.0,
+      "p95_abs_diff_um": 0.0,
+      "p99_abs_diff_um": 0.0,
+      "exact_equal_count": 64,
+      "above_threshold_count": 0,
+      "units": "um"
+    }
+  ],
+  "evidence_hashes": {
+    "probe_orig.csv": "62b2a87a6a5005ef22118cf682b9055a5ba69f738868d7a0d1577bc2ba7d90b4",
+    "probe_reload.csv": "62b2a87a6a5005ef22118cf682b9055a5ba69f738868d7a0d1577bc2ba7d90b4",
+    "probe_reload_repeat.csv": "62b2a87a6a5005ef22118cf682b9055a5ba69f738868d7a0d1577bc2ba7d90b4"
+  }
+}

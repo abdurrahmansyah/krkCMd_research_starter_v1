@@ -1,0 +1,41 @@
+{
+  "run_id": "M08B1_20261203_163201_DESKTOP-CQB09OU",
+  "protected_files": [
+    {
+      "path": "C:\\PROJECT\\krkCMd_research_starter_v1\\data\\raw\\krkCMd_table.csv",
+      "exists": true,
+      "size_bytes": 56292603,
+      "sha256": "ccca7965b225f77d35567573bb557a6e0476122c381e14ab1bda898df9f9b909"
+    },
+    {
+      "path": "C:\\PROJECT\\krkCMd_research_starter_v1\\configs\\model_registry.yaml",
+      "exists": true,
+      "size_bytes": 11488,
+      "sha256": "6b902c8ced47d4bbd7a4fef0176940211b48a4d109108eda9ac06753c6909d11"
+    },
+    {
+      "path": "C:\\PROJECT\\krkCMd_research_starter_v1\\src\\features\\m07a_representations.py",
+      "exists": true,
+      "size_bytes": 4279,
+      "sha256": "ed7b46475c4f12b571b780a5867690b0df2b94a0d31d6c8ec0fe6a07582884de"
+    },
+    {
+      "path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M03_20261126_132016_DESKTOP-CQB09OU\\M03_PROPOSED_SPLIT_MANIFESTS\\protocol_b_series_image_5fold.csv",
+      "exists": true,
+      "size_bytes": 1079762,
+      "sha256": "5bdcdf7056d0272463e4919cfacea964bcb7404ab0b4f76a763848e66891a7c9"
+    },
+    {
+      "path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M03_20261126_132016_DESKTOP-CQB09OU\\M03_PROPOSED_SPLIT_MANIFESTS\\protocol_c_leave_one_series_out.csv",
+      "exists": true,
+      "size_bytes": 809855,
+      "sha256": "91c4d158981984f8b1841cb0a892850ec01bfbba518bbbc9f172eded7f60838b"
+    },
+    {
+      "path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AFR_20261202_150110_DESKTOP-CQB09OU\\recovery_ledger\\m08afr_recovery.sqlite",
+      "exists": true,
+      "size_bytes": 28672,
+      "sha256": "327a67ccfa38f2ebf5618f4c42c5203bc955a1c0f61ebfc9ae57717ee986b1f6"
+    }
+  ]
+}

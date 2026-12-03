@@ -1,0 +1,71 @@
+{
+  "gate": "G08",
+  "model_id": "FM03",
+  "passed": true,
+  "config_verified": true,
+  "tolerance_um": 0.1,
+  "comparisons": [
+    {
+      "pair": "A1_vs_A2",
+      "passed": true,
+      "tolerance_um": 0.1,
+      "max_abs_diff_um": 0.071441650390625,
+      "mean_abs_diff_um": 0.004011586308479309,
+      "median_abs_diff_um": 0.0,
+      "pairwise_rmse_um": 0.010912246420285742,
+      "p95_abs_diff_um": 0.01462078094482418,
+      "p99_abs_diff_um": 0.04331150054931629,
+      "exact_equal_count": 46,
+      "above_threshold_count": 0,
+      "units": "um"
+    },
+    {
+      "pair": "B1_vs_B2",
+      "passed": true,
+      "tolerance_um": 0.1,
+      "max_abs_diff_um": 0.0,
+      "mean_abs_diff_um": 0.0,
+      "median_abs_diff_um": 0.0,
+      "pairwise_rmse_um": 0.0,
+      "p95_abs_diff_um": 0.0,
+      "p99_abs_diff_um": 0.0,
+      "exact_equal_count": 64,
+      "above_threshold_count": 0,
+      "units": "um"
+    },
+    {
+      "pair": "A1_vs_B1",
+      "passed": true,
+      "tolerance_um": 0.1,
+      "max_abs_diff_um": 0.071441650390625,
+      "mean_abs_diff_um": 0.004011586308479309,
+      "median_abs_diff_um": 0.0,
+      "pairwise_rmse_um": 0.010912246420285742,
+      "p95_abs_diff_um": 0.01462078094482418,
+      "p99_abs_diff_um": 0.04331150054931629,
+      "exact_equal_count": 46,
+      "above_threshold_count": 0,
+      "units": "um"
+    },
+    {
+      "pair": "A2_vs_B2",
+      "passed": true,
+      "tolerance_um": 0.1,
+      "max_abs_diff_um": 0.0,
+      "mean_abs_diff_um": 0.0,
+      "median_abs_diff_um": 0.0,
+      "pairwise_rmse_um": 0.0,
+      "p95_abs_diff_um": 0.0,
+      "p99_abs_diff_um": 0.0,
+      "exact_equal_count": 64,
+      "above_threshold_count": 0,
+      "units": "um"
+    }
+  ],
+  "evidence_hashes": {
+    "probe_A1.csv": "98ca72996c135ac22db506b48a3c3fa8bc4b3358080397eca276ae9984d1d6fe",
+    "probe_A2.csv": "2546bd65a93355b5dcd781e802002da3892a6ad5934c6260faa668acefb1fb85",
+    "probe_B1.csv": "2546bd65a93355b5dcd781e802002da3892a6ad5934c6260faa668acefb1fb85",
+    "probe_B2.csv": "2546bd65a93355b5dcd781e802002da3892a6ad5934c6260faa668acefb1fb85"
+  }
+}

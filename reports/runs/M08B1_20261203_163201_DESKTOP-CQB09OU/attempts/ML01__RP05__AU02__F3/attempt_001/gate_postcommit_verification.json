@@ -1,0 +1,7 @@
+{
+  "slot_id": "ML01__RP05__AU02__F3",
+  "verified": true,
+  "scored_predictions_sha256": "1ffc254dead155fb15be191a039d7bc07fe3e62b6708cbe6a2d3f83a3e3665e9",
+  "clean_mae_raw_um": 14.729502791846185,
+  "overall_mae_raw_um": 19.304735709594258
+}

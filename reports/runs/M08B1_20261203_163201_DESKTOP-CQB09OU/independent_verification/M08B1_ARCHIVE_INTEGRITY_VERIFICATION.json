@@ -1,0 +1,114 @@
+{
+  "archives": [
+    {
+      "archive": "M08B1_review_package.zip",
+      "archive_name": "M08B1_review_package.zip",
+      "size_bytes": 2270277,
+      "member_count": 107,
+      "manifest_entries": 106,
+      "duplicate_names": false,
+      "zip_test_ok": true,
+      "internal_manifest_verified": true,
+      "sha256": "72c6ce9b4015c25478976400ac2d952ea5d008dd7d697fd79e441d353d2c88cd"
+    },
+    {
+      "archive": "M08B1_execution_evidence.zip",
+      "archive_name": "M08B1_execution_evidence.zip",
+      "size_bytes": 832257,
+      "member_count": 1005,
+      "manifest_entries": 1004,
+      "duplicate_names": false,
+      "zip_test_ok": true,
+      "internal_manifest_verified": true,
+      "sha256": "53b648d6f7b74ab827fd797da390a31f33d52d7e2487dd5f4d5ee097c355bb00"
+    },
+    {
+      "archive": "M08B1_numerical_probe_evidence.zip",
+      "archive_name": "M08B1_numerical_probe_evidence.zip",
+      "size_bytes": 219098,
+      "member_count": 292,
+      "manifest_entries": 291,
+      "duplicate_names": false,
+      "zip_test_ok": true,
+      "internal_manifest_verified": true,
+      "sha256": "f69d5d9030fbe626cd89c6d7802b1e7d18d2d701f5401883596101e50eaf3c52"
+    },
+    {
+      "archive": "M08B1_data_identity_evidence.zip",
+      "archive_name": "M08B1_data_identity_evidence.zip",
+      "size_bytes": 113639,
+      "member_count": 12,
+      "manifest_entries": 11,
+      "duplicate_names": false,
+      "zip_test_ok": true,
+      "internal_manifest_verified": true,
+      "sha256": "df119d78ab08550f9e14cfe2ac0f49a0021004ae64e0814568c3d836324c6e5e"
+    },
+    {
+      "archive": "M08B1_prediction_evidence_ML01.zip",
+      "archive_name": "M08B1_prediction_evidence_ML01.zip",
+      "size_bytes": 43009774,
+      "member_count": 31,
+      "manifest_entries": 30,
+      "duplicate_names": false,
+      "zip_test_ok": true,
+      "internal_manifest_verified": true,
+      "sha256": "fa4d891262e3355b80e07ee159478f274494e8cc737c4b43d1944e1eed89060d"
+    },
+    {
+      "archive": "M08B1_prediction_evidence_ML02_ML05.zip",
+      "archive_name": "M08B1_prediction_evidence_ML02_ML05.zip",
+      "size_bytes": 14679446,
+      "member_count": 11,
+      "manifest_entries": 10,
+      "duplicate_names": false,
+      "zip_test_ok": true,
+      "internal_manifest_verified": true,
+      "sha256": "ecb575c7b8e2d7ed4b71ada4cec0efa0622c42a024102e0d022f4177b0184830"
+    },
+    {
+      "archive": "M08B1_prediction_evidence_DL03_HY03.zip",
+      "archive_name": "M08B1_prediction_evidence_DL03_HY03.zip",
+      "size_bytes": 6918700,
+      "member_count": 6,
+      "manifest_entries": 5,
+      "duplicate_names": false,
+      "zip_test_ok": true,
+      "internal_manifest_verified": true,
+      "sha256": "9b94f6e91c8d7ba14c884978c47827f9cad11242e653e7b0fc35399d34b5eca4"
+    },
+    {
+      "archive": "M08B1_prediction_evidence_FM03.zip",
+      "archive_name": "M08B1_prediction_evidence_FM03.zip",
+      "size_bytes": 5755613,
+      "member_count": 5,
+      "manifest_entries": 4,
+      "duplicate_names": false,
+      "zip_test_ok": true,
+      "internal_manifest_verified": true,
+      "sha256": "a29e1a4513f6b6442989a914bfb3a5f759c45b56ded6a1df3f3ae91535bfe5b2"
+    },
+    {
+      "archive": "M08B1_prediction_evidence_SG06.zip",
+      "archive_name": "M08B1_prediction_evidence_SG06.zip",
+      "size_bytes": 7055669,
+      "member_count": 6,
+      "manifest_entries": 5,
+      "duplicate_names": false,
+      "zip_test_ok": true,
+      "internal_manifest_verified": true,
+      "sha256": "e89b4963785631bf7f892bf9daeda51589ff561d87abc0084d93eca04c6f4458"
+    },
+    {
+      "archive": "M08B1_rejected_evidence.zip",
+      "archive_name": "M08B1_rejected_evidence.zip",
+      "size_bytes": 22419,
+      "member_count": 26,
+      "manifest_entries": 25,
+      "duplicate_names": false,
+      "zip_test_ok": true,
+      "internal_manifest_verified": true,
+      "sha256": "364468fc0420d21a4d0902c1fa317cb32309bd5a84f321d783151c6ad601e3de"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "slot_id": "SG06__RP00__AU00__F3",
+  "verified": true,
+  "scored_predictions_sha256": "a9e065c1b5d926e2ac7dc4f34ffc9a20e887a5b69b73410951c50bb8408afc86",
+  "clean_mae_raw_um": 21.209464399889313,
+  "overall_mae_raw_um": 57.82302715706826
+}

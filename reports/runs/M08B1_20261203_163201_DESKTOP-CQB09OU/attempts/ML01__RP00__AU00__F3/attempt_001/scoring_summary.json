@@ -1,0 +1,8 @@
+{
+  "status": "COMPLETE",
+  "n_scored_rows": 64362,
+  "scored_predictions_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08B1_20261203_163201_DESKTOP-CQB09OU\\attempts\\ML01__RP00__AU00__F3\\attempt_001\\staged_scored_predictions.csv.gz",
+  "scored_predictions_sha256": "c0f71b0ba80baf5b55a5b5eb01bbd7ccdb82e1441d436e6a66d3e09fc0902a84",
+  "clean_mae_raw_um": 11.200390247289025,
+  "overall_mae_raw_um": 32.17381978733021
+}

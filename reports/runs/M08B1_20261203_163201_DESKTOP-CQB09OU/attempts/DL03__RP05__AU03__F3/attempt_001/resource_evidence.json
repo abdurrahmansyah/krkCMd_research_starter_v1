@@ -1,0 +1,7 @@
+{
+  "slot_id": "DL03__RP05__AU03__F3",
+  "peak_cuda_alloc_mb": 806.35986328125,
+  "peak_cuda_reserved_mb": null,
+  "peak_vram_delta_mib": 3.0,
+  "complete_elapsed_sec": 395.01500000001397
+}

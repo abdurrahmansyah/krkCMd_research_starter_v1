@@ -378,3 +378,25 @@ Append-only log. Do not rewrite old results.
   - **Pareto Frontier C (`RAW` Primary):** Unchanged `6` winners (`ML01__RP00__AU00`, `ML02__RP00__AU00`, `ML01__RP05__AU03`, `ML01__RP05__AU01`, `HY03_SINGLE_RAW__RP00__AU04_UM01`, `ML01__RP05__AU02`).
 - Verification & Deliverables: `env_unchanged=True` (`9/9`), `prohibited_operations_count=0`; `M08AFR_review_package.zip`, `M08AFR_execution_evidence.zip`, `M08AFR_prediction_evidence_SG06.zip`, `M08AFR_prediction_evidence_FM03.zip`, `M08AFR_numerical_probe_evidence.zip` verified with `INTERNAL_SHA256_MANIFEST.csv` & `M08AFR_SHA256SUMS.txt`; `14_M08AFR_protocol_b_recovery_and_integrated_closure.ipynb` + `.html` generated; future `M08B1`/`M08B2`/Reference Track/`M08C` plans marked `PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION`.
 - Next: Stop cleanly after Run 27 (`M08A-FR`, `D-025L`) and await explicit researcher authorization before `M08B1`, `M08B2`, Reference Track, `M08C`, or `M09`.
+
+## EXP-025 — Milestone M08B1: Frozen Five-Fold Grouped Sensitivity Evaluation, Executable Reproducibility Closure and Matched Protocol B Scientific Analysis
+- Date: 2026-12-03
+- Run ID: `M08B1_20261203_163201_DESKTOP-CQB09OU`
+- Parent Runs: `M08A_20261201_232116_DESKTOP-CQB09OU`, `M08AR_20261202_105208_DESKTOP-CQB09OU`, `M08AC_20261202_114234_DESKTOP-CQB09OU`, `M08AF_20261202_141256_DESKTOP-CQB09OU`, `M08AFR_20261202_150110_DESKTOP-CQB09OU`
+- Status:
+  - Corrective Infrastructure: `COMPLETE`
+  - Scientific Numerical Coverage: `PARTIAL` (`10/12` complete 5-fold pipelines [`3,246,660` rows], `1/12` partial [`FM03__RP00__AU00` `4/5` folds, `259,488` rows], `1/12` failed [`HY03_SINGLE_RAW__RP00__AU04_UM01` `0/5` folds]; `54/60` slots `FINALIZATION_VERIFIED`, `3,506,148` total accepted new predictions)
+  - Procedure Acceptance: `COMPLETE_WITH_DOCUMENTED_LIMITATIONS`
+  - Overall Run 28: `PARTIAL_SCIENTIFIC_COVERAGE`
+- Approved Governance: `D-026A–D-026L` (`docs/DECISIONS.md`), `M08B1_D025_AUTHORIZATION_MAPPING_ERRATUM.md`, `M08B1_RUN26_FMD06_INTERPRETATION_ERRATUM.md` (`FM-D06` = `GPU_VRAM_BUDGET_EXCEEDED` `~22,678.0 MiB` vs `19,545.8 MiB` on authorized synthetic AMP-disabled diagnostic).
+- Corrective Infrastructure & Data Identity:
+  - Recovered Run 27 source read-only; implemented `m08b1_ledger.py` (12-state SQLite `m08b1_scientific_budget.sqlite`), `m08b1_gates.py` (`G01–G16` crosswalk + cryptographic `G08` token), `m08b1_fit_worker.py`, `m08b1_fm03_worker.py`, `m08b1_scoring_worker.py`, and `run_m08b1_controller.py`.
+  - Froze pre-execution source manifest (`M08B1_PREEXECUTION_SOURCE_MANIFEST.json`); `tests/test_m08b1_controller_integration.py` `PASS` (`5/5` tests).
+  - Verified `protocol_b_series_image_5fold.csv` (`19,098` obs, `36` Series+Image groups), repartitioned `51` historical eval matrices into `85` 5-fold matrices (`100%` exact row equality), and generated/verified `20` fresh training-only augmentation matrices (`namespace=80028`, `PCG64`, `611,136` expanded rows).
+- Execution & Operation Accounting:
+  - `60` attempts registered, `54` `FINALIZATION_VERIFIED`, `5` `FAILED_FITTING_OR_CONTEXT` (`HY03_SINGLE_RAW__RP00__AU04_UM01__F0..F4` due to `TypeError: load_hy03_v11_artifact() missing 1 required positional argument: 'variant_id'`), `1` `FAILED_G08` (`FM03__RP00__AU00__F0`: `A1_vs_A2` & `A1_vs_B1` `0.1241 µm > 0.10 µm`).
+  - `55` non-FM03 fits started / `50` completed; `5` FM03 primary contexts started / `10` total context constructions completed; `918` eval conditions; `3,506,148` accepted predictions; `20,053.23 s` / `57,600.0 s` cumulative cap; `0` automatic retries.
+- Matched 3-Fold vs 5-Fold Sensitivity (`10/12` Complete Pipelines):
+  - Rankings & Pareto Frontier C5 (`5` members: `ML01__RP00__AU00`, `ML02__RP00__AU00`, `ML01__RP05__AU03`, `ML01__RP05__AU01`, `ML01__RP05__AU02`) remained consistent across all comparable pipelines (`E03/E04/E05/E07/E08/E10/B02/E09` improved slightly on CLEAN by `-0.07` to `-0.40 µm`; `B11 SG06` retained `P14_impulse_002` sensitivity `175.9583 µm`).
+- Verification & Deliverables: `env_unchanged=True` (`9/9`), historical files unchanged; `25` PNG+SVG figures & `15_M08B1_five_fold_grouped_sensitivity_analysis.ipynb` (`.html` `299,479` B) executed on `krkcmd-research-newpc`; `M08B1_review_package.zip`, `M08B1_execution_evidence.zip`, `M08B1_numerical_probe_evidence.zip`, `M08B1_data_identity_evidence.zip`, `M08B1_prediction_evidence_*.zip` (5 splits), and `M08B1_rejected_evidence.zip` verified with `INTERNAL_SHA256_MANIFEST.csv`; proposed `M08B2`/LOSO, Reference Track, and `M08C` plans marked `PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION`.
+- Next: Stop cleanly (`D-026L`) and await explicit researcher review before `M08B2` (LOSO), Reference Track, `M08C`, or any corrective re-authorization.

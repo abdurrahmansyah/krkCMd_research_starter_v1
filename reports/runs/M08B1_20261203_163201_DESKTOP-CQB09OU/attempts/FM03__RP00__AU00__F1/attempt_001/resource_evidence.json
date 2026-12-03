@@ -1,0 +1,7 @@
+{
+  "slot_id": "FM03__RP00__AU00__F1",
+  "peak_cuda_alloc_mb": 12143.125,
+  "peak_cuda_reserved_mb": 18530.0,
+  "peak_vram_delta_mib": 6.0,
+  "complete_elapsed_sec": 1799.0
+}

@@ -1,0 +1,12 @@
+{
+  "attempts_registered": 60,
+  "attempts_finalized": 54,
+  "non_fm03_fits_started": 55,
+  "non_fm03_fits_completed": 50,
+  "fm03_primary_ctx_started": 5,
+  "fm03_total_ctx_completed": 10,
+  "eval_conditions_total": 918,
+  "new_predictions_total": 3506148,
+  "cumulative_elapsed_sec": 20053.231000000233,
+  "cumulative_cap_sec": 57600.0
+}

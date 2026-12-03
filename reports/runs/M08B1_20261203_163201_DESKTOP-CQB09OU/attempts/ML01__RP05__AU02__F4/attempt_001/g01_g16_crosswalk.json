@@ -1,0 +1,114 @@
+[
+  {
+    "slot_id": "ML01__RP05__AU02__F4",
+    "gate_id": "G01",
+    "description": "Researcher D-026 authorization",
+    "passed": true,
+    "evidence_ref": "D-026A-L"
+  },
+  {
+    "slot_id": "ML01__RP05__AU02__F4",
+    "gate_id": "G02",
+    "description": "Pipeline & fold identity",
+    "passed": true,
+    "evidence_ref": "ML01__RP05__AU02__F4"
+  },
+  {
+    "slot_id": "ML01__RP05__AU02__F4",
+    "gate_id": "G03",
+    "description": "Frozen config & source identity",
+    "passed": true,
+    "evidence_ref": "M08B1_PREEXECUTION_SOURCE_MANIFEST.json"
+  },
+  {
+    "slot_id": "ML01__RP05__AU02__F4",
+    "gate_id": "G04",
+    "description": "Authorized 5-fold split membership",
+    "passed": true,
+    "evidence_ref": "M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json"
+  },
+  {
+    "slot_id": "ML01__RP05__AU02__F4",
+    "gate_id": "G05",
+    "description": "Representation & augmentation identity",
+    "passed": true,
+    "evidence_ref": "M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json"
+  },
+  {
+    "slot_id": "ML01__RP05__AU02__F4",
+    "gate_id": "G06",
+    "description": "Fitting feature & target hashes",
+    "passed": true,
+    "evidence_ref": "worker_spec.json"
+  },
+  {
+    "slot_id": "ML01__RP05__AU02__F4",
+    "gate_id": "G07",
+    "description": "Fitted-state or context persistence",
+    "passed": true,
+    "evidence_ref": "a1dd18804461d36a224d4329b05732f6e05a7b778fb51bf2f4987e5101712ec3"
+  },
+  {
+    "slot_id": "ML01__RP05__AU02__F4",
+    "gate_id": "G08",
+    "description": "Independent synthetic numerical readiness",
+    "passed": true,
+    "evidence_ref": "g08_verification.json"
+  },
+  {
+    "slot_id": "ML01__RP05__AU02__F4",
+    "gate_id": "G09",
+    "description": "85-matrix repartitioned evaluation arrays",
+    "passed": true,
+    "evidence_ref": "M08B1_EVALUATION_REPARTITION_VERIFICATION.json"
+  },
+  {
+    "slot_id": "ML01__RP05__AU02__F4",
+    "gate_id": "G10",
+    "description": "Exact output keys & 17-condition coverage",
+    "passed": true,
+    "evidence_ref": "g09_g11_verification.json"
+  },
+  {
+    "slot_id": "ML01__RP05__AU02__F4",
+    "gate_id": "G11",
+    "description": "Finite raw predictions",
+    "passed": true,
+    "evidence_ref": "g09_g11_verification.json"
+  },
+  {
+    "slot_id": "ML01__RP05__AU02__F4",
+    "gate_id": "G12",
+    "description": "Correct nonnegative clipping",
+    "passed": true,
+    "evidence_ref": "scoring_summary.json"
+  },
+  {
+    "slot_id": "ML01__RP05__AU02__F4",
+    "gate_id": "G13",
+    "description": "Original MANwidth & um units",
+    "passed": true,
+    "evidence_ref": "77cbd487480355d682a8c80349788d052c9f3650f56188223c9ccd0c494ff843"
+  },
+  {
+    "slot_id": "ML01__RP05__AU02__F4",
+    "gate_id": "G14",
+    "description": "Resource & monotonic budget compliance",
+    "passed": true,
+    "evidence_ref": "293.66s<=1800.00s"
+  },
+  {
+    "slot_id": "ML01__RP05__AU02__F4",
+    "gate_id": "G15",
+    "description": "Precommit immutable verification",
+    "passed": true,
+    "evidence_ref": "gate_precommit.json"
+  },
+  {
+    "slot_id": "ML01__RP05__AU02__F4",
+    "gate_id": "G16",
+    "description": "Atomic acceptance & finalization",
+    "passed": true,
+    "evidence_ref": "complete_attempt_accounting.json"
+  }
+]

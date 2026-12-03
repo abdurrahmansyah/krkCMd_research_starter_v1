@@ -1,0 +1,9 @@
+{
+  "slot_id": "ML02__RP00__AU00__F0",
+  "pipeline_id": "ML02__RP00__AU00",
+  "fold_id": 0,
+  "precommit_elapsed_sec": 39.375,
+  "g01_g16_all_passed": true,
+  "scored_predictions_sha256": "bcffc93f747510c044e92880e90af37e6b6db13368a7f0502d96d761dc2ff7de",
+  "n_scored_rows": 65178
+}

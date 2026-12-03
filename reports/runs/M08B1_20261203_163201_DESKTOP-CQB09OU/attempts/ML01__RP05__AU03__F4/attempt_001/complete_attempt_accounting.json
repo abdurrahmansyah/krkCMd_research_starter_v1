@@ -1,0 +1,9 @@
+{
+  "slot_id": "ML01__RP05__AU03__F4",
+  "precommit_elapsed_sec": 287.0,
+  "complete_elapsed_sec": 287.01600000000326,
+  "precommit_sha256": "52f47549b67ec5fe69c23c756e5ca11321af5e1aff3085ad937be4296fbd8274",
+  "transaction_sha256": "1f36750163ecfb64ec7456734ec7ee4bf4a1bc837b5da6336d6b5ea29acf3a69",
+  "postcommit_sha256": "97731fbde16fa8aa807a9c26c0b4393a57a94af30c0cccb1ab69492f10435bac",
+  "publication_sha256": "7e485b7887912176f2b32bd5b75c4036d1969ddea50ff3e9a209d8c3a41ecace"
+}

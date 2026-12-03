@@ -1,0 +1,9 @@
+{
+  "complete_pipelines": 10,
+  "authorized_pipelines": 12,
+  "partial_pipelines": 2,
+  "total_verified_prediction_rows": 3246660,
+  "all_keys_unique": true,
+  "all_manwidth_exact": true,
+  "all_nonneg_clip_exact": true
+}

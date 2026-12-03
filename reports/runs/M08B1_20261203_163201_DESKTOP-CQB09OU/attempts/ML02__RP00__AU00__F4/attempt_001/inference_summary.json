@@ -1,0 +1,7 @@
+{
+  "slot_id": "ML02__RP00__AU00__F4",
+  "n_conditions": 17,
+  "n_rows": 65178,
+  "inference_wall_sec": 1.6570000000065193,
+  "staged_predictions_sha256": "3e23fd54664ff2f620867fa83ca903f14c2b349d89d716f017a850c8d4647190"
+}

@@ -1,0 +1,9 @@
+{
+  "slot_id": "FM03__RP00__AU00__F3",
+  "n_conditions": 17,
+  "n_rows": 64362,
+  "inference_wall_sec": 1516.030999999959,
+  "peak_cuda_alloc_mb": 12126.8583984375,
+  "peak_cuda_reserved_mb": 18514.0,
+  "staged_predictions_sha256": "d2b2f62f7673bc3d23e3a88fbf32272700b1d09d3b3d70aa52c58efd42018b1c"
+}

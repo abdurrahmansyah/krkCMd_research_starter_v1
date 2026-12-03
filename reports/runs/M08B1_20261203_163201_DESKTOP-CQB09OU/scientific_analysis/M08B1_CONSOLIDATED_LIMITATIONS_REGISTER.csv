@@ -1,0 +1,6 @@
+limitation_id,description
+M08B1-L01,"Grouped internal 5-fold sensitivity on the same 19,098 observations; not external validation."
+M08B1-L02,"3-fold vs 5-fold differences reflect combined split membership, fitting size, fresh AU01-AU04 draws, and neural optimizer exposure."
+M08B1-L03,"Synthetic corruption profiles are stress tests, not proven field imaging invariance."
+M08B1-L04,"E08, E09, and E06 lack new 5-fold clean-trained raw anchors in the 12-pipeline roster."
+M08B1-L05,FM03 pretraining overlap with public crack benchmarks remains UNKNOWN.

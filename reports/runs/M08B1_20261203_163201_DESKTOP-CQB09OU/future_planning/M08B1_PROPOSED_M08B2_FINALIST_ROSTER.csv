@@ -1,0 +1,11 @@
+pipeline_id,role_id,raw_clean_mae_um,raw_mean_corrupted_mae_um,in_pareto_c5,proposed_for_m08b2_loso,status,rationale
+ML01__RP00__AU00,E01/B01,14.834581656146682,39.13094068444223,True,True,PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION,Pareto C5 / paradigm diversity / robustness representative
+ML02__RP00__AU00,B02,14.86399571660581,38.647585726672425,True,True,PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION,Pareto C5 / paradigm diversity / robustness representative
+ML01__RP05__AU03,E03,15.106533322474665,37.79854285419617,True,True,PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION,Pareto C5 / paradigm diversity / robustness representative
+DL03__RP05__AU03,E09,15.799199886667896,38.80522629917415,False,True,PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION,Pareto C5 / paradigm diversity / robustness representative
+ML01__RP05__AU01,E04,17.887047567319193,26.45150110217518,True,True,PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION,Pareto C5 / paradigm diversity / robustness representative
+ML01__RP05__AU02,E05,19.14681868092276,23.90120165444131,True,True,PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION,Pareto C5 / paradigm diversity / robustness representative
+ML01__RP05__AU04,E07,20.333741126890786,23.915002261999557,False,True,PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION,Pareto C5 / paradigm diversity / robustness representative
+ML05__RP05__AU04,E08,20.47896241770621,23.952789576316967,False,False,PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION,Dominated or redundant Extra Trees variant
+SG06__RP00__AU00,B11,23.909508021595105,55.38379053237221,False,True,PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION,Pareto C5 / paradigm diversity / robustness representative
+ML01__RP02__AU04,E10,25.16659209104441,26.387427850372703,False,True,PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION,Pareto C5 / paradigm diversity / robustness representative

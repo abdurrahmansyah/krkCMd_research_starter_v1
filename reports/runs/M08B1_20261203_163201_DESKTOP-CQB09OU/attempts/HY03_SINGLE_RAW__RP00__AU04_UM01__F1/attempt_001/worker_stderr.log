@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "C:\PROJECT\krkCMd_research_starter_v1\scripts\m08b1_fit_worker.py", line 292, in <module>
+    main()
+  File "C:\PROJECT\krkCMd_research_starter_v1\scripts\m08b1_fit_worker.py", line 184, in main
+    model_rel, std_rel, _meta_rel = load_hy03_v11_artifact(artifact_path, device=device)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: load_hy03_v11_artifact() missing 1 required positional argument: 'variant_id'

@@ -1,0 +1,865 @@
+slot_id,gate_id,description,passed,evidence_ref
+ML01__RP00__AU00__F0,G01,Researcher D-026 authorization,True,D-026A-L
+ML01__RP00__AU00__F0,G02,Pipeline & fold identity,True,ML01__RP00__AU00__F0
+ML01__RP00__AU00__F0,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP00__AU00__F0,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML01__RP00__AU00__F0,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML01__RP00__AU00__F0,G06,Fitting feature & target hashes,True,worker_spec.json
+ML01__RP00__AU00__F0,G07,Fitted-state or context persistence,True,23d8ae2671419e6daaf7e6296c97523e90ae9e9a5c30d73bffbea2e7547c0359
+ML01__RP00__AU00__F0,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML01__RP00__AU00__F0,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML01__RP00__AU00__F0,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML01__RP00__AU00__F0,G11,Finite raw predictions,True,g09_g11_verification.json
+ML01__RP00__AU00__F0,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML01__RP00__AU00__F0,G13,Original MANwidth & um units,True,403b346ee336fc8ad32374c0e1661bd8444f38b2fd346363ec4f8e82f6922ecc
+ML01__RP00__AU00__F0,G14,Resource & monotonic budget compliance,True,39.31s<=1800.00s
+ML01__RP00__AU00__F0,G15,Precommit immutable verification,True,gate_precommit.json
+ML01__RP00__AU00__F0,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML01__RP00__AU00__F1,G01,Researcher D-026 authorization,True,D-026A-L
+ML01__RP00__AU00__F1,G02,Pipeline & fold identity,True,ML01__RP00__AU00__F1
+ML01__RP00__AU00__F1,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP00__AU00__F1,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML01__RP00__AU00__F1,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML01__RP00__AU00__F1,G06,Fitting feature & target hashes,True,worker_spec.json
+ML01__RP00__AU00__F1,G07,Fitted-state or context persistence,True,233476d781dc61d50f5ca9f64c27cc2d4ba215f845b31c90045b6579de6fed40
+ML01__RP00__AU00__F1,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML01__RP00__AU00__F1,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML01__RP00__AU00__F1,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML01__RP00__AU00__F1,G11,Finite raw predictions,True,g09_g11_verification.json
+ML01__RP00__AU00__F1,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML01__RP00__AU00__F1,G13,Original MANwidth & um units,True,d231d9acce9d05b4be8126ea1f85fc4c38f9818e2f3d1731c1d942769965fbc2
+ML01__RP00__AU00__F1,G14,Resource & monotonic budget compliance,True,40.00s<=1800.00s
+ML01__RP00__AU00__F1,G15,Precommit immutable verification,True,gate_precommit.json
+ML01__RP00__AU00__F1,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML01__RP00__AU00__F2,G01,Researcher D-026 authorization,True,D-026A-L
+ML01__RP00__AU00__F2,G02,Pipeline & fold identity,True,ML01__RP00__AU00__F2
+ML01__RP00__AU00__F2,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP00__AU00__F2,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML01__RP00__AU00__F2,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML01__RP00__AU00__F2,G06,Fitting feature & target hashes,True,worker_spec.json
+ML01__RP00__AU00__F2,G07,Fitted-state or context persistence,True,c2a74a664d38dac0dddf42caef26c12a04f92dbd78e0120a4ae6ab0936322885
+ML01__RP00__AU00__F2,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML01__RP00__AU00__F2,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML01__RP00__AU00__F2,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML01__RP00__AU00__F2,G11,Finite raw predictions,True,g09_g11_verification.json
+ML01__RP00__AU00__F2,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML01__RP00__AU00__F2,G13,Original MANwidth & um units,True,c89b455e2488ed7dc888f0ca41ff0c5284968be09a4d51240248918074ccdbe7
+ML01__RP00__AU00__F2,G14,Resource & monotonic budget compliance,True,38.84s<=1800.00s
+ML01__RP00__AU00__F2,G15,Precommit immutable verification,True,gate_precommit.json
+ML01__RP00__AU00__F2,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML01__RP00__AU00__F3,G01,Researcher D-026 authorization,True,D-026A-L
+ML01__RP00__AU00__F3,G02,Pipeline & fold identity,True,ML01__RP00__AU00__F3
+ML01__RP00__AU00__F3,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP00__AU00__F3,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML01__RP00__AU00__F3,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML01__RP00__AU00__F3,G06,Fitting feature & target hashes,True,worker_spec.json
+ML01__RP00__AU00__F3,G07,Fitted-state or context persistence,True,3f7a9d11b354f92283be7e2076e61251f78a1de5fae85b45c198790bc491281d
+ML01__RP00__AU00__F3,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML01__RP00__AU00__F3,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML01__RP00__AU00__F3,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML01__RP00__AU00__F3,G11,Finite raw predictions,True,g09_g11_verification.json
+ML01__RP00__AU00__F3,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML01__RP00__AU00__F3,G13,Original MANwidth & um units,True,c0f71b0ba80baf5b55a5b5eb01bbd7ccdb82e1441d436e6a66d3e09fc0902a84
+ML01__RP00__AU00__F3,G14,Resource & monotonic budget compliance,True,39.86s<=1800.00s
+ML01__RP00__AU00__F3,G15,Precommit immutable verification,True,gate_precommit.json
+ML01__RP00__AU00__F3,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML01__RP00__AU00__F4,G01,Researcher D-026 authorization,True,D-026A-L
+ML01__RP00__AU00__F4,G02,Pipeline & fold identity,True,ML01__RP00__AU00__F4
+ML01__RP00__AU00__F4,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP00__AU00__F4,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML01__RP00__AU00__F4,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML01__RP00__AU00__F4,G06,Fitting feature & target hashes,True,worker_spec.json
+ML01__RP00__AU00__F4,G07,Fitted-state or context persistence,True,b1c5a0db28a8300242a031848fd7e3a7fac1861b7a9f66a2ad700c736a79f027
+ML01__RP00__AU00__F4,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML01__RP00__AU00__F4,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML01__RP00__AU00__F4,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML01__RP00__AU00__F4,G11,Finite raw predictions,True,g09_g11_verification.json
+ML01__RP00__AU00__F4,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML01__RP00__AU00__F4,G13,Original MANwidth & um units,True,9b5fb2d490028ba78e66b2fe73b7c58174aa5bf1001773583bdefa054adc72e2
+ML01__RP00__AU00__F4,G14,Resource & monotonic budget compliance,True,37.89s<=1800.00s
+ML01__RP00__AU00__F4,G15,Precommit immutable verification,True,gate_precommit.json
+ML01__RP00__AU00__F4,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML02__RP00__AU00__F0,G01,Researcher D-026 authorization,True,D-026A-L
+ML02__RP00__AU00__F0,G02,Pipeline & fold identity,True,ML02__RP00__AU00__F0
+ML02__RP00__AU00__F0,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML02__RP00__AU00__F0,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML02__RP00__AU00__F0,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML02__RP00__AU00__F0,G06,Fitting feature & target hashes,True,worker_spec.json
+ML02__RP00__AU00__F0,G07,Fitted-state or context persistence,True,aaac4f9529390e45784886fb2a36f9ec373ed4859fe4dde8e8c282a10ce8bfc2
+ML02__RP00__AU00__F0,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML02__RP00__AU00__F0,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML02__RP00__AU00__F0,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML02__RP00__AU00__F0,G11,Finite raw predictions,True,g09_g11_verification.json
+ML02__RP00__AU00__F0,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML02__RP00__AU00__F0,G13,Original MANwidth & um units,True,bcffc93f747510c044e92880e90af37e6b6db13368a7f0502d96d761dc2ff7de
+ML02__RP00__AU00__F0,G14,Resource & monotonic budget compliance,True,39.38s<=1800.00s
+ML02__RP00__AU00__F0,G15,Precommit immutable verification,True,gate_precommit.json
+ML02__RP00__AU00__F0,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML02__RP00__AU00__F1,G01,Researcher D-026 authorization,True,D-026A-L
+ML02__RP00__AU00__F1,G02,Pipeline & fold identity,True,ML02__RP00__AU00__F1
+ML02__RP00__AU00__F1,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML02__RP00__AU00__F1,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML02__RP00__AU00__F1,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML02__RP00__AU00__F1,G06,Fitting feature & target hashes,True,worker_spec.json
+ML02__RP00__AU00__F1,G07,Fitted-state or context persistence,True,ad754962e3a4a51fdb86885639cab03754f4de6b100d717fd913fca649b8e2ce
+ML02__RP00__AU00__F1,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML02__RP00__AU00__F1,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML02__RP00__AU00__F1,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML02__RP00__AU00__F1,G11,Finite raw predictions,True,g09_g11_verification.json
+ML02__RP00__AU00__F1,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML02__RP00__AU00__F1,G13,Original MANwidth & um units,True,7856354f7d4e9d8a6e160d5bbea6ed0fef8c7c4acc845058c8eb2457fcd72b12
+ML02__RP00__AU00__F1,G14,Resource & monotonic budget compliance,True,38.73s<=1800.00s
+ML02__RP00__AU00__F1,G15,Precommit immutable verification,True,gate_precommit.json
+ML02__RP00__AU00__F1,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML02__RP00__AU00__F2,G01,Researcher D-026 authorization,True,D-026A-L
+ML02__RP00__AU00__F2,G02,Pipeline & fold identity,True,ML02__RP00__AU00__F2
+ML02__RP00__AU00__F2,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML02__RP00__AU00__F2,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML02__RP00__AU00__F2,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML02__RP00__AU00__F2,G06,Fitting feature & target hashes,True,worker_spec.json
+ML02__RP00__AU00__F2,G07,Fitted-state or context persistence,True,2748c546d1fa3427fa9267d3c9a4c24a096ddd73e0c6a267434bbf0946fd20d6
+ML02__RP00__AU00__F2,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML02__RP00__AU00__F2,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML02__RP00__AU00__F2,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML02__RP00__AU00__F2,G11,Finite raw predictions,True,g09_g11_verification.json
+ML02__RP00__AU00__F2,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML02__RP00__AU00__F2,G13,Original MANwidth & um units,True,d9c404a699553630cd9498bb2d5d47647290bcc60dd74ec5977a7ab3d129abc3
+ML02__RP00__AU00__F2,G14,Resource & monotonic budget compliance,True,38.20s<=1800.00s
+ML02__RP00__AU00__F2,G15,Precommit immutable verification,True,gate_precommit.json
+ML02__RP00__AU00__F2,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML02__RP00__AU00__F3,G01,Researcher D-026 authorization,True,D-026A-L
+ML02__RP00__AU00__F3,G02,Pipeline & fold identity,True,ML02__RP00__AU00__F3
+ML02__RP00__AU00__F3,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML02__RP00__AU00__F3,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML02__RP00__AU00__F3,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML02__RP00__AU00__F3,G06,Fitting feature & target hashes,True,worker_spec.json
+ML02__RP00__AU00__F3,G07,Fitted-state or context persistence,True,c41c3ad14e9e0c87888cdabb1cef9df0f8ace7fa00a074f20ecb27cc284338f9
+ML02__RP00__AU00__F3,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML02__RP00__AU00__F3,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML02__RP00__AU00__F3,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML02__RP00__AU00__F3,G11,Finite raw predictions,True,g09_g11_verification.json
+ML02__RP00__AU00__F3,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML02__RP00__AU00__F3,G13,Original MANwidth & um units,True,27974cfbbc9b23fc9d6a1ffbae3b5d51c93894a4818bb6febaf2bba6f0c1cb98
+ML02__RP00__AU00__F3,G14,Resource & monotonic budget compliance,True,37.11s<=1800.00s
+ML02__RP00__AU00__F3,G15,Precommit immutable verification,True,gate_precommit.json
+ML02__RP00__AU00__F3,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML02__RP00__AU00__F4,G01,Researcher D-026 authorization,True,D-026A-L
+ML02__RP00__AU00__F4,G02,Pipeline & fold identity,True,ML02__RP00__AU00__F4
+ML02__RP00__AU00__F4,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML02__RP00__AU00__F4,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML02__RP00__AU00__F4,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML02__RP00__AU00__F4,G06,Fitting feature & target hashes,True,worker_spec.json
+ML02__RP00__AU00__F4,G07,Fitted-state or context persistence,True,d37eacccbf1038c62ff5b5174c7dc0db2ba45d313b834652afc422a70d867393
+ML02__RP00__AU00__F4,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML02__RP00__AU00__F4,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML02__RP00__AU00__F4,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML02__RP00__AU00__F4,G11,Finite raw predictions,True,g09_g11_verification.json
+ML02__RP00__AU00__F4,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML02__RP00__AU00__F4,G13,Original MANwidth & um units,True,2008d66cd11df3449963d5e921974c13ccab6ee01fd2e308bbae1fa4a811fda3
+ML02__RP00__AU00__F4,G14,Resource & monotonic budget compliance,True,35.06s<=1800.00s
+ML02__RP00__AU00__F4,G15,Precommit immutable verification,True,gate_precommit.json
+ML02__RP00__AU00__F4,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML01__RP05__AU03__F0,G01,Researcher D-026 authorization,True,D-026A-L
+ML01__RP05__AU03__F0,G02,Pipeline & fold identity,True,ML01__RP05__AU03__F0
+ML01__RP05__AU03__F0,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP05__AU03__F0,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML01__RP05__AU03__F0,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML01__RP05__AU03__F0,G06,Fitting feature & target hashes,True,worker_spec.json
+ML01__RP05__AU03__F0,G07,Fitted-state or context persistence,True,8e849318042366125a2991fbbcf8e381c198d66924c6c1eb87e7b0af55f26cc1
+ML01__RP05__AU03__F0,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML01__RP05__AU03__F0,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML01__RP05__AU03__F0,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML01__RP05__AU03__F0,G11,Finite raw predictions,True,g09_g11_verification.json
+ML01__RP05__AU03__F0,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML01__RP05__AU03__F0,G13,Original MANwidth & um units,True,09ce5f661f77466ca88318d53b2f3d87254e6a8ca8b97184223799272fb97394
+ML01__RP05__AU03__F0,G14,Resource & monotonic budget compliance,True,328.61s<=1800.00s
+ML01__RP05__AU03__F0,G15,Precommit immutable verification,True,gate_precommit.json
+ML01__RP05__AU03__F0,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML01__RP05__AU03__F1,G01,Researcher D-026 authorization,True,D-026A-L
+ML01__RP05__AU03__F1,G02,Pipeline & fold identity,True,ML01__RP05__AU03__F1
+ML01__RP05__AU03__F1,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP05__AU03__F1,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML01__RP05__AU03__F1,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML01__RP05__AU03__F1,G06,Fitting feature & target hashes,True,worker_spec.json
+ML01__RP05__AU03__F1,G07,Fitted-state or context persistence,True,8bb0b08a963e98e0f3f291ec26dbbd0f73741fc8e5464d9961daee90d29af28d
+ML01__RP05__AU03__F1,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML01__RP05__AU03__F1,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML01__RP05__AU03__F1,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML01__RP05__AU03__F1,G11,Finite raw predictions,True,g09_g11_verification.json
+ML01__RP05__AU03__F1,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML01__RP05__AU03__F1,G13,Original MANwidth & um units,True,001e79c46b7e4e0a9e06f50bb8b7923af8476486229bdba1cda0214cc6ee7d35
+ML01__RP05__AU03__F1,G14,Resource & monotonic budget compliance,True,314.36s<=1800.00s
+ML01__RP05__AU03__F1,G15,Precommit immutable verification,True,gate_precommit.json
+ML01__RP05__AU03__F1,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML01__RP05__AU03__F2,G01,Researcher D-026 authorization,True,D-026A-L
+ML01__RP05__AU03__F2,G02,Pipeline & fold identity,True,ML01__RP05__AU03__F2
+ML01__RP05__AU03__F2,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP05__AU03__F2,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML01__RP05__AU03__F2,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML01__RP05__AU03__F2,G06,Fitting feature & target hashes,True,worker_spec.json
+ML01__RP05__AU03__F2,G07,Fitted-state or context persistence,True,fed6689b657eda7d361ad2723f849187b3b178c3cf002db9f1526a58ee8e0216
+ML01__RP05__AU03__F2,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML01__RP05__AU03__F2,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML01__RP05__AU03__F2,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML01__RP05__AU03__F2,G11,Finite raw predictions,True,g09_g11_verification.json
+ML01__RP05__AU03__F2,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML01__RP05__AU03__F2,G13,Original MANwidth & um units,True,6ccd1c0e3b444a0618c8ccdb76eedebc7b9dbee0db520c21d83866ffa8e92d9d
+ML01__RP05__AU03__F2,G14,Resource & monotonic budget compliance,True,303.27s<=1800.00s
+ML01__RP05__AU03__F2,G15,Precommit immutable verification,True,gate_precommit.json
+ML01__RP05__AU03__F2,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML01__RP05__AU03__F3,G01,Researcher D-026 authorization,True,D-026A-L
+ML01__RP05__AU03__F3,G02,Pipeline & fold identity,True,ML01__RP05__AU03__F3
+ML01__RP05__AU03__F3,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP05__AU03__F3,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML01__RP05__AU03__F3,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML01__RP05__AU03__F3,G06,Fitting feature & target hashes,True,worker_spec.json
+ML01__RP05__AU03__F3,G07,Fitted-state or context persistence,True,f20853eb487ae47c0870c0b5460827016d7ee7dd09a603a5c56375e7e9458b2e
+ML01__RP05__AU03__F3,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML01__RP05__AU03__F3,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML01__RP05__AU03__F3,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML01__RP05__AU03__F3,G11,Finite raw predictions,True,g09_g11_verification.json
+ML01__RP05__AU03__F3,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML01__RP05__AU03__F3,G13,Original MANwidth & um units,True,cc446352f49b6521cc76659bc18e05c89f130bd997f6348057a2c487108339e8
+ML01__RP05__AU03__F3,G14,Resource & monotonic budget compliance,True,305.28s<=1800.00s
+ML01__RP05__AU03__F3,G15,Precommit immutable verification,True,gate_precommit.json
+ML01__RP05__AU03__F3,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML01__RP05__AU03__F4,G01,Researcher D-026 authorization,True,D-026A-L
+ML01__RP05__AU03__F4,G02,Pipeline & fold identity,True,ML01__RP05__AU03__F4
+ML01__RP05__AU03__F4,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP05__AU03__F4,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML01__RP05__AU03__F4,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML01__RP05__AU03__F4,G06,Fitting feature & target hashes,True,worker_spec.json
+ML01__RP05__AU03__F4,G07,Fitted-state or context persistence,True,b3890eb61f32f9ea18852021a4e5a86f643f42c8573d91d1c5d4647ef00dedc2
+ML01__RP05__AU03__F4,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML01__RP05__AU03__F4,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML01__RP05__AU03__F4,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML01__RP05__AU03__F4,G11,Finite raw predictions,True,g09_g11_verification.json
+ML01__RP05__AU03__F4,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML01__RP05__AU03__F4,G13,Original MANwidth & um units,True,4d7f9d4c5c404b859837893dec63cf0eeb9cef6fa54608e2e67b32bb4ea5c0ec
+ML01__RP05__AU03__F4,G14,Resource & monotonic budget compliance,True,286.98s<=1800.00s
+ML01__RP05__AU03__F4,G15,Precommit immutable verification,True,gate_precommit.json
+ML01__RP05__AU03__F4,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML01__RP05__AU01__F0,G01,Researcher D-026 authorization,True,D-026A-L
+ML01__RP05__AU01__F0,G02,Pipeline & fold identity,True,ML01__RP05__AU01__F0
+ML01__RP05__AU01__F0,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP05__AU01__F0,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML01__RP05__AU01__F0,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML01__RP05__AU01__F0,G06,Fitting feature & target hashes,True,worker_spec.json
+ML01__RP05__AU01__F0,G07,Fitted-state or context persistence,True,acc55f6fb7f7f10f1fc1c03de9aa987f5f927978b6a2e0eab2ae25613d74e467
+ML01__RP05__AU01__F0,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML01__RP05__AU01__F0,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML01__RP05__AU01__F0,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML01__RP05__AU01__F0,G11,Finite raw predictions,True,g09_g11_verification.json
+ML01__RP05__AU01__F0,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML01__RP05__AU01__F0,G13,Original MANwidth & um units,True,8b9e3ee82107431e0a7d8b2ad49b99f1ab31d1daee9e499c38c6ea659ae015fe
+ML01__RP05__AU01__F0,G14,Resource & monotonic budget compliance,True,308.81s<=1800.00s
+ML01__RP05__AU01__F0,G15,Precommit immutable verification,True,gate_precommit.json
+ML01__RP05__AU01__F0,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML01__RP05__AU01__F1,G01,Researcher D-026 authorization,True,D-026A-L
+ML01__RP05__AU01__F1,G02,Pipeline & fold identity,True,ML01__RP05__AU01__F1
+ML01__RP05__AU01__F1,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP05__AU01__F1,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML01__RP05__AU01__F1,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML01__RP05__AU01__F1,G06,Fitting feature & target hashes,True,worker_spec.json
+ML01__RP05__AU01__F1,G07,Fitted-state or context persistence,True,1eb10a970428475de080b7c5b5ee3e87fcf6da115a48ff9f2b24aee6fa71b3b3
+ML01__RP05__AU01__F1,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML01__RP05__AU01__F1,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML01__RP05__AU01__F1,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML01__RP05__AU01__F1,G11,Finite raw predictions,True,g09_g11_verification.json
+ML01__RP05__AU01__F1,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML01__RP05__AU01__F1,G13,Original MANwidth & um units,True,27eeb0870c7d80e792ec2d2534ec0d0d4e0e7d92b3a3a95238f5064bf8d48651
+ML01__RP05__AU01__F1,G14,Resource & monotonic budget compliance,True,309.50s<=1800.00s
+ML01__RP05__AU01__F1,G15,Precommit immutable verification,True,gate_precommit.json
+ML01__RP05__AU01__F1,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML01__RP05__AU01__F2,G01,Researcher D-026 authorization,True,D-026A-L
+ML01__RP05__AU01__F2,G02,Pipeline & fold identity,True,ML01__RP05__AU01__F2
+ML01__RP05__AU01__F2,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP05__AU01__F2,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML01__RP05__AU01__F2,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML01__RP05__AU01__F2,G06,Fitting feature & target hashes,True,worker_spec.json
+ML01__RP05__AU01__F2,G07,Fitted-state or context persistence,True,cf1b592b320d993d00dbe44f07a55c2f9202a985a6ccbb98785167534898948a
+ML01__RP05__AU01__F2,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML01__RP05__AU01__F2,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML01__RP05__AU01__F2,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML01__RP05__AU01__F2,G11,Finite raw predictions,True,g09_g11_verification.json
+ML01__RP05__AU01__F2,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML01__RP05__AU01__F2,G13,Original MANwidth & um units,True,e52486e5fb4cdce9a27dc99fd7225b44e7fd77e678be08caf6b6e2775706dc45
+ML01__RP05__AU01__F2,G14,Resource & monotonic budget compliance,True,300.34s<=1800.00s
+ML01__RP05__AU01__F2,G15,Precommit immutable verification,True,gate_precommit.json
+ML01__RP05__AU01__F2,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML01__RP05__AU01__F3,G01,Researcher D-026 authorization,True,D-026A-L
+ML01__RP05__AU01__F3,G02,Pipeline & fold identity,True,ML01__RP05__AU01__F3
+ML01__RP05__AU01__F3,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP05__AU01__F3,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML01__RP05__AU01__F3,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML01__RP05__AU01__F3,G06,Fitting feature & target hashes,True,worker_spec.json
+ML01__RP05__AU01__F3,G07,Fitted-state or context persistence,True,fadfb1911d997a58fa591e1eb331db4029ba98febbe822779b60e6506def0c1d
+ML01__RP05__AU01__F3,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML01__RP05__AU01__F3,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML01__RP05__AU01__F3,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML01__RP05__AU01__F3,G11,Finite raw predictions,True,g09_g11_verification.json
+ML01__RP05__AU01__F3,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML01__RP05__AU01__F3,G13,Original MANwidth & um units,True,97a35ee0abca652f7e92e27f248cb4ef5319773a56f970baea89560c99696667
+ML01__RP05__AU01__F3,G14,Resource & monotonic budget compliance,True,295.42s<=1800.00s
+ML01__RP05__AU01__F3,G15,Precommit immutable verification,True,gate_precommit.json
+ML01__RP05__AU01__F3,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML01__RP05__AU01__F4,G01,Researcher D-026 authorization,True,D-026A-L
+ML01__RP05__AU01__F4,G02,Pipeline & fold identity,True,ML01__RP05__AU01__F4
+ML01__RP05__AU01__F4,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP05__AU01__F4,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML01__RP05__AU01__F4,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML01__RP05__AU01__F4,G06,Fitting feature & target hashes,True,worker_spec.json
+ML01__RP05__AU01__F4,G07,Fitted-state or context persistence,True,224254ad189c5c14394fb1fb3ead0978badb1eaf76d4186218bed3e38f94999b
+ML01__RP05__AU01__F4,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML01__RP05__AU01__F4,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML01__RP05__AU01__F4,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML01__RP05__AU01__F4,G11,Finite raw predictions,True,g09_g11_verification.json
+ML01__RP05__AU01__F4,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML01__RP05__AU01__F4,G13,Original MANwidth & um units,True,7da503e077f28d1725ff1c72ca892b0f7059f3a1178716eb9eb0f246577a3f4c
+ML01__RP05__AU01__F4,G14,Resource & monotonic budget compliance,True,278.66s<=1800.00s
+ML01__RP05__AU01__F4,G15,Precommit immutable verification,True,gate_precommit.json
+ML01__RP05__AU01__F4,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML01__RP05__AU02__F0,G01,Researcher D-026 authorization,True,D-026A-L
+ML01__RP05__AU02__F0,G02,Pipeline & fold identity,True,ML01__RP05__AU02__F0
+ML01__RP05__AU02__F0,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP05__AU02__F0,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML01__RP05__AU02__F0,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML01__RP05__AU02__F0,G06,Fitting feature & target hashes,True,worker_spec.json
+ML01__RP05__AU02__F0,G07,Fitted-state or context persistence,True,f764f9d56bb3b0e7cadbbbbcb55b2471b4630533c2a569e818694e692cab2d83
+ML01__RP05__AU02__F0,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML01__RP05__AU02__F0,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML01__RP05__AU02__F0,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML01__RP05__AU02__F0,G11,Finite raw predictions,True,g09_g11_verification.json
+ML01__RP05__AU02__F0,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML01__RP05__AU02__F0,G13,Original MANwidth & um units,True,9a4a19b680b58171cdaeb6e0991e761af631a86694727d89fe18d358660b4db9
+ML01__RP05__AU02__F0,G14,Resource & monotonic budget compliance,True,299.39s<=1800.00s
+ML01__RP05__AU02__F0,G15,Precommit immutable verification,True,gate_precommit.json
+ML01__RP05__AU02__F0,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML01__RP05__AU02__F1,G01,Researcher D-026 authorization,True,D-026A-L
+ML01__RP05__AU02__F1,G02,Pipeline & fold identity,True,ML01__RP05__AU02__F1
+ML01__RP05__AU02__F1,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP05__AU02__F1,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML01__RP05__AU02__F1,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML01__RP05__AU02__F1,G06,Fitting feature & target hashes,True,worker_spec.json
+ML01__RP05__AU02__F1,G07,Fitted-state or context persistence,True,a253a911deebf5c66039826f3f3728ad5e10860ed81d8a3e3b9457956526e640
+ML01__RP05__AU02__F1,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML01__RP05__AU02__F1,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML01__RP05__AU02__F1,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML01__RP05__AU02__F1,G11,Finite raw predictions,True,g09_g11_verification.json
+ML01__RP05__AU02__F1,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML01__RP05__AU02__F1,G13,Original MANwidth & um units,True,23a70ae9666bb9b1223e05ac90dbf3b5bfc7b7bd82f431bcf8d0642c590b898c
+ML01__RP05__AU02__F1,G14,Resource & monotonic budget compliance,True,307.59s<=1800.00s
+ML01__RP05__AU02__F1,G15,Precommit immutable verification,True,gate_precommit.json
+ML01__RP05__AU02__F1,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML01__RP05__AU02__F2,G01,Researcher D-026 authorization,True,D-026A-L
+ML01__RP05__AU02__F2,G02,Pipeline & fold identity,True,ML01__RP05__AU02__F2
+ML01__RP05__AU02__F2,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP05__AU02__F2,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML01__RP05__AU02__F2,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML01__RP05__AU02__F2,G06,Fitting feature & target hashes,True,worker_spec.json
+ML01__RP05__AU02__F2,G07,Fitted-state or context persistence,True,8ce4a69473357355bd6d416b2c13a996a71db16b09a3dadcbe2f3f6518fc65dd
+ML01__RP05__AU02__F2,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML01__RP05__AU02__F2,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML01__RP05__AU02__F2,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML01__RP05__AU02__F2,G11,Finite raw predictions,True,g09_g11_verification.json
+ML01__RP05__AU02__F2,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML01__RP05__AU02__F2,G13,Original MANwidth & um units,True,4eae90783373932debb619a229e80f044f61970743d676a83ee6fdafb4ff441d
+ML01__RP05__AU02__F2,G14,Resource & monotonic budget compliance,True,302.14s<=1800.00s
+ML01__RP05__AU02__F2,G15,Precommit immutable verification,True,gate_precommit.json
+ML01__RP05__AU02__F2,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML01__RP05__AU02__F3,G01,Researcher D-026 authorization,True,D-026A-L
+ML01__RP05__AU02__F3,G02,Pipeline & fold identity,True,ML01__RP05__AU02__F3
+ML01__RP05__AU02__F3,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP05__AU02__F3,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML01__RP05__AU02__F3,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML01__RP05__AU02__F3,G06,Fitting feature & target hashes,True,worker_spec.json
+ML01__RP05__AU02__F3,G07,Fitted-state or context persistence,True,6e8d35bc815387d679f2fd8936b2eff0d8c2e159bb1d1d591e4d162b997acdba
+ML01__RP05__AU02__F3,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML01__RP05__AU02__F3,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML01__RP05__AU02__F3,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML01__RP05__AU02__F3,G11,Finite raw predictions,True,g09_g11_verification.json
+ML01__RP05__AU02__F3,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML01__RP05__AU02__F3,G13,Original MANwidth & um units,True,1ffc254dead155fb15be191a039d7bc07fe3e62b6708cbe6a2d3f83a3e3665e9
+ML01__RP05__AU02__F3,G14,Resource & monotonic budget compliance,True,303.44s<=1800.00s
+ML01__RP05__AU02__F3,G15,Precommit immutable verification,True,gate_precommit.json
+ML01__RP05__AU02__F3,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML01__RP05__AU02__F4,G01,Researcher D-026 authorization,True,D-026A-L
+ML01__RP05__AU02__F4,G02,Pipeline & fold identity,True,ML01__RP05__AU02__F4
+ML01__RP05__AU02__F4,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP05__AU02__F4,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML01__RP05__AU02__F4,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML01__RP05__AU02__F4,G06,Fitting feature & target hashes,True,worker_spec.json
+ML01__RP05__AU02__F4,G07,Fitted-state or context persistence,True,a1dd18804461d36a224d4329b05732f6e05a7b778fb51bf2f4987e5101712ec3
+ML01__RP05__AU02__F4,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML01__RP05__AU02__F4,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML01__RP05__AU02__F4,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML01__RP05__AU02__F4,G11,Finite raw predictions,True,g09_g11_verification.json
+ML01__RP05__AU02__F4,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML01__RP05__AU02__F4,G13,Original MANwidth & um units,True,77cbd487480355d682a8c80349788d052c9f3650f56188223c9ccd0c494ff843
+ML01__RP05__AU02__F4,G14,Resource & monotonic budget compliance,True,293.66s<=1800.00s
+ML01__RP05__AU02__F4,G15,Precommit immutable verification,True,gate_precommit.json
+ML01__RP05__AU02__F4,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML01__RP05__AU04__F0,G01,Researcher D-026 authorization,True,D-026A-L
+ML01__RP05__AU04__F0,G02,Pipeline & fold identity,True,ML01__RP05__AU04__F0
+ML01__RP05__AU04__F0,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP05__AU04__F0,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML01__RP05__AU04__F0,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML01__RP05__AU04__F0,G06,Fitting feature & target hashes,True,worker_spec.json
+ML01__RP05__AU04__F0,G07,Fitted-state or context persistence,True,07ebdb2681ab022b10a55c4cc7581edfa09b7a66a8e04c016c71faad59237946
+ML01__RP05__AU04__F0,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML01__RP05__AU04__F0,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML01__RP05__AU04__F0,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML01__RP05__AU04__F0,G11,Finite raw predictions,True,g09_g11_verification.json
+ML01__RP05__AU04__F0,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML01__RP05__AU04__F0,G13,Original MANwidth & um units,True,a3eb1135977da724e61bd52dfc96c1b32815404255f48023494b266f29af5d27
+ML01__RP05__AU04__F0,G14,Resource & monotonic budget compliance,True,308.78s<=1800.00s
+ML01__RP05__AU04__F0,G15,Precommit immutable verification,True,gate_precommit.json
+ML01__RP05__AU04__F0,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML01__RP05__AU04__F1,G01,Researcher D-026 authorization,True,D-026A-L
+ML01__RP05__AU04__F1,G02,Pipeline & fold identity,True,ML01__RP05__AU04__F1
+ML01__RP05__AU04__F1,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP05__AU04__F1,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML01__RP05__AU04__F1,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML01__RP05__AU04__F1,G06,Fitting feature & target hashes,True,worker_spec.json
+ML01__RP05__AU04__F1,G07,Fitted-state or context persistence,True,e3a90656d88d2806e08e5cd2f2b6b652c1bcc593ceea6c09a77e2147f56f89e8
+ML01__RP05__AU04__F1,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML01__RP05__AU04__F1,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML01__RP05__AU04__F1,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML01__RP05__AU04__F1,G11,Finite raw predictions,True,g09_g11_verification.json
+ML01__RP05__AU04__F1,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML01__RP05__AU04__F1,G13,Original MANwidth & um units,True,10191d993f91670be9ad587914124766eea6ca05ccd4595b9dc4f26a5fd278cb
+ML01__RP05__AU04__F1,G14,Resource & monotonic budget compliance,True,304.67s<=1800.00s
+ML01__RP05__AU04__F1,G15,Precommit immutable verification,True,gate_precommit.json
+ML01__RP05__AU04__F1,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML01__RP05__AU04__F2,G01,Researcher D-026 authorization,True,D-026A-L
+ML01__RP05__AU04__F2,G02,Pipeline & fold identity,True,ML01__RP05__AU04__F2
+ML01__RP05__AU04__F2,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP05__AU04__F2,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML01__RP05__AU04__F2,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML01__RP05__AU04__F2,G06,Fitting feature & target hashes,True,worker_spec.json
+ML01__RP05__AU04__F2,G07,Fitted-state or context persistence,True,1fa56960b67796e6badd9d4467d0c751f9e2b32119c1565dd033901801a27694
+ML01__RP05__AU04__F2,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML01__RP05__AU04__F2,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML01__RP05__AU04__F2,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML01__RP05__AU04__F2,G11,Finite raw predictions,True,g09_g11_verification.json
+ML01__RP05__AU04__F2,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML01__RP05__AU04__F2,G13,Original MANwidth & um units,True,f20ea394bc3263d59f52b0ac885e9670518d665f65033c98ce3d52af55f6e59c
+ML01__RP05__AU04__F2,G14,Resource & monotonic budget compliance,True,301.98s<=1800.00s
+ML01__RP05__AU04__F2,G15,Precommit immutable verification,True,gate_precommit.json
+ML01__RP05__AU04__F2,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML01__RP05__AU04__F3,G01,Researcher D-026 authorization,True,D-026A-L
+ML01__RP05__AU04__F3,G02,Pipeline & fold identity,True,ML01__RP05__AU04__F3
+ML01__RP05__AU04__F3,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP05__AU04__F3,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML01__RP05__AU04__F3,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML01__RP05__AU04__F3,G06,Fitting feature & target hashes,True,worker_spec.json
+ML01__RP05__AU04__F3,G07,Fitted-state or context persistence,True,8bcb6d866681c6ba651f9fe2581fc7f051e50f3a9f0bb9a10647cfb61cf256b5
+ML01__RP05__AU04__F3,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML01__RP05__AU04__F3,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML01__RP05__AU04__F3,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML01__RP05__AU04__F3,G11,Finite raw predictions,True,g09_g11_verification.json
+ML01__RP05__AU04__F3,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML01__RP05__AU04__F3,G13,Original MANwidth & um units,True,1da2750ab65b9c51ed40d4078dfa2559b56ac95cda635b804c0f03846e994950
+ML01__RP05__AU04__F3,G14,Resource & monotonic budget compliance,True,283.56s<=1800.00s
+ML01__RP05__AU04__F3,G15,Precommit immutable verification,True,gate_precommit.json
+ML01__RP05__AU04__F3,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML01__RP05__AU04__F4,G01,Researcher D-026 authorization,True,D-026A-L
+ML01__RP05__AU04__F4,G02,Pipeline & fold identity,True,ML01__RP05__AU04__F4
+ML01__RP05__AU04__F4,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP05__AU04__F4,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML01__RP05__AU04__F4,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML01__RP05__AU04__F4,G06,Fitting feature & target hashes,True,worker_spec.json
+ML01__RP05__AU04__F4,G07,Fitted-state or context persistence,True,a51e74cf209515c54321dc3a50c747402c8712cbffe13030a026dbf545c049e5
+ML01__RP05__AU04__F4,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML01__RP05__AU04__F4,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML01__RP05__AU04__F4,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML01__RP05__AU04__F4,G11,Finite raw predictions,True,g09_g11_verification.json
+ML01__RP05__AU04__F4,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML01__RP05__AU04__F4,G13,Original MANwidth & um units,True,a43cbf3c36063a4242578b7f81fd3db5dabcf959e6621f3b001539b8ec17f1bb
+ML01__RP05__AU04__F4,G14,Resource & monotonic budget compliance,True,284.98s<=1800.00s
+ML01__RP05__AU04__F4,G15,Precommit immutable verification,True,gate_precommit.json
+ML01__RP05__AU04__F4,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML05__RP05__AU04__F0,G01,Researcher D-026 authorization,True,D-026A-L
+ML05__RP05__AU04__F0,G02,Pipeline & fold identity,True,ML05__RP05__AU04__F0
+ML05__RP05__AU04__F0,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML05__RP05__AU04__F0,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML05__RP05__AU04__F0,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML05__RP05__AU04__F0,G06,Fitting feature & target hashes,True,worker_spec.json
+ML05__RP05__AU04__F0,G07,Fitted-state or context persistence,True,4a6e9e2ec25d9d7b8168392cfbffca63de7c20f0a5863eb0c9b78624e4cbeb2c
+ML05__RP05__AU04__F0,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML05__RP05__AU04__F0,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML05__RP05__AU04__F0,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML05__RP05__AU04__F0,G11,Finite raw predictions,True,g09_g11_verification.json
+ML05__RP05__AU04__F0,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML05__RP05__AU04__F0,G13,Original MANwidth & um units,True,7cde82153249aaccf8105c4a77ae6cb2ae6eefe4ae5cd17d4ebfae585941e40c
+ML05__RP05__AU04__F0,G14,Resource & monotonic budget compliance,True,26.08s<=1800.00s
+ML05__RP05__AU04__F0,G15,Precommit immutable verification,True,gate_precommit.json
+ML05__RP05__AU04__F0,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML05__RP05__AU04__F1,G01,Researcher D-026 authorization,True,D-026A-L
+ML05__RP05__AU04__F1,G02,Pipeline & fold identity,True,ML05__RP05__AU04__F1
+ML05__RP05__AU04__F1,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML05__RP05__AU04__F1,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML05__RP05__AU04__F1,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML05__RP05__AU04__F1,G06,Fitting feature & target hashes,True,worker_spec.json
+ML05__RP05__AU04__F1,G07,Fitted-state or context persistence,True,113b47356f3c1bef94a3b3de915227f09f591b88c710db19d30124ba6c32a0ac
+ML05__RP05__AU04__F1,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML05__RP05__AU04__F1,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML05__RP05__AU04__F1,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML05__RP05__AU04__F1,G11,Finite raw predictions,True,g09_g11_verification.json
+ML05__RP05__AU04__F1,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML05__RP05__AU04__F1,G13,Original MANwidth & um units,True,94f35c45fc03305b2cdeef0b18b103acb1f1c9e7c98b34b843aa9ef603dc44ac
+ML05__RP05__AU04__F1,G14,Resource & monotonic budget compliance,True,26.20s<=1800.00s
+ML05__RP05__AU04__F1,G15,Precommit immutable verification,True,gate_precommit.json
+ML05__RP05__AU04__F1,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML05__RP05__AU04__F2,G01,Researcher D-026 authorization,True,D-026A-L
+ML05__RP05__AU04__F2,G02,Pipeline & fold identity,True,ML05__RP05__AU04__F2
+ML05__RP05__AU04__F2,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML05__RP05__AU04__F2,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML05__RP05__AU04__F2,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML05__RP05__AU04__F2,G06,Fitting feature & target hashes,True,worker_spec.json
+ML05__RP05__AU04__F2,G07,Fitted-state or context persistence,True,e67e2b1d4a89a81bf8d1b57b90bae1cd1e50d5cff7cb48107bd1443403becdf7
+ML05__RP05__AU04__F2,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML05__RP05__AU04__F2,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML05__RP05__AU04__F2,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML05__RP05__AU04__F2,G11,Finite raw predictions,True,g09_g11_verification.json
+ML05__RP05__AU04__F2,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML05__RP05__AU04__F2,G13,Original MANwidth & um units,True,376b8df4f342f9539bb2f276306d4798de5921004a5c28e207e0f3a35184e9d7
+ML05__RP05__AU04__F2,G14,Resource & monotonic budget compliance,True,26.31s<=1800.00s
+ML05__RP05__AU04__F2,G15,Precommit immutable verification,True,gate_precommit.json
+ML05__RP05__AU04__F2,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML05__RP05__AU04__F3,G01,Researcher D-026 authorization,True,D-026A-L
+ML05__RP05__AU04__F3,G02,Pipeline & fold identity,True,ML05__RP05__AU04__F3
+ML05__RP05__AU04__F3,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML05__RP05__AU04__F3,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML05__RP05__AU04__F3,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML05__RP05__AU04__F3,G06,Fitting feature & target hashes,True,worker_spec.json
+ML05__RP05__AU04__F3,G07,Fitted-state or context persistence,True,ffa0655e077cffed5cbb02cc6b6e195fbeb8aedd5937a7e0e1148ac153f060bd
+ML05__RP05__AU04__F3,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML05__RP05__AU04__F3,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML05__RP05__AU04__F3,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML05__RP05__AU04__F3,G11,Finite raw predictions,True,g09_g11_verification.json
+ML05__RP05__AU04__F3,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML05__RP05__AU04__F3,G13,Original MANwidth & um units,True,37def1296bc2d8d6b8130ef269d31f86353ac0f9b4fd71be6abd05c4fb900d46
+ML05__RP05__AU04__F3,G14,Resource & monotonic budget compliance,True,26.12s<=1800.00s
+ML05__RP05__AU04__F3,G15,Precommit immutable verification,True,gate_precommit.json
+ML05__RP05__AU04__F3,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML05__RP05__AU04__F4,G01,Researcher D-026 authorization,True,D-026A-L
+ML05__RP05__AU04__F4,G02,Pipeline & fold identity,True,ML05__RP05__AU04__F4
+ML05__RP05__AU04__F4,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML05__RP05__AU04__F4,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML05__RP05__AU04__F4,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML05__RP05__AU04__F4,G06,Fitting feature & target hashes,True,worker_spec.json
+ML05__RP05__AU04__F4,G07,Fitted-state or context persistence,True,ae1019c90e35d61a31db4e33459b3704124a45b3dde5416a3aab1c0ffc750d64
+ML05__RP05__AU04__F4,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML05__RP05__AU04__F4,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML05__RP05__AU04__F4,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML05__RP05__AU04__F4,G11,Finite raw predictions,True,g09_g11_verification.json
+ML05__RP05__AU04__F4,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML05__RP05__AU04__F4,G13,Original MANwidth & um units,True,602ca4eb9fbf6db94bd650117d6f9c8f4ea7fce7cde035d6e54c167b68c28824
+ML05__RP05__AU04__F4,G14,Resource & monotonic budget compliance,True,26.03s<=1800.00s
+ML05__RP05__AU04__F4,G15,Precommit immutable verification,True,gate_precommit.json
+ML05__RP05__AU04__F4,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML01__RP02__AU04__F0,G01,Researcher D-026 authorization,True,D-026A-L
+ML01__RP02__AU04__F0,G02,Pipeline & fold identity,True,ML01__RP02__AU04__F0
+ML01__RP02__AU04__F0,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP02__AU04__F0,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML01__RP02__AU04__F0,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML01__RP02__AU04__F0,G06,Fitting feature & target hashes,True,worker_spec.json
+ML01__RP02__AU04__F0,G07,Fitted-state or context persistence,True,081a38f4c50b431bcc02899a0e9849bfc7d6046a6c565a7f1fd418479d0dd2d3
+ML01__RP02__AU04__F0,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML01__RP02__AU04__F0,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML01__RP02__AU04__F0,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML01__RP02__AU04__F0,G11,Finite raw predictions,True,g09_g11_verification.json
+ML01__RP02__AU04__F0,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML01__RP02__AU04__F0,G13,Original MANwidth & um units,True,377083839344dd8acf4575d91e418f379f1d52379f93b73a617de093a2e85244
+ML01__RP02__AU04__F0,G14,Resource & monotonic budget compliance,True,108.80s<=1800.00s
+ML01__RP02__AU04__F0,G15,Precommit immutable verification,True,gate_precommit.json
+ML01__RP02__AU04__F0,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML01__RP02__AU04__F1,G01,Researcher D-026 authorization,True,D-026A-L
+ML01__RP02__AU04__F1,G02,Pipeline & fold identity,True,ML01__RP02__AU04__F1
+ML01__RP02__AU04__F1,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP02__AU04__F1,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML01__RP02__AU04__F1,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML01__RP02__AU04__F1,G06,Fitting feature & target hashes,True,worker_spec.json
+ML01__RP02__AU04__F1,G07,Fitted-state or context persistence,True,8857fdf47dfac010471b2fd9a4b8b773a06788be70755de37565e3fe6f042309
+ML01__RP02__AU04__F1,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML01__RP02__AU04__F1,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML01__RP02__AU04__F1,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML01__RP02__AU04__F1,G11,Finite raw predictions,True,g09_g11_verification.json
+ML01__RP02__AU04__F1,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML01__RP02__AU04__F1,G13,Original MANwidth & um units,True,0d1d9e3e81006ee436c327f13124934029e94259a6dae638e60ac51c9c81003f
+ML01__RP02__AU04__F1,G14,Resource & monotonic budget compliance,True,109.28s<=1800.00s
+ML01__RP02__AU04__F1,G15,Precommit immutable verification,True,gate_precommit.json
+ML01__RP02__AU04__F1,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML01__RP02__AU04__F2,G01,Researcher D-026 authorization,True,D-026A-L
+ML01__RP02__AU04__F2,G02,Pipeline & fold identity,True,ML01__RP02__AU04__F2
+ML01__RP02__AU04__F2,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP02__AU04__F2,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML01__RP02__AU04__F2,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML01__RP02__AU04__F2,G06,Fitting feature & target hashes,True,worker_spec.json
+ML01__RP02__AU04__F2,G07,Fitted-state or context persistence,True,5fb71f31f3352cdfc6b21f8f18dea8f67d3aec73fc9a00f0c9e8d86c11aabf70
+ML01__RP02__AU04__F2,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML01__RP02__AU04__F2,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML01__RP02__AU04__F2,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML01__RP02__AU04__F2,G11,Finite raw predictions,True,g09_g11_verification.json
+ML01__RP02__AU04__F2,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML01__RP02__AU04__F2,G13,Original MANwidth & um units,True,70439fa77959b451a4d0dd4bac7530b80cba479a7af1e45306b31c0ce6f9aa3f
+ML01__RP02__AU04__F2,G14,Resource & monotonic budget compliance,True,104.12s<=1800.00s
+ML01__RP02__AU04__F2,G15,Precommit immutable verification,True,gate_precommit.json
+ML01__RP02__AU04__F2,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML01__RP02__AU04__F3,G01,Researcher D-026 authorization,True,D-026A-L
+ML01__RP02__AU04__F3,G02,Pipeline & fold identity,True,ML01__RP02__AU04__F3
+ML01__RP02__AU04__F3,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP02__AU04__F3,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML01__RP02__AU04__F3,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML01__RP02__AU04__F3,G06,Fitting feature & target hashes,True,worker_spec.json
+ML01__RP02__AU04__F3,G07,Fitted-state or context persistence,True,d39a916aa169de253e7966d6397da770d7506ab030bfa2442879e39d349906d9
+ML01__RP02__AU04__F3,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML01__RP02__AU04__F3,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML01__RP02__AU04__F3,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML01__RP02__AU04__F3,G11,Finite raw predictions,True,g09_g11_verification.json
+ML01__RP02__AU04__F3,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML01__RP02__AU04__F3,G13,Original MANwidth & um units,True,e4e07745055ff6e2b8df0c4c5e25962dccea75501dfcc9f42e2828c2bc831933
+ML01__RP02__AU04__F3,G14,Resource & monotonic budget compliance,True,105.61s<=1800.00s
+ML01__RP02__AU04__F3,G15,Precommit immutable verification,True,gate_precommit.json
+ML01__RP02__AU04__F3,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+ML01__RP02__AU04__F4,G01,Researcher D-026 authorization,True,D-026A-L
+ML01__RP02__AU04__F4,G02,Pipeline & fold identity,True,ML01__RP02__AU04__F4
+ML01__RP02__AU04__F4,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP02__AU04__F4,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+ML01__RP02__AU04__F4,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+ML01__RP02__AU04__F4,G06,Fitting feature & target hashes,True,worker_spec.json
+ML01__RP02__AU04__F4,G07,Fitted-state or context persistence,True,4b77f296a57c3a68cd723b339641f15a37ba7599155defe84676d9c84c4e0b33
+ML01__RP02__AU04__F4,G08,Independent synthetic numerical readiness,True,g08_verification.json
+ML01__RP02__AU04__F4,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+ML01__RP02__AU04__F4,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+ML01__RP02__AU04__F4,G11,Finite raw predictions,True,g09_g11_verification.json
+ML01__RP02__AU04__F4,G12,Correct nonnegative clipping,True,scoring_summary.json
+ML01__RP02__AU04__F4,G13,Original MANwidth & um units,True,3690c983ba3708cfe027bc45f8f2d7276b09303326ca9b1a62e53bec33d5312f
+ML01__RP02__AU04__F4,G14,Resource & monotonic budget compliance,True,101.41s<=1800.00s
+ML01__RP02__AU04__F4,G15,Precommit immutable verification,True,gate_precommit.json
+ML01__RP02__AU04__F4,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+DL03__RP05__AU03__F0,G01,Researcher D-026 authorization,True,D-026A-L
+DL03__RP05__AU03__F0,G02,Pipeline & fold identity,True,DL03__RP05__AU03__F0
+DL03__RP05__AU03__F0,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+DL03__RP05__AU03__F0,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+DL03__RP05__AU03__F0,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+DL03__RP05__AU03__F0,G06,Fitting feature & target hashes,True,worker_spec.json
+DL03__RP05__AU03__F0,G07,Fitted-state or context persistence,True,d878b1941c163d5073b3e7c04bf57a5ea9226c6d96422e801d32007a546698e2
+DL03__RP05__AU03__F0,G08,Independent synthetic numerical readiness,True,g08_verification.json
+DL03__RP05__AU03__F0,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+DL03__RP05__AU03__F0,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+DL03__RP05__AU03__F0,G11,Finite raw predictions,True,g09_g11_verification.json
+DL03__RP05__AU03__F0,G12,Correct nonnegative clipping,True,scoring_summary.json
+DL03__RP05__AU03__F0,G13,Original MANwidth & um units,True,22adf28327de4049b46c37574cb43ae7a0ccd8c36bae2730c6fa0587a58b05a4
+DL03__RP05__AU03__F0,G14,Resource & monotonic budget compliance,True,399.41s<=1800.00s
+DL03__RP05__AU03__F0,G15,Precommit immutable verification,True,gate_precommit.json
+DL03__RP05__AU03__F0,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+DL03__RP05__AU03__F1,G01,Researcher D-026 authorization,True,D-026A-L
+DL03__RP05__AU03__F1,G02,Pipeline & fold identity,True,DL03__RP05__AU03__F1
+DL03__RP05__AU03__F1,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+DL03__RP05__AU03__F1,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+DL03__RP05__AU03__F1,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+DL03__RP05__AU03__F1,G06,Fitting feature & target hashes,True,worker_spec.json
+DL03__RP05__AU03__F1,G07,Fitted-state or context persistence,True,aaf032e0d2dc61ee43f2d802d3ba56defa6217049181a8ed90f93561dcf9e0d3
+DL03__RP05__AU03__F1,G08,Independent synthetic numerical readiness,True,g08_verification.json
+DL03__RP05__AU03__F1,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+DL03__RP05__AU03__F1,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+DL03__RP05__AU03__F1,G11,Finite raw predictions,True,g09_g11_verification.json
+DL03__RP05__AU03__F1,G12,Correct nonnegative clipping,True,scoring_summary.json
+DL03__RP05__AU03__F1,G13,Original MANwidth & um units,True,f55ac2dc5ede65fe2494940efcf439066fbf7c5e8ca28b3b725a382cd59463da
+DL03__RP05__AU03__F1,G14,Resource & monotonic budget compliance,True,396.94s<=1800.00s
+DL03__RP05__AU03__F1,G15,Precommit immutable verification,True,gate_precommit.json
+DL03__RP05__AU03__F1,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+DL03__RP05__AU03__F2,G01,Researcher D-026 authorization,True,D-026A-L
+DL03__RP05__AU03__F2,G02,Pipeline & fold identity,True,DL03__RP05__AU03__F2
+DL03__RP05__AU03__F2,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+DL03__RP05__AU03__F2,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+DL03__RP05__AU03__F2,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+DL03__RP05__AU03__F2,G06,Fitting feature & target hashes,True,worker_spec.json
+DL03__RP05__AU03__F2,G07,Fitted-state or context persistence,True,8dddaefe0ec801f2554010aa7bde518555cbb969c9ca352b916053d5ecd793ee
+DL03__RP05__AU03__F2,G08,Independent synthetic numerical readiness,True,g08_verification.json
+DL03__RP05__AU03__F2,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+DL03__RP05__AU03__F2,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+DL03__RP05__AU03__F2,G11,Finite raw predictions,True,g09_g11_verification.json
+DL03__RP05__AU03__F2,G12,Correct nonnegative clipping,True,scoring_summary.json
+DL03__RP05__AU03__F2,G13,Original MANwidth & um units,True,0530821d7ae0db8989ac6120c263a71b92acb79c66b7366994fce46b7b9831bf
+DL03__RP05__AU03__F2,G14,Resource & monotonic budget compliance,True,399.28s<=1800.00s
+DL03__RP05__AU03__F2,G15,Precommit immutable verification,True,gate_precommit.json
+DL03__RP05__AU03__F2,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+DL03__RP05__AU03__F3,G01,Researcher D-026 authorization,True,D-026A-L
+DL03__RP05__AU03__F3,G02,Pipeline & fold identity,True,DL03__RP05__AU03__F3
+DL03__RP05__AU03__F3,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+DL03__RP05__AU03__F3,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+DL03__RP05__AU03__F3,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+DL03__RP05__AU03__F3,G06,Fitting feature & target hashes,True,worker_spec.json
+DL03__RP05__AU03__F3,G07,Fitted-state or context persistence,True,0ef8106549a03451639efe6f513474e575e5d298dad0cc76abb36e9a2fdbb32b
+DL03__RP05__AU03__F3,G08,Independent synthetic numerical readiness,True,g08_verification.json
+DL03__RP05__AU03__F3,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+DL03__RP05__AU03__F3,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+DL03__RP05__AU03__F3,G11,Finite raw predictions,True,g09_g11_verification.json
+DL03__RP05__AU03__F3,G12,Correct nonnegative clipping,True,scoring_summary.json
+DL03__RP05__AU03__F3,G13,Original MANwidth & um units,True,f97e68ea793fdfa47aff7207ca4697a7bd019d9d89395396f9d401f19b4e3174
+DL03__RP05__AU03__F3,G14,Resource & monotonic budget compliance,True,394.98s<=1800.00s
+DL03__RP05__AU03__F3,G15,Precommit immutable verification,True,gate_precommit.json
+DL03__RP05__AU03__F3,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+DL03__RP05__AU03__F4,G01,Researcher D-026 authorization,True,D-026A-L
+DL03__RP05__AU03__F4,G02,Pipeline & fold identity,True,DL03__RP05__AU03__F4
+DL03__RP05__AU03__F4,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+DL03__RP05__AU03__F4,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+DL03__RP05__AU03__F4,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+DL03__RP05__AU03__F4,G06,Fitting feature & target hashes,True,worker_spec.json
+DL03__RP05__AU03__F4,G07,Fitted-state or context persistence,True,25402ecb8615d156f53af30428535b2329e83bb3bd9db7a50e1255adc5cc7600
+DL03__RP05__AU03__F4,G08,Independent synthetic numerical readiness,True,g08_verification.json
+DL03__RP05__AU03__F4,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+DL03__RP05__AU03__F4,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+DL03__RP05__AU03__F4,G11,Finite raw predictions,True,g09_g11_verification.json
+DL03__RP05__AU03__F4,G12,Correct nonnegative clipping,True,scoring_summary.json
+DL03__RP05__AU03__F4,G13,Original MANwidth & um units,True,ab8a8d7c20c502ad206a5e4918a7a2e70b9f0545635b230d59fac5c2372ffb4f
+DL03__RP05__AU03__F4,G14,Resource & monotonic budget compliance,True,398.00s<=1800.00s
+DL03__RP05__AU03__F4,G15,Precommit immutable verification,True,gate_precommit.json
+DL03__RP05__AU03__F4,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+FM03__RP00__AU00__F1,G01,Researcher D-026 authorization,True,D-026A-L
+FM03__RP00__AU00__F1,G02,Pipeline & fold identity,True,FM03__RP00__AU00__F1
+FM03__RP00__AU00__F1,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+FM03__RP00__AU00__F1,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+FM03__RP00__AU00__F1,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+FM03__RP00__AU00__F1,G06,Fitting feature & target hashes,True,worker_spec.json
+FM03__RP00__AU00__F1,G07,Fitted-state or context persistence,True,0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a
+FM03__RP00__AU00__F1,G08,Independent synthetic numerical readiness,True,g08_verification.json
+FM03__RP00__AU00__F1,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+FM03__RP00__AU00__F1,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+FM03__RP00__AU00__F1,G11,Finite raw predictions,True,g09_g11_verification.json
+FM03__RP00__AU00__F1,G12,Correct nonnegative clipping,True,scoring_summary.json
+FM03__RP00__AU00__F1,G13,Original MANwidth & um units,True,6a92c1d160cec9bb6ce13a3661916ee4795f53702518503186e31e443d69d7d0
+FM03__RP00__AU00__F1,G14,Resource & monotonic budget compliance,True,1798.95s<=7200.00s
+FM03__RP00__AU00__F1,G15,Precommit immutable verification,True,gate_precommit.json
+FM03__RP00__AU00__F1,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+FM03__RP00__AU00__F2,G01,Researcher D-026 authorization,True,D-026A-L
+FM03__RP00__AU00__F2,G02,Pipeline & fold identity,True,FM03__RP00__AU00__F2
+FM03__RP00__AU00__F2,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+FM03__RP00__AU00__F2,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+FM03__RP00__AU00__F2,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+FM03__RP00__AU00__F2,G06,Fitting feature & target hashes,True,worker_spec.json
+FM03__RP00__AU00__F2,G07,Fitted-state or context persistence,True,0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a
+FM03__RP00__AU00__F2,G08,Independent synthetic numerical readiness,True,g08_verification.json
+FM03__RP00__AU00__F2,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+FM03__RP00__AU00__F2,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+FM03__RP00__AU00__F2,G11,Finite raw predictions,True,g09_g11_verification.json
+FM03__RP00__AU00__F2,G12,Correct nonnegative clipping,True,scoring_summary.json
+FM03__RP00__AU00__F2,G13,Original MANwidth & um units,True,f0f62a333164f1381c8290ca5fe7a40888c5d5dad1b1c7739e66d668987d768b
+FM03__RP00__AU00__F2,G14,Resource & monotonic budget compliance,True,1800.91s<=7200.00s
+FM03__RP00__AU00__F2,G15,Precommit immutable verification,True,gate_precommit.json
+FM03__RP00__AU00__F2,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+FM03__RP00__AU00__F3,G01,Researcher D-026 authorization,True,D-026A-L
+FM03__RP00__AU00__F3,G02,Pipeline & fold identity,True,FM03__RP00__AU00__F3
+FM03__RP00__AU00__F3,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+FM03__RP00__AU00__F3,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+FM03__RP00__AU00__F3,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+FM03__RP00__AU00__F3,G06,Fitting feature & target hashes,True,worker_spec.json
+FM03__RP00__AU00__F3,G07,Fitted-state or context persistence,True,0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a
+FM03__RP00__AU00__F3,G08,Independent synthetic numerical readiness,True,g08_verification.json
+FM03__RP00__AU00__F3,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+FM03__RP00__AU00__F3,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+FM03__RP00__AU00__F3,G11,Finite raw predictions,True,g09_g11_verification.json
+FM03__RP00__AU00__F3,G12,Correct nonnegative clipping,True,scoring_summary.json
+FM03__RP00__AU00__F3,G13,Original MANwidth & um units,True,4d9ec37ec6ea85e60620c78a553f7891fcd29a118891e32883ba632dcfee3b70
+FM03__RP00__AU00__F3,G14,Resource & monotonic budget compliance,True,1841.14s<=7200.00s
+FM03__RP00__AU00__F3,G15,Precommit immutable verification,True,gate_precommit.json
+FM03__RP00__AU00__F3,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+FM03__RP00__AU00__F4,G01,Researcher D-026 authorization,True,D-026A-L
+FM03__RP00__AU00__F4,G02,Pipeline & fold identity,True,FM03__RP00__AU00__F4
+FM03__RP00__AU00__F4,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+FM03__RP00__AU00__F4,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+FM03__RP00__AU00__F4,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+FM03__RP00__AU00__F4,G06,Fitting feature & target hashes,True,worker_spec.json
+FM03__RP00__AU00__F4,G07,Fitted-state or context persistence,True,0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a
+FM03__RP00__AU00__F4,G08,Independent synthetic numerical readiness,True,g08_verification.json
+FM03__RP00__AU00__F4,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+FM03__RP00__AU00__F4,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+FM03__RP00__AU00__F4,G11,Finite raw predictions,True,g09_g11_verification.json
+FM03__RP00__AU00__F4,G12,Correct nonnegative clipping,True,scoring_summary.json
+FM03__RP00__AU00__F4,G13,Original MANwidth & um units,True,fc1b1c014f2c058a3add8800b8f2c44601db1d2febf02c4c3aff9150124e791b
+FM03__RP00__AU00__F4,G14,Resource & monotonic budget compliance,True,1838.67s<=7200.00s
+FM03__RP00__AU00__F4,G15,Precommit immutable verification,True,gate_precommit.json
+FM03__RP00__AU00__F4,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+SG06__RP00__AU00__F0,G01,Researcher D-026 authorization,True,D-026A-L
+SG06__RP00__AU00__F0,G02,Pipeline & fold identity,True,SG06__RP00__AU00__F0
+SG06__RP00__AU00__F0,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+SG06__RP00__AU00__F0,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+SG06__RP00__AU00__F0,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+SG06__RP00__AU00__F0,G06,Fitting feature & target hashes,True,worker_spec.json
+SG06__RP00__AU00__F0,G07,Fitted-state or context persistence,True,41f65ee391b0815f3ee875a35d8b266b228ca6f8c44464f94c66443b181a90ea
+SG06__RP00__AU00__F0,G08,Independent synthetic numerical readiness,True,g08_verification.json
+SG06__RP00__AU00__F0,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+SG06__RP00__AU00__F0,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+SG06__RP00__AU00__F0,G11,Finite raw predictions,True,g09_g11_verification.json
+SG06__RP00__AU00__F0,G12,Correct nonnegative clipping,True,scoring_summary.json
+SG06__RP00__AU00__F0,G13,Original MANwidth & um units,True,b16a96ff57e05d09135455bb8a82b84cfef958a9e26946812f50d4e0871e9299
+SG06__RP00__AU00__F0,G14,Resource & monotonic budget compliance,True,740.33s<=1800.00s
+SG06__RP00__AU00__F0,G15,Precommit immutable verification,True,gate_precommit.json
+SG06__RP00__AU00__F0,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+SG06__RP00__AU00__F1,G01,Researcher D-026 authorization,True,D-026A-L
+SG06__RP00__AU00__F1,G02,Pipeline & fold identity,True,SG06__RP00__AU00__F1
+SG06__RP00__AU00__F1,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+SG06__RP00__AU00__F1,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+SG06__RP00__AU00__F1,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+SG06__RP00__AU00__F1,G06,Fitting feature & target hashes,True,worker_spec.json
+SG06__RP00__AU00__F1,G07,Fitted-state or context persistence,True,f358c2cf8f0e40f81681394282c53554ce365bcd3b9e32db299018e6bfe3dcfb
+SG06__RP00__AU00__F1,G08,Independent synthetic numerical readiness,True,g08_verification.json
+SG06__RP00__AU00__F1,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+SG06__RP00__AU00__F1,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+SG06__RP00__AU00__F1,G11,Finite raw predictions,True,g09_g11_verification.json
+SG06__RP00__AU00__F1,G12,Correct nonnegative clipping,True,scoring_summary.json
+SG06__RP00__AU00__F1,G13,Original MANwidth & um units,True,1900a9f98e1747f8d30905246a854e029e6c95416b8b5e74e925136c953ed049
+SG06__RP00__AU00__F1,G14,Resource & monotonic budget compliance,True,745.56s<=1800.00s
+SG06__RP00__AU00__F1,G15,Precommit immutable verification,True,gate_precommit.json
+SG06__RP00__AU00__F1,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+SG06__RP00__AU00__F2,G01,Researcher D-026 authorization,True,D-026A-L
+SG06__RP00__AU00__F2,G02,Pipeline & fold identity,True,SG06__RP00__AU00__F2
+SG06__RP00__AU00__F2,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+SG06__RP00__AU00__F2,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+SG06__RP00__AU00__F2,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+SG06__RP00__AU00__F2,G06,Fitting feature & target hashes,True,worker_spec.json
+SG06__RP00__AU00__F2,G07,Fitted-state or context persistence,True,a79ba2b824cbefa02cb65c1acbd9224561504931f0ae06f74d7eaa7e4de53e82
+SG06__RP00__AU00__F2,G08,Independent synthetic numerical readiness,True,g08_verification.json
+SG06__RP00__AU00__F2,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+SG06__RP00__AU00__F2,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+SG06__RP00__AU00__F2,G11,Finite raw predictions,True,g09_g11_verification.json
+SG06__RP00__AU00__F2,G12,Correct nonnegative clipping,True,scoring_summary.json
+SG06__RP00__AU00__F2,G13,Original MANwidth & um units,True,56f3083a32aeb0f5935a2e0ff6b73074dc7887854f95f2b22ae5478df20aa2f4
+SG06__RP00__AU00__F2,G14,Resource & monotonic budget compliance,True,744.27s<=1800.00s
+SG06__RP00__AU00__F2,G15,Precommit immutable verification,True,gate_precommit.json
+SG06__RP00__AU00__F2,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+SG06__RP00__AU00__F3,G01,Researcher D-026 authorization,True,D-026A-L
+SG06__RP00__AU00__F3,G02,Pipeline & fold identity,True,SG06__RP00__AU00__F3
+SG06__RP00__AU00__F3,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+SG06__RP00__AU00__F3,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+SG06__RP00__AU00__F3,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+SG06__RP00__AU00__F3,G06,Fitting feature & target hashes,True,worker_spec.json
+SG06__RP00__AU00__F3,G07,Fitted-state or context persistence,True,8e76e521064c5294414ae0761862b5cd52e3c7fb23d68f1300d11363b630c1d2
+SG06__RP00__AU00__F3,G08,Independent synthetic numerical readiness,True,g08_verification.json
+SG06__RP00__AU00__F3,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+SG06__RP00__AU00__F3,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+SG06__RP00__AU00__F3,G11,Finite raw predictions,True,g09_g11_verification.json
+SG06__RP00__AU00__F3,G12,Correct nonnegative clipping,True,scoring_summary.json
+SG06__RP00__AU00__F3,G13,Original MANwidth & um units,True,a9e065c1b5d926e2ac7dc4f34ffc9a20e887a5b69b73410951c50bb8408afc86
+SG06__RP00__AU00__F3,G14,Resource & monotonic budget compliance,True,746.97s<=1800.00s
+SG06__RP00__AU00__F3,G15,Precommit immutable verification,True,gate_precommit.json
+SG06__RP00__AU00__F3,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json
+SG06__RP00__AU00__F4,G01,Researcher D-026 authorization,True,D-026A-L
+SG06__RP00__AU00__F4,G02,Pipeline & fold identity,True,SG06__RP00__AU00__F4
+SG06__RP00__AU00__F4,G03,Frozen config & source identity,True,M08B1_PREEXECUTION_SOURCE_MANIFEST.json
+SG06__RP00__AU00__F4,G04,Authorized 5-fold split membership,True,M08B1_FIVE_FOLD_SPLIT_VERIFICATION.json
+SG06__RP00__AU00__F4,G05,Representation & augmentation identity,True,M08B1_AUGMENTATION_INDEPENDENT_VERIFICATION.json
+SG06__RP00__AU00__F4,G06,Fitting feature & target hashes,True,worker_spec.json
+SG06__RP00__AU00__F4,G07,Fitted-state or context persistence,True,302bee30f6419ec6878fb9ad897d88d69694cc0f44b11c9014c4c68f3275b15b
+SG06__RP00__AU00__F4,G08,Independent synthetic numerical readiness,True,g08_verification.json
+SG06__RP00__AU00__F4,G09,85-matrix repartitioned evaluation arrays,True,M08B1_EVALUATION_REPARTITION_VERIFICATION.json
+SG06__RP00__AU00__F4,G10,Exact output keys & 17-condition coverage,True,g09_g11_verification.json
+SG06__RP00__AU00__F4,G11,Finite raw predictions,True,g09_g11_verification.json
+SG06__RP00__AU00__F4,G12,Correct nonnegative clipping,True,scoring_summary.json
+SG06__RP00__AU00__F4,G13,Original MANwidth & um units,True,231c12a4990eca453c0d6d0996d0786228259d24dbef7f535816cd697e5b770f
+SG06__RP00__AU00__F4,G14,Resource & monotonic budget compliance,True,739.84s<=1800.00s
+SG06__RP00__AU00__F4,G15,Precommit immutable verification,True,gate_precommit.json
+SG06__RP00__AU00__F4,G16,Atomic acceptance & finalization,True,complete_attempt_accounting.json

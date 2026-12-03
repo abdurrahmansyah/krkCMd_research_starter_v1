@@ -1,0 +1,101 @@
+{
+  "run_id": "M08B1_20261203_163201_DESKTOP-CQB09OU",
+  "run27_total_entries": 134,
+  "run27_internal_checksum_entries": 129,
+  "run27_archives": [
+    {
+      "archive": "M08AFR_review_package.zip",
+      "exists": true,
+      "size_bytes": 961546,
+      "expected_entries": 52,
+      "actual_entries": 52,
+      "internal_manifest_entries": 51,
+      "internal_bytes_verified": true,
+      "zip_test_ok": true,
+      "expected_sha256": "5ae6f0fe61840b6fa894783039b35c799957d307556e1f7f71097cc44510c574",
+      "actual_sha256": "5ae6f0fe61840b6fa894783039b35c799957d307556e1f7f71097cc44510c574",
+      "match": true
+    },
+    {
+      "archive": "M08AFR_execution_evidence.zip",
+      "exists": true,
+      "size_bytes": 35953,
+      "expected_entries": 62,
+      "actual_entries": 62,
+      "internal_manifest_entries": 61,
+      "internal_bytes_verified": true,
+      "zip_test_ok": true,
+      "expected_sha256": "c6b29ff5a0f88d1d93827ea13e1ae9568542187eaf0e59842f86d59cdb9fe9cf",
+      "actual_sha256": "c6b29ff5a0f88d1d93827ea13e1ae9568542187eaf0e59842f86d59cdb9fe9cf",
+      "match": true
+    },
+    {
+      "archive": "M08AFR_prediction_evidence_SG06.zip",
+      "exists": true,
+      "size_bytes": 1783995,
+      "expected_entries": 2,
+      "actual_entries": 2,
+      "internal_manifest_entries": 1,
+      "internal_bytes_verified": true,
+      "zip_test_ok": true,
+      "expected_sha256": "3bc6e543395130259c2122e0d91b8f6edee3ac9715493d6cb2bff2b718b488e6",
+      "actual_sha256": "3bc6e543395130259c2122e0d91b8f6edee3ac9715493d6cb2bff2b718b488e6",
+      "match": true
+    },
+    {
+      "archive": "M08AFR_prediction_evidence_FM03.zip",
+      "exists": true,
+      "size_bytes": 5489570,
+      "expected_entries": 4,
+      "actual_entries": 4,
+      "internal_manifest_entries": 3,
+      "internal_bytes_verified": true,
+      "zip_test_ok": true,
+      "expected_sha256": "3daeb05282ce686e604e81897316e3efdf5fe2c719d3dc2a6df8d5da829ac48a",
+      "actual_sha256": "3daeb05282ce686e604e81897316e3efdf5fe2c719d3dc2a6df8d5da829ac48a",
+      "match": true
+    },
+    {
+      "archive": "M08AFR_numerical_probe_evidence.zip",
+      "exists": true,
+      "size_bytes": 10545,
+      "expected_entries": 14,
+      "actual_entries": 14,
+      "internal_manifest_entries": 13,
+      "internal_bytes_verified": true,
+      "zip_test_ok": true,
+      "expected_sha256": "843d4ae43e9a26806a9cfba0dda8f3c3cb5d3193a561cf3a70549c70e9233931",
+      "actual_sha256": "843d4ae43e9a26806a9cfba0dda8f3c3cb5d3193a561cf3a70549c70e9233931",
+      "match": true
+    }
+  ],
+  "run25_prediction_archives": [
+    {
+      "archive": "M08AC_prediction_evidence_ML01.zip",
+      "exists": true,
+      "size_bytes": 22193996,
+      "expected_entries": 13,
+      "actual_entries": 13,
+      "internal_manifest_entries": 12,
+      "internal_bytes_verified": true,
+      "zip_test_ok": true,
+      "expected_sha256": "52cd80468ae4ad271255c6fda9cc3f6e9e310818906f7ec38fe1322ef81c62c4",
+      "actual_sha256": "52cd80468ae4ad271255c6fda9cc3f6e9e310818906f7ec38fe1322ef81c62c4",
+      "match": true
+    },
+    {
+      "archive": "M08AC_prediction_evidence_DL03.zip",
+      "exists": true,
+      "size_bytes": 4938222,
+      "expected_entries": 4,
+      "actual_entries": 4,
+      "internal_manifest_entries": 3,
+      "internal_bytes_verified": true,
+      "zip_test_ok": true,
+      "expected_sha256": "d226579f78e815996ae759ee480c07cc5e677967f366e7816aaa795105b9f371",
+      "actual_sha256": "d226579f78e815996ae759ee480c07cc5e677967f366e7816aaa795105b9f371",
+      "match": true
+    }
+  ],
+  "all_verified": true
+}

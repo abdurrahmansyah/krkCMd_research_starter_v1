@@ -1,0 +1,10 @@
+limitation_id,description
+R27-L01,Actual executable Python source was missing from uploaded Run 27 execution archive.
+R27-L02,Actual integration-test source was missing from uploaded Run 27 archive.
+R27-L03,Saved numerical probe vectors covered cross-load/context comparison but not all same-object repetitions.
+R27-L04,G08 continuation handshake recorded PROCEED without complete cryptographic identity linkage.
+R27-L05,Uploaded precommit reports did not establish every individual G01-G16 check.
+R27-L06,Recorded complete_elapsed_sec equaled precommit_elapsed_sec.
+R27-L07,"Actual native fitted artifacts, context arrays, and checkpoint bytes were not inspected outside workstation."
+R27-L08,Full watchdog evidence was not included in uploaded Run 27 archive.
+R27-L09,Notebook 14 primarily displayed existing summaries rather than independent saved-prediction recomputation.
