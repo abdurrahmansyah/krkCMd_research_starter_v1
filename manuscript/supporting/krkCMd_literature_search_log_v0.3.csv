@@ -1,0 +1,5 @@
+Search_ID,Date,Query_or_Source,Database_or_Repository,Hits_Screened,Included_Refs,Inclusion_Rationale,Exclusion_Rationale
+L01,2026-12-02,Local repository PDF inventory (papers/*.pdf),Local papers/ + references/REFERENCE_REGISTER.md,60,33 local PDFs,"Full-text local PDFs covering krkCMd, 2D/1D crack width, ML/GBDT, tabular DL/FM, signal regression, robustness, grouped CV",Excluded non-English/out-of-scope concrete mix/self-healing biology papers
+L02,2026-12-02,A concordance correlation coefficient to evaluate reproducibility Lin 1989 Biometrics DOI,Online Web Search / Semantic Scholar,1,[36],Verify exact DOI (10.2307/2532051) and bibliographic details for CCC metric,N/A
+L03,2026-12-02,MultiRocket multiple pooling operators and transformations Tan 2022 DOI,Online Web Search / Springer,1,[29],Verify exact DOI (10.1007/s10618-022-00844-1) for SG06 MultiRocket,N/A
+L04,2026-12-02,Method for Assessment of Changes in the Width of Cracks Tomczak 2017 10.1515/sgem-2017-0017,Online Web Search / ResearchGate,1,[14],Verify exact metadata and AED method summary for RF03,N/A

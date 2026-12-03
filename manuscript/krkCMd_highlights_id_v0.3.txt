@@ -1,0 +1,4 @@
+Membandingkan 22 pipeline dari enam paradigma AI pada 19.098 profil retak beton.
+Mengevaluasi akurasi bersih vs. robustness pada 16 degradasi profil terkendali.
+Mengisolasi efek representasi, augmentasi, dan CNN hibrida melalui kontrol sepadan.
+Menerapkan validasi berbasis grup tanpa tumpang tindih untuk mencegah kebocoran lokasi.

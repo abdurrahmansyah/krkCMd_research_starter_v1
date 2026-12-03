@@ -1,0 +1,33 @@
+Code,Model_Name,Paradigm_Family,Protocol_B_Role,Current_Status,Notes
+ML01,Extra Trees,Classical ML & Boosting,"Track I (B01) & Track II (E01,E03-E05,E07,E10)",COMPLETED_VERIFIED,Evaluated in Protocol B
+ML02,Random Forest,Classical ML & Boosting,Track I (B02),COMPLETED_VERIFIED,Evaluated in Protocol B
+ML03,HistGradientBoosting,Classical ML & Boosting,Track I (B03),COMPLETED_VERIFIED,Evaluated in Protocol B
+ML04,XGBoost,Classical ML & Boosting,Track I (B04) & Track II (E02),COMPLETED_VERIFIED,Evaluated in Protocol B
+ML05,LightGBM,Classical ML & Boosting,Track I (B05) & Track II (E08),COMPLETED_VERIFIED,Evaluated in Protocol B
+ML06,CatBoost,Classical ML & Boosting,Track I (B06),COMPLETED_VERIFIED,Evaluated in Protocol B
+ML07,SVR (RBF),Classical ML & Boosting,Screened M02/M04/M06,NOT_SELECTED_FOR_PROTOCOL_B,Excluded after earlier screening
+DL01,MLP (PyTorch),Tabular Deep Learning,Screened M02/M04,NOT_SELECTED_FOR_PROTOCOL_B,Superseded by DL03 RealMLP
+DL02,FT-Transformer,Tabular Deep Learning,Screened M02/M04,CONDITIONAL_NOT_SELECTED,Quadratic attention cost on 501 features
+DL03,RealMLP,Tabular Deep Learning,Track I (B07) & Track II (E09),COMPLETED_VERIFIED,Evaluated in Protocol B (CUDA)
+DL04,TabR,Tabular Deep Learning,Screened M02B/M05,NOT_SELECTED_FOR_PROTOCOL_B,Not selected in Protocol B finalist roster
+DL05,TabM,Tabular Deep Learning,Track I (B08),COMPLETED_VERIFIED,Evaluated in Protocol B
+FM01,TabPFN-3.5,Tabular Foundation Models,Screened M02C/M04,CONDITIONAL_NOT_SELECTED,500-feature limit requires dropping 1 feature
+FM02,TabPFN-3.5-Fast,Tabular Foundation Models,Screened M02C,CONDITIONAL_NOT_SELECTED,Inherits 500-feature limit
+FM03,TabICLv2,Tabular Foundation Models,Track I (B09),COMPLETED_PENDING_ACCEPTANCE,"Recovered in Run 27 (Option F-B, use_amp=auto)"
+FM04,TabDPT,Tabular Foundation Models,Screened M02C/M06,CONDITIONAL_NOT_SELECTED,Targeted 4-condition M06 only; not in Protocol B
+SG01,Vanilla 1D-CNN,Spatial Signal Regression,Screened M02/M04,NOT_SELECTED_FOR_PROTOCOL_B,Superseded by SG03/HY03
+SG02,ResNet-1D,Spatial Signal Regression,Screened M02,NOT_SELECTED_FOR_PROTOCOL_B,Not selected for Protocol B
+SG03,InceptionTime,Spatial Signal Regression,Track I (B10),COMPLETED_VERIFIED,Evaluated in Protocol B
+SG04,LITETime,Spatial Signal Regression,Screened M02,NOT_SELECTED_FOR_PROTOCOL_B,Not selected for Protocol B
+SG05,ROCKET,Spatial Signal Regression,Screened M02/M04/M06,NOT_SELECTED_FOR_PROTOCOL_B,Superseded by SG06 MultiROCKET-HYDRA
+SG06,MultiROCKET-HYDRA,Spatial Signal Regression,Track I (B11),COMPLETED_PENDING_ACCEPTANCE,Fold 0 artifact reloaded in Run 27 (Option S-A)
+HY01,SNV + CatBoost,Custom & Hybrid,Proposed in M01,NOT_EXECUTED_AS_HYBRID,SNV tested via RP02; HY01 not separately run
+HY02,Derivative + Extra Trees,Custom & Hybrid,Proposed in M01,NOT_EXECUTED_AS_HYBRID,Derivative tested via RP03/RP04 in M07A
+HY03,Dual-Stream Multiscale 1D-CNN (v1.1),Custom & Hybrid,"Track II (E06, E11)",COMPLETED_VERIFIED,HY03_SINGLE_RAW (E06) & HY03_DUAL_GATED (E11)
+HY04,CNN + CatBoost,Custom & Hybrid,Proposed in M01,NOT_EXECUTED,Prohibited by D-021E scope freeze
+HY05,Robust Stacking Ensemble,Custom & Hybrid,Proposed in M01,NOT_EXECUTED,Prohibited by D-021E scope freeze
+RF01,Dummy Mean,Reference Benchmarks,Track I (B12),COMPLETED_VERIFIED,Non-informative floor
+RF02,Linear Regression,Reference Benchmarks,Track I (B13),COMPLETED_VERIFIED,Linear parametric baseline
+RF03,AED Original,Reference Benchmarks,Provided in krkCMd (AEDwidth),REFERENCE_ONLY_PLANNED_TRACK,Precomputed column; Reference Track not yet run
+RF04,DLM Pretrained,Reference Benchmarks,Provided in krkCMd (DLMwidth),REFERENCE_ONLY_BLOCKED_TOOLBOX,MATLAB SeriesNetwork requires Deep Learning Toolbox
+RF05,DLM Retrained (15-layer 1D-CNN),Reference Benchmarks,Proposed Reference Track,PLANNED_NOT_AUTHORIZED,Awaits Reference Track authorization

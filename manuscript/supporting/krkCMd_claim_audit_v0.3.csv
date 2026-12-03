@@ -1,0 +1,11 @@
+Claim_ID,Manuscript_Section,Summary_of_Claim,Classification,Verification_Basis,Action_Taken
+C01,Abstract / Intro,Concrete crack width is a quantitative descriptor relevant to structural inspection and durability.,Literature-supported,"[1],[2],[3],[4]",Retained with citations
+C02,Intro (L3),Pixel-overlap segmentation metrics (IoU/Dice) do not guarantee accurate crack-width estimation.,Literature-supported,[3],Retained with exact geometric rationale from [3]
+C03,Intro (L4),"krkCMd contains 19,098 501-point brightness profiles across 4 series and 6 stages at 3.96875 um/px.",Dataset-supported,"[6], comprehensive_audit.json",Verified against data descriptor and audit
+C04,Intro (L5),Tabular DL/FM superiority on general benchmarks does not automatically transfer to crack brightness profiles.,Literature-supported,"[20],[26]",Retained as motivation for empirical benchmark
+C05,Intro (L6),Clean-input accuracy alone does not establish reliability under input degradation.,Literature-supported,"[31],[32],[33]","Scoped as methodological motivation, not empirical proof"
+C06,Intro (L7-L8),Cross-paradigm benchmarking and controlled enhancement attribution remain under-explored for brightness profiles.,Literature-supported,Gap matrix G1-G3,Scoped carefully without 'first-ever' claims
+C07,Intro (L10),"This study investigates multi-paradigm accuracy, robustness, and enhancement trade-offs.",Intended contribution,Prospective neutral wording,No premature winning-model or significance claims
+C08,Methods (2.3),"Protocol A has 12,216 train / 3,060 val / 3,822 test with zero physical group overlap.",Dataset-supported,group_split_manifest.csv,Verified exact counts
+C09,Methods (2.10),"5-fold sensitivity, LOSO, Reference Track, and cluster-aware statistical testing are planned.",Planned procedure,"D-025J, D-025L",Explicitly written in future/planned tense
+C10,Results (3),Numerical model results are withheld pending benchmark closure and formal acceptance.,Methodology description,MAN-03 Section X policy,Section 3 contains explicit draft marker only

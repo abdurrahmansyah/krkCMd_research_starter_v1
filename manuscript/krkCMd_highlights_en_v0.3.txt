@@ -1,0 +1,4 @@
+Benchmarks 22 pipelines across six AI paradigms on 19,098 concrete crack profiles.
+Evaluates clean accuracy vs. robustness under 16 controlled profile degradations.
+Isolates representation, augmentation, and hybrid CNN effects via matched controls.
+Enforces zero-overlap grouped validation to prevent physical-location leakage.

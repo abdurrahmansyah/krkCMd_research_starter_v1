@@ -1,0 +1,10 @@
+Section,Methodological_Component,Status,Evidence_Reference
+2.1-2.2,krkCMd dataset audit & problem formulation,COMPLETED_VERIFIED,reports/tables/comprehensive_audit.json
+2.3,"Protocol A (12,216/3,060/3,822) & Protocol B (3-fold Series+Image CV)",COMPLETED_VERIFIED,reports/tables/group_split_manifest.csv; D-021C
+2.4-2.5,32-candidate screening & HPO (M02-M05C),COMPLETED_VERIFIED,docs/EXPERIMENT_LOG.md (EXP-001..EXP-013)
+2.6,17-condition robustness protocol (CLEAN + P01-P16) for 20/22 pipelines,COMPLETED_VERIFIED,Run 23-25 (M08AF_RUN25_RESEARCHER_ACCEPTANCE_ADDENDUM.md)
+2.6,SG06 fold 0 & FM03 folds 0-2 recovery (22/22 Protocol B closure),COMPLETED_WITH_LIMITATIONS,"Run 27 (EXP-024; completed on disk, pending D-026A acceptance)"
+2.7,Input representations (RP00-RP05) & training augmentation (AU00-AU04),COMPLETED_VERIFIED,M07A/M07B/M08A-C
+2.8,"HY03 v1.1 architecture & M07D matched controls (CD01, AU04_UM01)",COMPLETED_VERIFIED,"M07C-R/M07D (EXP-018, EXP-019)"
+2.9,Evaluation metrics & Pareto frontier computation,COMPLETED_VERIFIED,src/evaluation/metrics.py; Run 25/27
+2.10,"5-fold sensitivity (M08B1), LOSO (M08B2), Reference Track, Cluster Stats (M08C)",PLANNED_NOT_AUTHORIZED,"D-025J, D-025L (manifest verified, execution not authorized)"
