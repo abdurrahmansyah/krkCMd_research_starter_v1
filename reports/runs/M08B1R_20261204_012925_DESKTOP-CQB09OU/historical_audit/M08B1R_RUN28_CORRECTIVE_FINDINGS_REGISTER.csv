@@ -1,0 +1,11 @@
+finding_id,issue,resolved_for_run29
+R28-F01,Hard-coded G01-G06 acceptance flags,True
+R28-F02,Incomplete actual G16 postcommit linkage,True
+R28-F03,Failed-attempt time omitted from cumulative accounting,True
+R28-F04,Incorrect fitting-completion classification,True
+R28-F05,Incomplete integration-level negative test coverage,True
+R28-F06,HY03 loader signature mismatch (missing variant_id),True
+R28-F07,Failure to contain repeated identical HY03 errors,True
+R28-F08,Remaining worker identity and provenance limitations,True
+R28-F09,Incomplete substantive notebook coverage,True
+R28-F10,Complete vs partial prediction-count terminology,True

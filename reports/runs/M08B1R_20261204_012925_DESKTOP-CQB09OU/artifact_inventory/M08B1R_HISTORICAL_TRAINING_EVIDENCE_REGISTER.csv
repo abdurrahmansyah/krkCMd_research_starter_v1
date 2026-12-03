@@ -1,0 +1,6 @@
+recovery_slot_id,configured_epochs,n_fit_rows,batch_size,expected_steps
+E06-F0,50,30528,128,11950
+E06-F1,50,30540,128,11950
+E06-F2,50,30564,128,11950
+E06-F3,50,30624,128,12000
+E06-F4,50,30528,128,11950

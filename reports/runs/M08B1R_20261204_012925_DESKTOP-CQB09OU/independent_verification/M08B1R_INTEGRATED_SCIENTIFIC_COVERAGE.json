@@ -1,0 +1,9 @@
+{
+  "new_accepted_hy03_slots": 0,
+  "new_accepted_hy03_rows": 0,
+  "preserved_run28_complete_pipelines": 10,
+  "preserved_run28_complete_rows": 3246660,
+  "preserved_run28_partial_fm03_rows": 259488,
+  "integrated_total_accepted_rows": 3506148,
+  "coverage_classification": "ORIGINAL_RUN28_COVERAGE_PRESERVED"
+}

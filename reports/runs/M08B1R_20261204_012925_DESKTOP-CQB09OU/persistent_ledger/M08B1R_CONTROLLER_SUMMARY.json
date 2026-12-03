@@ -1,0 +1,35 @@
+{
+  "run_id": "M08B1R_20261204_012925_DESKTOP-CQB09OU",
+  "results": [
+    {
+      "slot_id": "E06-F0",
+      "status": "BLOCKED_FITTED_STATE",
+      "systemic_halt": false,
+      "error": "er.py\", line 141, in main\n    info_a = _verify_loaded_state(model_a, std_a, exp_mean, exp_std)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\PROJECT\\krkCMd_research_starter_v1\\scripts\\m08b1r_hy03_worker.py\", line 64, in _verify_loaded_state\n    mean_ok = abs(float(std_dict[\"mean\"]) - expected_mean) <= 1e-9\n                        ~~~~~~~~^^^^^^^^\nKeyError: 'mean'\n"
+    },
+    {
+      "slot_id": "E06-F1",
+      "status": "BLOCKED_FITTED_STATE",
+      "systemic_halt": false,
+      "error": "er.py\", line 141, in main\n    info_a = _verify_loaded_state(model_a, std_a, exp_mean, exp_std)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\PROJECT\\krkCMd_research_starter_v1\\scripts\\m08b1r_hy03_worker.py\", line 64, in _verify_loaded_state\n    mean_ok = abs(float(std_dict[\"mean\"]) - expected_mean) <= 1e-9\n                        ~~~~~~~~^^^^^^^^\nKeyError: 'mean'\n"
+    },
+    {
+      "slot_id": "E06-F2",
+      "status": "BLOCKED_FITTED_STATE",
+      "systemic_halt": false,
+      "error": "er.py\", line 141, in main\n    info_a = _verify_loaded_state(model_a, std_a, exp_mean, exp_std)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\PROJECT\\krkCMd_research_starter_v1\\scripts\\m08b1r_hy03_worker.py\", line 64, in _verify_loaded_state\n    mean_ok = abs(float(std_dict[\"mean\"]) - expected_mean) <= 1e-9\n                        ~~~~~~~~^^^^^^^^\nKeyError: 'mean'\n"
+    },
+    {
+      "slot_id": "E06-F3",
+      "status": "BLOCKED_FITTED_STATE",
+      "systemic_halt": false,
+      "error": "er.py\", line 141, in main\n    info_a = _verify_loaded_state(model_a, std_a, exp_mean, exp_std)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\PROJECT\\krkCMd_research_starter_v1\\scripts\\m08b1r_hy03_worker.py\", line 64, in _verify_loaded_state\n    mean_ok = abs(float(std_dict[\"mean\"]) - expected_mean) <= 1e-9\n                        ~~~~~~~~^^^^^^^^\nKeyError: 'mean'\n"
+    },
+    {
+      "slot_id": "E06-F4",
+      "status": "BLOCKED_FITTED_STATE",
+      "systemic_halt": false,
+      "error": "er.py\", line 141, in main\n    info_a = _verify_loaded_state(model_a, std_a, exp_mean, exp_std)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\PROJECT\\krkCMd_research_starter_v1\\scripts\\m08b1r_hy03_worker.py\", line 64, in _verify_loaded_state\n    mean_ok = abs(float(std_dict[\"mean\"]) - expected_mean) <= 1e-9\n                        ~~~~~~~~^^^^^^^^\nKeyError: 'mean'\n"
+    }
+  ]
+}

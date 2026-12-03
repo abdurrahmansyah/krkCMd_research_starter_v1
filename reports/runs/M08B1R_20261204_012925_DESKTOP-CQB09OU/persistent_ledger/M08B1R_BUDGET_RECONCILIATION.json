@@ -1,0 +1,10 @@
+{
+  "slots_registered": 5,
+  "slots_accepted": 0,
+  "slots_failed": 5,
+  "loads_started": 10,
+  "loads_completed": 0,
+  "new_predictions_accepted": 0,
+  "cumulative_failed_elapsed_sec": 17.595000000030268,
+  "cumulative_cap_sec": 3000.0
+}

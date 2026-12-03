@@ -1,0 +1,70 @@
+{
+  "archives": [
+    {
+      "archive": "M08B1R_review_package.zip",
+      "archive_name": "M08B1R_review_package.zip",
+      "size_bytes": 567131,
+      "member_count": 73,
+      "manifest_entries": 72,
+      "duplicate_names": false,
+      "zip_test_ok": true,
+      "internal_manifest_verified": true,
+      "sha256": "692b13a94fce14b9f7e2c88dd26ffaa3c5deb68705c7188680f54d24f3f6b6ec"
+    },
+    {
+      "archive": "M08B1R_execution_evidence.zip",
+      "archive_name": "M08B1R_execution_evidence.zip",
+      "size_bytes": 63153,
+      "member_count": 41,
+      "manifest_entries": 40,
+      "duplicate_names": false,
+      "zip_test_ok": true,
+      "internal_manifest_verified": true,
+      "sha256": "7dab295a7710519ef40cc588bb8f4ace37de26c0ecf422c06358e9e4cda5cb8f"
+    },
+    {
+      "archive": "M08B1R_prediction_evidence_HY03.zip",
+      "archive_name": "M08B1R_prediction_evidence_HY03.zip",
+      "size_bytes": 547,
+      "member_count": 2,
+      "manifest_entries": 1,
+      "duplicate_names": false,
+      "zip_test_ok": true,
+      "internal_manifest_verified": true,
+      "sha256": "1b60beda50cb977dd0fb2eb3b8a71978dba1b93b8a53af17503dc1766a88815c"
+    },
+    {
+      "archive": "M08B1R_numerical_probe_evidence.zip",
+      "archive_name": "M08B1R_numerical_probe_evidence.zip",
+      "size_bytes": 1021,
+      "member_count": 3,
+      "manifest_entries": 2,
+      "duplicate_names": false,
+      "zip_test_ok": true,
+      "internal_manifest_verified": true,
+      "sha256": "c2fef8e1165a1a35480e51a7678ebd785f8451df38f0d71c0f0baa020c7d6c7c"
+    },
+    {
+      "archive": "M08B1R_artifact_identity_evidence.zip",
+      "archive_name": "M08B1R_artifact_identity_evidence.zip",
+      "size_bytes": 4161,
+      "member_count": 9,
+      "manifest_entries": 8,
+      "duplicate_names": false,
+      "zip_test_ok": true,
+      "internal_manifest_verified": true,
+      "sha256": "5d92926d6d30f335da6c5a82c5456e0e15692439fd8b59360b8296645d43c27d"
+    },
+    {
+      "archive": "M08B1R_rejected_evidence.zip",
+      "archive_name": "M08B1R_rejected_evidence.zip",
+      "size_bytes": 12938,
+      "member_count": 17,
+      "manifest_entries": 16,
+      "duplicate_names": false,
+      "zip_test_ok": true,
+      "internal_manifest_verified": true,
+      "sha256": "e6717c5aec95f4163e14ecbe4f4c2fa5a78b8c0da443f9199cf6ec1128f0b893"
+    }
+  ]
+}

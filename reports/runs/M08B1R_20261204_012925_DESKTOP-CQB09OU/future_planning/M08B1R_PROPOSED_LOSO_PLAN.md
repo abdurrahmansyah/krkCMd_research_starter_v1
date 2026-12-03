@@ -1,0 +1,3 @@
+# Proposed M08B2 LOSO Plan
+
+- **Status:** `PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION`

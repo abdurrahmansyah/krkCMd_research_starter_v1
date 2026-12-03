@@ -1,0 +1,61 @@
+id,slot_id,event_type,from_state,to_state,event_utc,detail
+1,E06-F0,STATE_TRANSITION,,REGISTERED,2026-12-03T18:31:52.172218+00:00,budget=600.0
+2,E06-F0,STATE_TRANSITION,REGISTERED,RESERVED,2026-12-03T18:31:52.178218+00:00,reserved_sec=600.00
+3,E06-F0,STATE_TRANSITION,RESERVED,ARTIFACT_PROVENANCE_VERIFIED,2026-12-03T18:31:52.185947+00:00,art_sha=2d50692f078f
+4,E06-F0,STATE_TRANSITION,ARTIFACT_PROVENANCE_VERIFIED,LOAD_A_STARTED,2026-12-03T18:31:52.267565+00:00,Worker spawned for Load A & Load B
+5,E06-F0,FAILED_TIMING_RECORDED,LOAD_A_STARTED,BLOCKED_FITTED_STATE,2026-12-03T18:31:55.817475+00:00,"elapsed=3.6410s; er.py"", line 141, in main
+    info_a = _verify_loaded_state(model_a, std_a, exp_mean, exp_std)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\PROJECT\krkCMd_research_starter_v1\scripts\m08b1r_hy03_worker.py"", line 64, in _verify_loaded_state
+    mean_ok = abs(float(std_dict[""mean""]) - expected_mean) <= 1e-9
+                        ~~~~~~~~^^^^^^^^
+KeyError: 'mean'
+"
+6,E06-F1,STATE_TRANSITION,,REGISTERED,2026-12-03T18:31:55.824161+00:00,budget=600.0
+7,E06-F1,STATE_TRANSITION,REGISTERED,RESERVED,2026-12-03T18:31:55.830019+00:00,reserved_sec=600.00
+8,E06-F1,STATE_TRANSITION,RESERVED,ARTIFACT_PROVENANCE_VERIFIED,2026-12-03T18:31:55.836014+00:00,art_sha=ba76186dc440
+9,E06-F1,STATE_TRANSITION,ARTIFACT_PROVENANCE_VERIFIED,LOAD_A_STARTED,2026-12-03T18:31:55.885983+00:00,Worker spawned for Load A & Load B
+10,E06-F1,FAILED_TIMING_RECORDED,LOAD_A_STARTED,BLOCKED_FITTED_STATE,2026-12-03T18:31:59.439113+00:00,"elapsed=3.6100s; er.py"", line 141, in main
+    info_a = _verify_loaded_state(model_a, std_a, exp_mean, exp_std)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\PROJECT\krkCMd_research_starter_v1\scripts\m08b1r_hy03_worker.py"", line 64, in _verify_loaded_state
+    mean_ok = abs(float(std_dict[""mean""]) - expected_mean) <= 1e-9
+                        ~~~~~~~~^^^^^^^^
+KeyError: 'mean'
+"
+11,E06-F2,STATE_TRANSITION,,REGISTERED,2026-12-03T18:31:59.446567+00:00,budget=600.0
+12,E06-F2,STATE_TRANSITION,REGISTERED,RESERVED,2026-12-03T18:31:59.452879+00:00,reserved_sec=600.00
+13,E06-F2,STATE_TRANSITION,RESERVED,ARTIFACT_PROVENANCE_VERIFIED,2026-12-03T18:31:59.457536+00:00,art_sha=196a02a40652
+14,E06-F2,STATE_TRANSITION,ARTIFACT_PROVENANCE_VERIFIED,LOAD_A_STARTED,2026-12-03T18:31:59.531872+00:00,Worker spawned for Load A & Load B
+15,E06-F2,FAILED_TIMING_RECORDED,LOAD_A_STARTED,BLOCKED_FITTED_STATE,2026-12-03T18:32:02.975033+00:00,"elapsed=3.5160s; er.py"", line 141, in main
+    info_a = _verify_loaded_state(model_a, std_a, exp_mean, exp_std)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\PROJECT\krkCMd_research_starter_v1\scripts\m08b1r_hy03_worker.py"", line 64, in _verify_loaded_state
+    mean_ok = abs(float(std_dict[""mean""]) - expected_mean) <= 1e-9
+                        ~~~~~~~~^^^^^^^^
+KeyError: 'mean'
+"
+16,E06-F3,STATE_TRANSITION,,REGISTERED,2026-12-03T18:32:02.986417+00:00,budget=600.0
+17,E06-F3,STATE_TRANSITION,REGISTERED,RESERVED,2026-12-03T18:32:02.993550+00:00,reserved_sec=600.00
+18,E06-F3,STATE_TRANSITION,RESERVED,ARTIFACT_PROVENANCE_VERIFIED,2026-12-03T18:32:02.996296+00:00,art_sha=b56b02cae974
+19,E06-F3,STATE_TRANSITION,ARTIFACT_PROVENANCE_VERIFIED,LOAD_A_STARTED,2026-12-03T18:32:03.058130+00:00,Worker spawned for Load A & Load B
+20,E06-F3,FAILED_TIMING_RECORDED,LOAD_A_STARTED,BLOCKED_FITTED_STATE,2026-12-03T18:32:06.402246+00:00,"elapsed=3.4220s; er.py"", line 141, in main
+    info_a = _verify_loaded_state(model_a, std_a, exp_mean, exp_std)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\PROJECT\krkCMd_research_starter_v1\scripts\m08b1r_hy03_worker.py"", line 64, in _verify_loaded_state
+    mean_ok = abs(float(std_dict[""mean""]) - expected_mean) <= 1e-9
+                        ~~~~~~~~^^^^^^^^
+KeyError: 'mean'
+"
+21,E06-F4,STATE_TRANSITION,,REGISTERED,2026-12-03T18:32:06.411727+00:00,budget=600.0
+22,E06-F4,STATE_TRANSITION,REGISTERED,RESERVED,2026-12-03T18:32:06.417653+00:00,reserved_sec=600.00
+23,E06-F4,STATE_TRANSITION,RESERVED,ARTIFACT_PROVENANCE_VERIFIED,2026-12-03T18:32:06.427609+00:00,art_sha=fd0515d769d6
+24,E06-F4,STATE_TRANSITION,ARTIFACT_PROVENANCE_VERIFIED,LOAD_A_STARTED,2026-12-03T18:32:06.493052+00:00,Worker spawned for Load A & Load B
+25,E06-F4,FAILED_TIMING_RECORDED,LOAD_A_STARTED,BLOCKED_FITTED_STATE,2026-12-03T18:32:09.831420+00:00,"elapsed=3.4060s; er.py"", line 141, in main
+    info_a = _verify_loaded_state(model_a, std_a, exp_mean, exp_std)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\PROJECT\krkCMd_research_starter_v1\scripts\m08b1r_hy03_worker.py"", line 64, in _verify_loaded_state
+    mean_ok = abs(float(std_dict[""mean""]) - expected_mean) <= 1e-9
+                        ~~~~~~~~^^^^^^^^
+KeyError: 'mean'
+"

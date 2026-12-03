@@ -1,0 +1,105 @@
+{
+  "run_id": "M08B1R_20261204_012925_DESKTOP-CQB09OU",
+  "parent_run_id": "M08B1_20261203_163201_DESKTOP-CQB09OU",
+  "original_attempt_id": "HY03_SINGLE_RAW__RP00__AU04_UM01__F2__attempt_001",
+  "attempt_id": "E06-F2__attempt_001",
+  "slot_id": "E06-F2",
+  "pipeline_id": "HY03_SINGLE_RAW__RP00__AU04_UM01",
+  "fold_id": 2,
+  "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08B1_20261203_163201_DESKTOP-CQB09OU\\fitted_artifacts\\HY03_SINGLE_RAW__RP00__AU04_UM01__F2.pt",
+  "expected_artifact_sha256": "196a02a4065291ff5f23961c25d456ccc584081e2c51137c52189ad3c19622f0",
+  "variant_id": "HY03-V01",
+  "expected_y_mean": 157.90311507328883,
+  "expected_y_std": 147.58433670234595,
+  "probe_npz_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08AF_20261202_141256_DESKTOP-CQB09OU\\synthetic_data\\tier_S_probe.npz",
+  "expected_probe_sha256": "B7861F856AB0180B782671ECE4CF7D522F047DAF83206643D96F249BDA9FD3B8",
+  "eval_matrices": [
+    {
+      "condition_id": "CLEAN",
+      "new_matrix_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08B1_20261203_163201_DESKTOP-CQB09OU\\evaluation_repartition\\eval_label_free\\fold_2__CLEAN.npz",
+      "new_file_sha256": "ce48747eb6318d5172fd20e6beb1e229daf58fd1810899545cce4ff40e50c939"
+    },
+    {
+      "condition_id": "P01_bright_m20",
+      "new_matrix_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08B1_20261203_163201_DESKTOP-CQB09OU\\evaluation_repartition\\eval_label_free\\fold_2__P01_bright_m20.npz",
+      "new_file_sha256": "cf21b60bd43aff25bc72028c408edb2aa841f8971b6f9d14084966730b79f48c"
+    },
+    {
+      "condition_id": "P02_bright_p20",
+      "new_matrix_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08B1_20261203_163201_DESKTOP-CQB09OU\\evaluation_repartition\\eval_label_free\\fold_2__P02_bright_p20.npz",
+      "new_file_sha256": "f860615bc2f34d2ce73f54f6bd191c7a42356bb809f2d630cac0b01c0ceb60d8"
+    },
+    {
+      "condition_id": "P03_contrast_08",
+      "new_matrix_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08B1_20261203_163201_DESKTOP-CQB09OU\\evaluation_repartition\\eval_label_free\\fold_2__P03_contrast_08.npz",
+      "new_file_sha256": "f9a471299456d1cac7a60e58180fe15e05e1bd104b7ac427de0b2ddb31aa7ed6"
+    },
+    {
+      "condition_id": "P04_contrast_12",
+      "new_matrix_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08B1_20261203_163201_DESKTOP-CQB09OU\\evaluation_repartition\\eval_label_free\\fold_2__P04_contrast_12.npz",
+      "new_file_sha256": "0bfe70d16402356aaf9b8527fc8c340e3702fcee65523823cdbafe9aad7578af"
+    },
+    {
+      "condition_id": "P05_gnoise_5",
+      "new_matrix_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08B1_20261203_163201_DESKTOP-CQB09OU\\evaluation_repartition\\eval_label_free\\fold_2__P05_gnoise_5.npz",
+      "new_file_sha256": "66fd514345d20597b8c447a4c6a9d42d700446c8611edf14f59ae26f73cb26e0"
+    },
+    {
+      "condition_id": "P06_gnoise_10",
+      "new_matrix_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08B1_20261203_163201_DESKTOP-CQB09OU\\evaluation_repartition\\eval_label_free\\fold_2__P06_gnoise_10.npz",
+      "new_file_sha256": "814c6fdd390f9444f9fd9c3f306793cfdea1ce6918bf5227dac479593ec997fc"
+    },
+    {
+      "condition_id": "P07_gsmooth_1",
+      "new_matrix_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08B1_20261203_163201_DESKTOP-CQB09OU\\evaluation_repartition\\eval_label_free\\fold_2__P07_gsmooth_1.npz",
+      "new_file_sha256": "786e6879ca05c958839d5c8d77acc8cb7a5d6b3567b82dee17489cec4f51f01d"
+    },
+    {
+      "condition_id": "P08_bright_m40",
+      "new_matrix_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08B1_20261203_163201_DESKTOP-CQB09OU\\evaluation_repartition\\eval_label_free\\fold_2__P08_bright_m40.npz",
+      "new_file_sha256": "d32dfc40d3cd05e40a44d2d33be3b4e6a1c4066912158987f1eb5dea78d01e10"
+    },
+    {
+      "condition_id": "P09_bright_p40",
+      "new_matrix_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08B1_20261203_163201_DESKTOP-CQB09OU\\evaluation_repartition\\eval_label_free\\fold_2__P09_bright_p40.npz",
+      "new_file_sha256": "34f9a1bcc71ed558815630bcc353884c50d5b124c422190a16fc0f6f2bb26124"
+    },
+    {
+      "condition_id": "P10_contrast_06",
+      "new_matrix_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08B1_20261203_163201_DESKTOP-CQB09OU\\evaluation_repartition\\eval_label_free\\fold_2__P10_contrast_06.npz",
+      "new_file_sha256": "79461cd1222899101ac2d7b1537effc642c9572663edf7308ed508aa82855457"
+    },
+    {
+      "condition_id": "P11_gamma_07",
+      "new_matrix_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08B1_20261203_163201_DESKTOP-CQB09OU\\evaluation_repartition\\eval_label_free\\fold_2__P11_gamma_07.npz",
+      "new_file_sha256": "10a28f2abc5ba5b9ea2cb0cac0ded99144c17ea231565aee4046d8013c1497bd"
+    },
+    {
+      "condition_id": "P12_gamma_15",
+      "new_matrix_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08B1_20261203_163201_DESKTOP-CQB09OU\\evaluation_repartition\\eval_label_free\\fold_2__P12_gamma_15.npz",
+      "new_file_sha256": "4a1d3d16c7a5e72c9ece37a338e2b47811f812da50d959ddc5723c7a0b52653d"
+    },
+    {
+      "condition_id": "P13_illum_grad_20",
+      "new_matrix_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08B1_20261203_163201_DESKTOP-CQB09OU\\evaluation_repartition\\eval_label_free\\fold_2__P13_illum_grad_20.npz",
+      "new_file_sha256": "6ca82c454cd9ebe0fac4307275e9db87783fae796fc9783999b4ff459a8cd70c"
+    },
+    {
+      "condition_id": "P14_impulse_002",
+      "new_matrix_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08B1_20261203_163201_DESKTOP-CQB09OU\\evaluation_repartition\\eval_label_free\\fold_2__P14_impulse_002.npz",
+      "new_file_sha256": "2626ddda224cb71962cc6bc4150cfd8f021246c56c22bc0e25751ccc1500c37d"
+    },
+    {
+      "condition_id": "P15_downsample_4",
+      "new_matrix_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08B1_20261203_163201_DESKTOP-CQB09OU\\evaluation_repartition\\eval_label_free\\fold_2__P15_downsample_4.npz",
+      "new_file_sha256": "0274f6b0726b52eaa6df6ac957ae7f89620097645aadb9fffcc9f3958cb22ee6"
+    },
+    {
+      "condition_id": "P16_combined",
+      "new_matrix_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08B1_20261203_163201_DESKTOP-CQB09OU\\evaluation_repartition\\eval_label_free\\fold_2__P16_combined.npz",
+      "new_file_sha256": "9ccc6f47d3ec50bfbbc807a11963188173838c78691f3dcafd813050662c4564"
+    }
+  ],
+  "attempt_dir": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08B1R_20261204_012925_DESKTOP-CQB09OU\\attempts\\E06-F2\\attempt_001",
+  "source_manifest_sha256": "93cd44acc157fce70665ce9899eb791b28df8ff6963660606d7d790617b37656"
+}

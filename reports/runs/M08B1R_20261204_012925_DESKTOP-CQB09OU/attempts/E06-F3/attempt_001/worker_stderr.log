@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\PROJECT\krkCMd_research_starter_v1\scripts\m08b1r_hy03_worker.py", line 268, in <module>
+    main()
+  File "C:\PROJECT\krkCMd_research_starter_v1\scripts\m08b1r_hy03_worker.py", line 141, in main
+    info_a = _verify_loaded_state(model_a, std_a, exp_mean, exp_std)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\PROJECT\krkCMd_research_starter_v1\scripts\m08b1r_hy03_worker.py", line 64, in _verify_loaded_state
+    mean_ok = abs(float(std_dict["mean"]) - expected_mean) <= 1e-9
+                        ~~~~~~~~^^^^^^^^
+KeyError: 'mean'

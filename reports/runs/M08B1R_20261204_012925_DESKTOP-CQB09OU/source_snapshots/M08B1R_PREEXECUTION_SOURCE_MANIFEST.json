@@ -1,0 +1,13 @@
+{
+  "frozen_sources": {
+    "scripts\\run_m08b1r_controller.py": "765109ce73ace046a30308dccbd1c66288cf56dc0a6b1f362c29bf151b1b7418",
+    "scripts\\m08b1r_hy03_worker.py": "f3da27b0cf92553832acdc041441e83f8f81e0d0468914c4352146d5701056e6",
+    "scripts\\m08b1r_scoring_worker.py": "ab73e591bf1f13484213ffa85704bb3fa9a628c6e49e1a6f8c1d585d6b087ce7",
+    "src\\evaluation\\m08b1r_ledger.py": "bc2a6dd7ccb0117cf16db1f773ad5c99551a2c0b50702a629039f0b2779ac9c1",
+    "src\\evaluation\\m08b1r_gates.py": "298dbbfaa5053b334df306980a9bfcfd96984293b14045a0ea6e7a04292a2ae1",
+    "src\\evaluation\\m07c_hy03_persistence_v1_1.py": "221a437d45890610542834528cb901d13880f24877a2f514eafb3e9f4c67bdbe",
+    "src\\evaluation\\m07c_hy03_persistence.py": "7913307037f33516f77b9911cb8085a8cf8c83c9c10bb5d3241543be70bda892",
+    "src\\models\\hy03_multiscale_cnn_v1_1.py": "530ce81adff037d9096ee1131a2d554788f23a7712918ef9b6b5ef10d184504a",
+    "tests\\test_m08b1r_controller_integration.py": "c2e44565db081c6b5ec8ce385675d562a33fe6041d23a02ab939b28aa0bb3c4e"
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "new_accepted_rows": 0,
+  "reason": "All 5 HY03 recovery slots failed at BLOCKED_FITTED_STATE (KeyError: 'mean')"
+}

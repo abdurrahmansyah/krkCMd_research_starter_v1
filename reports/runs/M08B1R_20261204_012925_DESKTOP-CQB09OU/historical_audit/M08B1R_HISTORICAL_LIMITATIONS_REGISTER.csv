@@ -1,0 +1,3 @@
+limitation_id,description
+L01,Original fitted-object HY03 probe vectors unavailable; qualified Load A vs Load B provenance applies.
+L02,FM03 fold 0 remains FAILED_G08 (0.1241 um > 0.10 um); FM03 remains partial 4/5 folds.

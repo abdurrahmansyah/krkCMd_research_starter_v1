@@ -1,0 +1,13 @@
+{
+  "registered_attempts": 60,
+  "lifecycle_events": 680,
+  "state_counts": {
+    "FINALIZATION_VERIFIED": 54,
+    "FAILED_FITTING_OR_CONTEXT": 5,
+    "FAILED_G08": 1
+  },
+  "non_fm03_fits_started": 55,
+  "non_fm03_fits_completed": 50,
+  "fm03_total_ctx_completed": 10,
+  "recorded_accepted_elapsed_sec": 20053.231000000233
+}

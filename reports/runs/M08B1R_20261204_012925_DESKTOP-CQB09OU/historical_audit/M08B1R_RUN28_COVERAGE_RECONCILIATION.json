@@ -1,0 +1,10 @@
+{
+  "complete_pipeline_rows": 3246660,
+  "accepted_partial_pipeline_rows": 259488,
+  "total_accepted_rows": 3506148,
+  "rejected_scientific_rows": 0,
+  "missing_hy03_rows": 324666,
+  "missing_fm03_f0_rows": 65178,
+  "total_missing_rows": 389844,
+  "expected_authorized_coverage": 3895992
+}

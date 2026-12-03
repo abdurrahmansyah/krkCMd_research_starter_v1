@@ -1,0 +1,7 @@
+{
+  "pipeline_id": "HY03_SINGLE_RAW__RP00__AU04_UM01",
+  "contract": "Load A vs Load B same-artifact repeatability",
+  "tolerance_um": 1e-05,
+  "max_loads_per_slot": 2,
+  "max_probe_calls_per_slot": 2
+}

@@ -1,0 +1,6 @@
+slot_id,fold_id,training_started,artifact_saved,loader_exception,classification
+HY03_SINGLE_RAW__RP00__AU04_UM01__F0,0,True,True,TypeError: load_hy03_v11_artifact() missing 1 required positional argument: 'variant_id',FITTED_ARTIFACT_PERSISTED_RELOAD_INVOCATION_FAILED
+HY03_SINGLE_RAW__RP00__AU04_UM01__F1,1,True,True,TypeError: load_hy03_v11_artifact() missing 1 required positional argument: 'variant_id',FITTED_ARTIFACT_PERSISTED_RELOAD_INVOCATION_FAILED
+HY03_SINGLE_RAW__RP00__AU04_UM01__F2,2,True,True,TypeError: load_hy03_v11_artifact() missing 1 required positional argument: 'variant_id',FITTED_ARTIFACT_PERSISTED_RELOAD_INVOCATION_FAILED
+HY03_SINGLE_RAW__RP00__AU04_UM01__F3,3,True,True,TypeError: load_hy03_v11_artifact() missing 1 required positional argument: 'variant_id',FITTED_ARTIFACT_PERSISTED_RELOAD_INVOCATION_FAILED
+HY03_SINGLE_RAW__RP00__AU04_UM01__F4,4,True,True,TypeError: load_hy03_v11_artifact() missing 1 required positional argument: 'variant_id',FITTED_ARTIFACT_PERSISTED_RELOAD_INVOCATION_FAILED

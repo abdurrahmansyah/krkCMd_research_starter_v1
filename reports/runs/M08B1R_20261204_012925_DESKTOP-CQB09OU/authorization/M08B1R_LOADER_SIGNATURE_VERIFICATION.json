@@ -1,0 +1,9 @@
+{
+  "function": "load_hy03_v11_artifact",
+  "parameters": [
+    "artifact_path",
+    "variant_id",
+    "device"
+  ],
+  "verified": true
+}

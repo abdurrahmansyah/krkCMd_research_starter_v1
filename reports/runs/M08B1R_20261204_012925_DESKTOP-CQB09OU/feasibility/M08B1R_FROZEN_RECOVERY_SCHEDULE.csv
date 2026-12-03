@@ -1,0 +1,6 @@
+order_idx,slot_id,fold_id,attempt_cap_sec,expected_predictions
+1,E06-F0,0,600.0,65178
+2,E06-F1,1,600.0,65076
+3,E06-F2,2,600.0,64872
+4,E06-F3,3,600.0,64362
+5,E06-F4,4,600.0,65178

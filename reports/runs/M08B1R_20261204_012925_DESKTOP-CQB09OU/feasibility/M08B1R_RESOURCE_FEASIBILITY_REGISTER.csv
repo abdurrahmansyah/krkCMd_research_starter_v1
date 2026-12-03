@@ -1,0 +1,6 @@
+slot_id,fold_id,est_runtime_sec,attempt_cap_sec,feasible
+E06-F0,0,25.0,600.0,True
+E06-F1,1,25.0,600.0,True
+E06-F2,2,25.0,600.0,True
+E06-F3,3,25.0,600.0,True
+E06-F4,4,25.0,600.0,True

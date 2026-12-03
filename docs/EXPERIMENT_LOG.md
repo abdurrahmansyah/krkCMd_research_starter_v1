@@ -400,3 +400,26 @@ Append-only log. Do not rewrite old results.
   - Rankings & Pareto Frontier C5 (`5` members: `ML01__RP00__AU00`, `ML02__RP00__AU00`, `ML01__RP05__AU03`, `ML01__RP05__AU01`, `ML01__RP05__AU02`) remained consistent across all comparable pipelines (`E03/E04/E05/E07/E08/E10/B02/E09` improved slightly on CLEAN by `-0.07` to `-0.40 µm`; `B11 SG06` retained `P14_impulse_002` sensitivity `175.9583 µm`).
 - Verification & Deliverables: `env_unchanged=True` (`9/9`), historical files unchanged; `25` PNG+SVG figures & `15_M08B1_five_fold_grouped_sensitivity_analysis.ipynb` (`.html` `299,479` B) executed on `krkcmd-research-newpc`; `M08B1_review_package.zip`, `M08B1_execution_evidence.zip`, `M08B1_numerical_probe_evidence.zip`, `M08B1_data_identity_evidence.zip`, `M08B1_prediction_evidence_*.zip` (5 splits), and `M08B1_rejected_evidence.zip` verified with `INTERNAL_SHA256_MANIFEST.csv`; proposed `M08B2`/LOSO, Reference Track, and `M08C` plans marked `PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION`.
 - Next: Stop cleanly (`D-026L`) and await explicit researcher review before `M08B2` (LOSO), Reference Track, `M08C`, or any corrective re-authorization.
+
+## EXP-026 — Milestone M08B1-R: Bounded HY03 Existing-Artifact Recovery, Executable Corrective Closure and Integrated Five-Fold Sensitivity Analysis
+- Date: 2026-12-04
+- Run ID: `M08B1R_20261204_012925_DESKTOP-CQB09OU`
+- Parent Run: `M08B1_20261203_163201_DESKTOP-CQB09OU` (`PARTIAL_SCIENTIFIC_COVERAGE`)
+- Status:
+  - Corrective Infrastructure: `PARTIAL_WITH_DOCUMENTED_LIMITATIONS`
+  - Artifact Eligibility (Pre-Load): `ALL_FIVE_ELIGIBLE`
+  - HY03 Recovery Coverage: `FAILED` (`0/5` folds accepted, `0` new scientific predictions)
+  - Integrated Five-Fold Coverage: `ORIGINAL_RUN28_COVERAGE_PRESERVED` (`10/12` complete pipelines `3,246,660` rows + `4/5` `FM03` `259,488` rows = `3,506,148` accepted rows)
+  - Overall Run 29: `FAILED`
+- Approved Governance: `D-027A–D-027L` (`docs/DECISIONS.md`).
+- Historical Run 28 Audit & Reconciliation (`D-027D`, `D-027F`, `D-027I`):
+  - Verified all `10` Run 28 ZIPs (`1,501` entries, `1,491` internal checksums); audited `m08b1_scientific_budget.sqlite` read-only (`60` attempts, `54` `FINALIZATION_VERIFIED`, `5` `FAILED_FITTING_OR_CONTEXT`, `1` `FAILED_G08`).
+  - Reconciled Run 28 failed-attempt timestamps (`DERIVED_FROM_RECORDED_TIMESTAMPS`), HY03 fitting completion (`FITTED_ARTIFACT_PERSISTED_RELOAD_INVOCATION_FAILED`), and probe availability (`ORIGINAL_FITTED_OBJECT_PROBE_NOT_AVAILABLE`); preserved `FM03` fold 0 `FAILED_G08` (`0.1241 µm > 0.10 µm`).
+  - Verified all `5` original `HY03` `.pt` binaries, `AU04` matrices, expected `TargetStandardizer` stats (`float64`, `ddof=0`, floor `1e-8`), and `load_hy03_v11_artifact` signature (`artifact_path, variant_id, device`).
+- Corrective Controller & Integration Tests (`D-027E`):
+  - Implemented `m08b1r_ledger.py` (15-state SQLite `m08b1r_recovery_budget.sqlite`, `finally` failed-attempt timing, immutable precommit/tx/postcommit/publication/accounting/disposition records), `m08b1r_gates.py` (evidence-driven `G01–G16`, actual `G16` postcommit linkage), `m08b1r_hy03_worker.py` (no training path), `m08b1r_scoring_worker.py`, and `run_m08b1r_controller.py`; `tests/test_m08b1r_controller_integration.py` `PASS` (`5/5` tests).
+- Bounded Recovery Outcome (`D-027H`, `D-027J`, `D-027L`):
+  - All `5` slots (`E06-F0..F4`) executed `loads_started=2` (`10/10` total load capacity consumed) and failed at `BLOCKED_FITTED_STATE` due to `KeyError: 'mean'` in `_verify_loaded_state` (`TargetStandardizer.to_dict()` uses `mu_train` and `sd_train`).
+  - Measured non-zero failed elapsed times recorded (`3.641s, 3.610s, 3.516s, 3.422s, 3.406s`; total `17.595 s <= 3,000.0 s` cap); `0` automatic retries, `0` refits, `0` FM03 operations.
+- Verification & Deliverables: `env_unchanged=True` (`9/9`), protected historical files unchanged; `5` figures (`PNG`+`SVG`) and executed `16_M08B1R_hy03_artifact_recovery_and_integrated_sensitivity.ipynb` (+ `.html`) generated on `krkcmd-research-newpc`; `6` verified ZIPs in `for_review/` (`M08B1R_SHA256SUMS.txt`, including `M08B1R_rejected_evidence.zip` and zero-prediction manifest); future `M08B2`/LOSO, Reference Track, and `M08C` plans marked `PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION`.
+- Next: Stop cleanly (`D-027L`) and await explicit researcher review before authorizing a fix-and-rerun for `HY03` (`mu_train`/`sd_train` key alignment + `KeyError` systemic containment) or proceeding to `M08B2` (LOSO).

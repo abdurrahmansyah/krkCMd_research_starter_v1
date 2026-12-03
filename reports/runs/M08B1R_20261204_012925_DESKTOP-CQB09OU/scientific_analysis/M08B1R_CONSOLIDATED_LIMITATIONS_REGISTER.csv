@@ -1,0 +1,4 @@
+limitation_id,description
+L01,All 5 HY03 recovery slots failed in _verify_loaded_state with KeyError: 'mean' (TargetStandardizer.to_dict() uses mu_train/sd_train).
+L02,Zero automatic retries or post-freeze patches were executed per D-027J and D-027L.
+L03,"Original Run 28 10/12 complete pipelines (3,246,660 rows) + 4/5 FM03 (259,488 rows) = 3,506,148 rows remain preserved."

@@ -1,0 +1,6 @@
+fold_id,au04_npz_path,x_sha256_match,y_sha256_match,n_rows
+0,C:\PROJECT\krkCMd_research_starter_v1\reports\runs\M08B1_20261203_163201_DESKTOP-CQB09OU\augmentation\matrices\fold_0__AU04.npz,True,True,30528
+1,C:\PROJECT\krkCMd_research_starter_v1\reports\runs\M08B1_20261203_163201_DESKTOP-CQB09OU\augmentation\matrices\fold_1__AU04.npz,True,True,30540
+2,C:\PROJECT\krkCMd_research_starter_v1\reports\runs\M08B1_20261203_163201_DESKTOP-CQB09OU\augmentation\matrices\fold_2__AU04.npz,True,True,30564
+3,C:\PROJECT\krkCMd_research_starter_v1\reports\runs\M08B1_20261203_163201_DESKTOP-CQB09OU\augmentation\matrices\fold_3__AU04.npz,True,True,30624
+4,C:\PROJECT\krkCMd_research_starter_v1\reports\runs\M08B1_20261203_163201_DESKTOP-CQB09OU\augmentation\matrices\fold_4__AU04.npz,True,True,30528
