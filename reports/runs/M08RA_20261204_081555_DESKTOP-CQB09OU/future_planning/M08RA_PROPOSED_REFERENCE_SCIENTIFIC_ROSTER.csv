@@ -1,0 +1,4 @@
+permanent_id,protocol,max_fits,max_evals,max_predictions,status
+RF03,"Fixed-method matched 19,098 (Clean + P01-P16)",0,17,324666,PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION
+RF04,Fixed pretrained (if MATLAB unblocked) else Stored-only,0,17,324666,PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION
+RF05,Primary 3-fold Protocol B only,3,51,324666,PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION

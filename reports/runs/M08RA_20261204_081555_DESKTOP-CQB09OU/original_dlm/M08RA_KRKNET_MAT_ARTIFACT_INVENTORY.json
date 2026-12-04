@@ -1,0 +1,70 @@
+{
+  "path": "data\\interim\\krkCMd_scripts\\krknet.mat",
+  "size_bytes": 267805,
+  "sha256": "af3668ea17c814c242125e9d8e6aca7984614546266508b82c4dcdef24c894e9",
+  "mat_header": "MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Fri Dec 27 18:32:01 2024",
+  "mcos_blocks": [
+    {
+      "block_index": 0,
+      "offset": 128,
+      "mi_type": 15,
+      "compressed_len": 89,
+      "decompressed_len": 152,
+      "matched_mcos_tokens": [
+        "MCOS",
+        "SeriesNetwork",
+        "krknet"
+      ]
+    },
+    {
+      "block_index": 1,
+      "offset": 225,
+      "mi_type": 15,
+      "compressed_len": 267572,
+      "decompressed_len": 308680,
+      "matched_mcos_tokens": [
+        "AverageImage",
+        "BatchNormalizationLayer",
+        "Convolution2DLayer",
+        "ConvolutionDimIdx",
+        "ConvolveOverTime",
+        "DropoutLayer",
+        "FullyConnectedLayer",
+        "HasUnpoolingOutputs",
+        "ImageInputLayer",
+        "ImageSize",
+        "InputSize",
+        "Layer",
+        "Layers",
+        "MCOS",
+        "MaxPooling2DLayer",
+        "PoolOverTime",
+        "PoolSize",
+        "PoolingDimIdx",
+        "ReLULayer",
+        "RegressionOutputLayer",
+        "SeriesNetwork",
+        "SplitComplexInputs",
+        "batchnorm_1",
+        "batchnorm_2",
+        "batchnorm_3",
+        "conv_1",
+        "conv_2",
+        "conv_3",
+        "dropout",
+        "imageinput",
+        "maxpool_1",
+        "maxpool_2",
+        "nnet.cnn.layer",
+        "nnet.internal.cnn.layer.learnable.initializer.Glorot",
+        "nnet.internal.cnn.layer.learnable.initializer.Ones",
+        "nnet.internal.cnn.layer.learnable.initializer.Zeros",
+        "regressionoutput",
+        "relu_1",
+        "relu_2",
+        "relu_3"
+      ]
+    }
+  ],
+  "extraction_status": "HEADER_AND_MCOS_TOKEN_INSPECTION_ONLY_OPAQUE_WEIGHTS"
+}

@@ -1,0 +1,44 @@
+{
+  "MANwidth": {
+    "dtype": "float64",
+    "missing_count": 0,
+    "finite_count": 19098,
+    "min": 0.0,
+    "max": 813.5938,
+    "mean": 148.87550550319403,
+    "median": 119.0625,
+    "std": 141.78857980773932,
+    "exact_zero_count": 4900,
+    "negative_count": 0,
+    "exact_3_96875_um_pixel_multiple_rate": 1.0,
+    "max_pixel_grid_residual": 1.2598425200849306e-05
+  },
+  "AEDwidth": {
+    "dtype": "float64",
+    "missing_count": 0,
+    "finite_count": 19098,
+    "min": 0.0,
+    "max": 992.1875,
+    "mean": 125.63115754267463,
+    "median": 83.34375,
+    "std": 125.0244024183881,
+    "exact_zero_count": 2054,
+    "negative_count": 0,
+    "exact_3_96875_um_pixel_multiple_rate": 1.0,
+    "max_pixel_grid_residual": 1.2598425200849306e-05
+  },
+  "DLMwidth": {
+    "dtype": "float64",
+    "missing_count": 0,
+    "finite_count": 19098,
+    "min": 0.0,
+    "max": 651.5065,
+    "mean": 147.71744034777547,
+    "median": 117.48725,
+    "std": 137.1472738892249,
+    "exact_zero_count": 1364,
+    "negative_count": 0,
+    "exact_3_96875_um_pixel_multiple_rate": 0.07142109121373966,
+    "max_pixel_grid_residual": 0.4999937007873996
+  }
+}

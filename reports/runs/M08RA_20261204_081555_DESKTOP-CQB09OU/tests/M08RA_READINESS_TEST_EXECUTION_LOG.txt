@@ -1,0 +1,20 @@
+
+test_01_invalid_reference_candidate (tests.test_m08ra_reference_readiness.TestM08RAReferenceReadiness.test_01_invalid_reference_candidate) ... ok
+test_02_unauthorized_actual_data_input (tests.test_m08ra_reference_readiness.TestM08RAReferenceReadiness.test_02_unauthorized_actual_data_input) ... ok
+test_03_invalid_synthetic_job_identity (tests.test_m08ra_reference_readiness.TestM08RAReferenceReadiness.test_03_invalid_synthetic_job_identity) ... ok
+test_04_wrong_input_shape (tests.test_m08ra_reference_readiness.TestM08RAReferenceReadiness.test_04_wrong_input_shape) ... ok
+test_05_missing_source (tests.test_m08ra_reference_readiness.TestM08RAReferenceReadiness.test_05_missing_source) ... ok
+test_06_source_hash_mismatch (tests.test_m08ra_reference_readiness.TestM08RAReferenceReadiness.test_06_source_hash_mismatch) ... ok
+test_07_incorrect_artifact_identity (tests.test_m08ra_reference_readiness.TestM08RAReferenceReadiness.test_07_incorrect_artifact_identity) ... ok
+test_08_invalid_output_units (tests.test_m08ra_reference_readiness.TestM08RAReferenceReadiness.test_08_invalid_output_units) ... ok
+test_09_missing_required_preprocessing_metadata (tests.test_m08ra_reference_readiness.TestM08RAReferenceReadiness.test_09_missing_required_preprocessing_metadata) ... ok
+test_10_nonfinite_output (tests.test_m08ra_reference_readiness.TestM08RAReferenceReadiness.test_10_nonfinite_output) ... ok
+test_11_budget_exhaustion (tests.test_m08ra_reference_readiness.TestM08RAReferenceReadiness.test_11_budget_exhaustion) ... ok
+test_12_duplicate_job_and_13_unauthorized_retry (tests.test_m08ra_reference_readiness.TestM08RAReferenceReadiness.test_12_duplicate_job_and_13_unauthorized_retry) ... ok
+test_14_missing_initialized_ledger (tests.test_m08ra_reference_readiness.TestM08RAReferenceReadiness.test_14_missing_initialized_ledger) ... ok
+test_15_failed_operation_accounting_and_16_systemic_stop (tests.test_m08ra_reference_readiness.TestM08RAReferenceReadiness.test_15_failed_operation_accounting_and_16_systemic_stop) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.184s
+
+OK

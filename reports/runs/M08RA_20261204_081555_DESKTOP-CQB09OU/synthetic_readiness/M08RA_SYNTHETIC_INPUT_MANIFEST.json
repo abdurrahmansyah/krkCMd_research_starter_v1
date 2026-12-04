@@ -1,0 +1,42 @@
+{
+  "generation_algorithm": "deterministic_gaussian_step_valley_synthetic_v1",
+  "seed": 3101,
+  "npz_sha256": "9bf87982532519c09f342ed28679c302ea3a7382b9c96daee6ee336505cbfcd1",
+  "arrays": {
+    "x_aed": {
+      "shape": [
+        18,
+        501
+      ],
+      "dtype": "float64",
+      "sha256": "93a8deeb9f5515956c923c6affa388063086ca4a08312615385dd9cca36fa9b4",
+      "unit": "brightness_0_255"
+    },
+    "x_rf5_tr": {
+      "shape": [
+        32,
+        501
+      ],
+      "dtype": "float32",
+      "sha256": "0032a020265448c66e8a33c138d7b4c7f1a2698df20923998234e19fc4cd9964",
+      "unit": "brightness_0_255"
+    },
+    "y_rf5_tr": {
+      "shape": [
+        32
+      ],
+      "dtype": "float32",
+      "sha256": "4bdc8297900baeb4758cfa602de61fadbce04d989ead1cc8b591a542fb3c7289",
+      "unit": "um"
+    },
+    "x_rf5_pr": {
+      "shape": [
+        8,
+        501
+      ],
+      "dtype": "float32",
+      "sha256": "02ed3d9843ecf17190bb8ffa9bee9f2e91215848d920f1134b7a5791a8c6889a",
+      "unit": "brightness_0_255"
+    }
+  }
+}

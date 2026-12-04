@@ -1,0 +1,4 @@
+permanent_model_id,description,adapter_id,status
+RF03,Original AED analytical measurement method,RF03_AED_ORIGINAL_PORT_V1,READY_AS_QUALIFIED_PORT_CANDIDATE
+RF04,Original pretrained DLM (krknet.mat),RF04_DLM_ORIGINAL_COMPAT_V1,BLOCKED_MATLAB_RUNTIME
+RF05,Architecture-based retrained DLM (15-layer 1D-CNN),RF05_DLM_RETRAIN_ADAPTER_V1,SYNTHETIC_READY_PROCEDURE_REQUIRES_RESEARCHER_DECISION

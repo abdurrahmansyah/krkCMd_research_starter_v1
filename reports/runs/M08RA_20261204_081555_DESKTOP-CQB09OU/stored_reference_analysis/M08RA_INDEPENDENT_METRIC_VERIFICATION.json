@@ -1,0 +1,16 @@
+{
+  "verified": true,
+  "max_discrepancy_um": 0.0,
+  "details": {
+    "RF03_STORED_AEDWIDTH": {
+      "indep_mae_um": 34.05377827783014,
+      "indep_rmse_um": 55.986638400524754,
+      "max_discrepancy_um": 0.0
+    },
+    "RF04_STORED_DLMWIDTH": {
+      "indep_mae_um": 13.855389507907423,
+      "indep_rmse_um": 27.12767405734356,
+      "max_discrepancy_um": 0.0
+    }
+  }
+}

@@ -1,0 +1,6 @@
+step,vba_anchor,python_port
+Parameters,"k=6, resolution=6400, accuracy=5, step=10, brightness_increment=5, rel_increment_threshold=0",AEDParams dataclass
+Stage 0 global min & valley,"If ((i - 2) Mod k) = 0: min_brightness, y_upper, y_lower",_eval_stage0
+Stage 0 outer maxima,"delta_upper/delta_lower loops -> j_upper, j_lower",_find_outer_bounds
+Stage 1..5 lpe & CrackWidth0,For j = j_upper To j_lower; 5 ElseIf CrackWidth0 conditions,_eval_followup_stage
+Unit conversion,(y_lower - y_upper + 1) * 25.4 / resolution * 1000,* 25.4 / 6400 * 1000.0

@@ -1,0 +1,7 @@
+name,path,available,size_bytes,sha256,archive_membership,license
+CrackWidthAED_VBA.txt,data\interim\krkCMd_scripts\CrackWidthAED_VBA.txt,True,11414,e0d05438310b16c45a7a168f9d3fd18014f840135b9e46159365bf35f91ba128,krkCMd_scripts.zip,CC BY 4.0
+CrackWidthDLM_Matlab.m,data\interim\krkCMd_scripts\CrackWidthDLM_Matlab.m,True,956,df523e8a482962646a844b48ceabcf7d65a44ef01d8e845098e4b1f962c60a78,krkCMd_scripts.zip,CC BY 4.0
+Crack_Multi_Intersection_ROI_ImagJ.txt,data\interim\krkCMd_scripts\Crack_Multi_Intersection_ROI_ImagJ.txt,True,3665,30df8598a7ab2ec8931a3ce6196da70b88ccdc77c1c5e82986853649823ef5c4,krkCMd_scripts.zip,CC BY 4.0
+krknet.mat,data\interim\krkCMd_scripts\krknet.mat,True,267805,af3668ea17c814c242125e9d8e6aca7984614546266508b82c4dcdef24c894e9,krkCMd_scripts.zip,CC BY 4.0 (Zenodo krkCMd_scripts.zip)
+krkCMd_scripts.zip,data\raw\krkCMd_scripts.zip,True,273175,8e4c8f527ecef98a6394f302fa894787eed6f35335032c6dca9f76c36875e567,SELF,CC BY 4.0
+krkCMd_table.csv,data\raw\krkCMd_table.csv,True,56292603,ccca7965b225f77d35567573bb557a6e0476122c381e14ab1bda898df9f9b909,Zenodo 14568863,CC BY 4.0

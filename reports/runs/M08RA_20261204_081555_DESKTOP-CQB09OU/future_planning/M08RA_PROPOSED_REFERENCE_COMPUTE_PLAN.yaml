@@ -1,0 +1,9 @@
+status: PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION
+estimates:
+  rf03_clean_and_corrupted_sec: 120
+  rf04_blocked_unless_matlab_installed: true
+  rf05_3fold_fit_and_eval_sec: 1800
+  independent_scoring_and_packaging_sec: 300
+proposed_ceilings:
+  per_attempt_sec: 1800
+  cumulative_sec: 5400

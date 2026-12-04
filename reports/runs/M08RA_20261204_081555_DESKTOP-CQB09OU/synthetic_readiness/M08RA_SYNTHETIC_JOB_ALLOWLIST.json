@@ -1,0 +1,27 @@
+{
+  "RR01": {
+    "candidate_id": "RF03",
+    "purpose": "RF03 synthetic source-grounded port behavior",
+    "ceiling_sec": 300.0
+  },
+  "RR02": {
+    "candidate_id": "RF03",
+    "purpose": "RF03 native VBA vs candidate-port synthetic comparison",
+    "ceiling_sec": 300.0
+  },
+  "RR03": {
+    "candidate_id": "RF04",
+    "purpose": "RF04 original artifact loading and native runtime compatibility",
+    "ceiling_sec": 300.0
+  },
+  "RR04": {
+    "candidate_id": "RF04",
+    "purpose": "RF04 synthetic prediction and numerical compatibility",
+    "ceiling_sec": 450.0
+  },
+  "RR05": {
+    "candidate_id": "RF05",
+    "purpose": "RF05 synthetic architecture, optimization, persistence and reload readiness",
+    "ceiling_sec": 450.0
+  }
+}

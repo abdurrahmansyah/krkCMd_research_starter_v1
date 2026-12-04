@@ -1,0 +1,21 @@
+{
+  "path": "data\\raw\\krkCMd_table.csv",
+  "actual_sha256": "ccca7965b225f77d35567573bb557a6e0476122c381e14ab1bda898df9f9b909",
+  "expected_sha256": "ccca7965b225f77d35567573bb557a6e0476122c381e14ab1bda898df9f9b909",
+  "sha256_match": true,
+  "n_rows": 19098,
+  "n_cols": 510,
+  "has_all_x1_to_x501": true,
+  "n_series_image_groups": 36,
+  "n_series_image_gridline_groups": 3183,
+  "min_stages_per_gridline": 6,
+  "max_stages_per_gridline": 6,
+  "zero_width_man_count": 4900,
+  "positive_width_man_count": 14198,
+  "series_counts": {
+    "CMd_0.23_20mths": 5844,
+    "CMd_0.23_2mths": 3936,
+    "CMd_0.28_20mths": 2292,
+    "CMd_0.28_2mths": 7026
+  }
+}

@@ -1,0 +1,5 @@
+category,label,count,leakage_free
+Category_A,"Historical stored references (AEDwidth, DLMwidth)",2,False
+Category_E_3F,Accepted grouped AI benchmark (3-fold Protocol B),23,True
+Category_E_5F,Accepted grouped AI sensitivity (5-fold M08B1),11,True
+Category_E_LOSO,Accepted grouped AI LOSO (Protocol C M08B2),8,True

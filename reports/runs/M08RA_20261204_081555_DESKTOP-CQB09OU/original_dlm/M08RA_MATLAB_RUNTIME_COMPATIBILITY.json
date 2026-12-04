@@ -1,0 +1,8 @@
+{
+  "matlab_executable": null,
+  "octave_executable": null,
+  "cscript_executable": "C:\\WINDOWS\\system32\\cscript.EXE",
+  "deep_learning_toolbox_available": false,
+  "rf04_disposition": "BLOCKED_MATLAB_RUNTIME",
+  "note": "Neither MATLAB nor Deep Learning Toolbox is installed on this workstation; environment modification is prohibited under D-029I."
+}

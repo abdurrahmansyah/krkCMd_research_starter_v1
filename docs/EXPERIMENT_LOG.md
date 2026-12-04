@@ -445,3 +445,24 @@ Append-only log. Do not rewrite old results.
   - **Generalization Gap (Matched 3-Fold & 5-Fold vs LOSO):** Clean MAE increased by `+0.37` to `+1.20 µm` vs 3-fold and `+0.59` to `+1.36 µm` vs 5-fold across all comparable pipelines, confirming modest, well-behaved cross-series generalization without catastrophic collapse.
 - Verification & Deliverables: `env_unchanged=True` (`9/9`), protected files `100%` matched; `12` PNG+SVG figures & `17_M08B2_loso_generalization_and_robustness_analysis.ipynb` (+ `.html`) executed on `krkcmd-research-newpc`; `10` verified ZIPs in `for_review/` with `M08B2_SHA256SUMS.txt`; future Reference Track & `M08C` plans marked `PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION`.
 - Next: Stop cleanly (`D-028L`) and await explicit researcher review before authorizing Reference Track (`RF03`/`RF04`/`RF05`), `M08C` cluster-aware statistical analysis, or `M09` manuscript finalization.
+
+## EXP-028 — Milestone M08R-A: Original Reference Provenance Audit, Stored-Reference Descriptive Analysis, and Bounded Reproduction Readiness
+- Date: 2026-12-04
+- Run ID: `M08RA_20261204_081555_DESKTOP-CQB09OU`
+- Parent Run: `M08B2_20261204_020217_DESKTOP-CQB09OU` (`COMPLETE_WITH_DOCUMENTED_LIMITATIONS`)
+- Approved Governance: `D-029A–D-029L` (`docs/DECISIONS.md`).
+- Status:
+  - Historical Closure: `COMPLETE_WITH_DOCUMENTED_LIMITATIONS` (Run 30 preserved read-only; AI benchmark `M00–M08B2` formally closed with `13,246,128` accepted predictions)
+  - Stored-Reference Analysis: `COMPLETE` (`19,098` exact observations, `0.0 µm` independent verification discrepancy)
+  - `RF03` Technical Readiness: `READY_AS_QUALIFIED_PORT_CANDIDATE` (`SOURCE_CONFORMANT_PORT_CANDIDATE`; native Excel VBA runtime unavailable)
+  - `RF04` Technical Readiness: `BLOCKED` (`BLOCKED_MATLAB_RUNTIME`; MATLAB & Deep Learning Toolbox unavailable)
+  - `RF05` Technical Readiness: `SYNTHETIC_READY` / `PROCEDURE_REQUIRES_RESEARCHER_DECISION` (`param_count=70,113`, `max_reload_diff_um=0.000e+00`)
+  - Overall Run 31: `COMPLETE_WITH_DOCUMENTED_LIMITATIONS`
+- Provenance & Stored-Reference Findings (`D-029G`, `D-029H`):
+  - Original sources verified: `CrackWidthAED_VBA.txt` (`11,414 B`), `CrackWidthDLM_Matlab.m` (`956 B`), `Crack_Multi_Intersection_ROI_ImagJ.txt` (`3,665 B`), `krknet.mat` (`267,805 B`, MATLAB 5.0 MCOS `SeriesNetwork`, Dec 27 2024), `krkCMd_table.csv` (`19,098 x 510`, SHA-256 `ccca7965...`).
+  - AED `k=6` verified as temporal stack size (`Stage 0..5` per Gridline): `Stage 1..5` reuses `j_upper/j_lower` from `Stage 0`. Pixel calibration `25.4/6400*1000 = 3.96875 µm/px` confirmed (`MANwidth` & `AEDwidth` 100% on `3.96875 µm` grid; `DLMwidth` continuous `single`).
+  - `RF04_STORED_DLMWIDTH`: `TRAINING_OVERLAP_DOCUMENTED` (Jakubowski & Tomczak 2024 trained/evaluated on the 19,098 dataset).
+  - Observation-pooled stored metrics (`N=19,098`): `RF03_STORED_AEDWIDTH` MAE `34.0538 µm`, RMSE `55.9866 µm`, CCC `0.9136`, bias `-23.2443 µm`; `RF04_STORED_DLMWIDTH` MAE `13.8554 µm`, RMSE `27.1277 µm`, CCC `0.9811`, bias `-1.1581 µm`. Matched Protocol B top leakage-free AI `ML01__RP00__AU00` (`14.7992 µm`) is `+0.9438 µm` vs `RF04_STORED_DLMWIDTH` and `-19.2545 µm` vs `RF03_STORED_AEDWIDTH` (`OBSERVED_DESCRIPTIVE_DIFFERENCE`).
+- Synthetic Readiness (`D-029I`): `14/14` fixture tests PASS; `5/5` registered synthetic jobs (`RR01–RR05`, `4.171 s <= 1,800.0 s` cumulative): `RR01` & `RR05` `FINALIZED`, `RR02/RR03/RR04` `BLOCKED`; `0` actual-data fits/inference, `0` retries.
+- Deliverables & Verification: `15` PNG+SVG figures (+ `_data.csv`), executed Notebook 18 (`krkcmd-research-newpc`) + `.html`, `9/9` venvs unchanged, `13/13` existing protected files matched, `5` verified ZIPs in `for_review/` with `INTERNAL_SHA256_MANIFEST.csv` & `M08RA_SHA256SUMS.txt`. Future `M08R-B` & `M08C` plans marked `PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION`.
+- Next: Stop cleanly (`D-029L`) and await explicit researcher authorization for `M08R-B` (`RF03`/`RF05`) and `M08C` statistical analysis.

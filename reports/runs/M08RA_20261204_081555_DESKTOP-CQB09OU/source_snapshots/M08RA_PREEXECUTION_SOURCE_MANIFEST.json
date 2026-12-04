@@ -1,0 +1,10 @@
+{
+  "run_id": "M08RA_20261204_081555_DESKTOP-CQB09OU",
+  "files": {
+    "src\\reference\\aed_original_port_v1.py": "3697303f36011dea925659364632028ac6143b15463d58add4f8b95e35ef2903",
+    "src\\reference\\dlm_original_compat_v1.py": "d2e51c726888b571387217af8be10f493deb98979f99a95ef112ec3f466bd15c",
+    "src\\reference\\rf05_adapter_v1.py": "9eca38327aa23200b9343e2691aedebdfd4d9c32d68592ccf9e9e5a586412117",
+    "src\\reference\\m08ra_synthetic_ledger.py": "9e8f898dbbffd968d3b910097a4155ebee8936b0ebe270293efe50584a9774cf",
+    "tests\\test_m08ra_reference_readiness.py": "3818361b91d824071d13a95c750680c8b5c8c79bcd394f4ff7b00d848e5ac772"
+  }
+}

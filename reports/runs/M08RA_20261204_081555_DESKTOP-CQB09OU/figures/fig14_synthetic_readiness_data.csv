@@ -1,0 +1,6 @@
+job_id,candidate_id,state,disposition,elapsed_sec,note
+RR01,RF03,FINALIZED,SOURCE_CONFORMANT_PORT_CANDIDATE,0.0,18 synthetic profiles finite; Stage 0 & CrackWidth0 verified
+RR02,RF03,BLOCKED,BLOCKED_ORIGINAL_RUNTIME,0.0,Excel VBA runtime unavailable
+RR03,RF04,BLOCKED,BLOCKED_MATLAB_RUNTIME,0.0149999999557621,"krknet.mat verified (267805 B), MATLAB absent"
+RR04,RF04,BLOCKED,BLOCKED_MATLAB_RUNTIME,0.0160000000032596,BLOCKED_MATLAB_RUNTIME: MATLAB and Deep Learning Toolbox are unavailable on this workstation.
+RR05,RF05,FINALIZED,SYNTHETIC_READY,4.14000000001397,"param_count=70113, max_reload_diff_um=0.000e+00"

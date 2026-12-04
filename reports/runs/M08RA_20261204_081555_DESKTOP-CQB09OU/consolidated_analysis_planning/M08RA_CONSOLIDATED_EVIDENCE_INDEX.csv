@@ -1,0 +1,10 @@
+milestone,run_id,category,coverage,available
+M00,M00 (baseline),Historical,Initial baseline,True
+M04A/B,M04A_20261126_145808_DESKTOP-CQB09OU / M04B_20261127_164911_DESKTOP-CQB09OU,Screening,Model screening,True
+M05C,M05C_20261130_113526_DESKTOP-CQB09OU,HPO & Frozen Configs,Frozen configs,True
+M06/M06B,M06_20261130_182450_DESKTOP-CQB09OU / M06B_20261130_205136_DESKTOP-CQB09OU,Comparative Robustness,CLOSED_WITH_DOCUMENTED_LIMITATIONS,True
+M07A-D,M07A..M07D,Track II Enhancement,CLOSED (HY03 v1.1 & augmentation attribution),True
+M08A/AC/AFR,M08A / M08AC / M08AFR,Primary 3-Fold Protocol B,"22/22 complete (7,142,652 rows)",True
+M08B1/B1R,M08B1_20261203_163201_DESKTOP-CQB09OU / M08B1R_20261204_012925_DESKTOP-CQB09OU,5-Fold Sensitivity,"10/12 complete + 4/5 FM03 (3,506,148 rows)",True
+M08B2,M08B2_20261204_020217_DESKTOP-CQB09OU,Protocol C LOSO,"8/8 complete (2,597,328 rows)",True
+M08R-A,M08RA_20261204_081555_DESKTOP-CQB09OU,Reference Provenance & Stored Ref,"19,098 stored AED/DLM + synthetic readiness",True

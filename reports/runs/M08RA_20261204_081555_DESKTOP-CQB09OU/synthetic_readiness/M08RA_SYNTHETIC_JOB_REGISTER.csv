@@ -1,0 +1,6 @@
+job_id,candidate_id,purpose,ceiling_sec
+RR01,RF03,RF03 synthetic source-grounded port behavior,300.0
+RR02,RF03,RF03 native VBA vs candidate-port synthetic comparison,300.0
+RR03,RF04,RF04 original artifact loading and native runtime compatibility,300.0
+RR04,RF04,RF04 synthetic prediction and numerical compatibility,450.0
+RR05,RF05,"RF05 synthetic architecture, optimization, persistence and reload readiness",450.0

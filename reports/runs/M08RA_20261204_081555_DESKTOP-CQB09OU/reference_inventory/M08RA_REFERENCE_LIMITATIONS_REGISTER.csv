@@ -1,0 +1,6 @@
+limitation_id,method,severity,description
+RL01,RF03,MEDIUM,"Native Excel VBA runtime unavailable on workstation; Python port is SOURCE_CONFORMANT_PORT_CANDIDATE, not native VBA verified."
+RL02,RF03,HIGH,AED is k=6 stage-coupled: Stage 1..5 evaluation uses j_upper/j_lower boundaries computed on Stage 0 of the same Gridline stack.
+RL03,RF04,HIGH,MATLAB and Deep Learning Toolbox are unavailable on this workstation (BLOCKED_MATLAB_RUNTIME); krknet.mat is opaque MCOS binary.
+RL04,RF04,HIGH,"TRAINING_OVERLAP_DOCUMENTED: Jakubowski & Tomczak (2024) trained/tested DLM on the same 19,098 krkCMd dataset; stored DLMwidth is not leakage-free."
+RL05,RF05,MEDIUM,RF05 is an architecture-based PyTorch 1D-CNN approximation with historical M05C/M06B procedure discrepancies requiring researcher epoch-policy decision.

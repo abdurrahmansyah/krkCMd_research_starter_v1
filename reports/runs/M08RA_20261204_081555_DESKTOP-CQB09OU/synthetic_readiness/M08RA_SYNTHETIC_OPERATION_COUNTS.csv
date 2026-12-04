@@ -1,0 +1,6 @@
+job_id,candidate_id,ops_executed,actual_data_rows
+RR01,RF03,1,0
+RR02,RF03,0,0
+RR03,RF04,1,0
+RR04,RF04,0,0
+RR05,RF05,1,0

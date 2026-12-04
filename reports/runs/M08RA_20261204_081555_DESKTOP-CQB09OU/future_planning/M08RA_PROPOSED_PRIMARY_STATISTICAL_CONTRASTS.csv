@@ -1,0 +1,7 @@
+contrast_id,pipeline_a,pipeline_b,endpoints,status
+C1,E06 (HY03 Single),E01 (ET Raw),Clean MAE tradeoff & Mean Corrupted MAE,PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION
+C2,E06 (HY03 Single),E07 (ET Mixed),Competitive augmented pipelines,PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION
+C3,E05 (ET Contrast),E01 (ET Raw),Enhancement tradeoff,PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION
+C4,E10 (ET SNV Mixed),E07 (ET Mixed),Representation under mixed aug,PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION
+C5,E09 (RealMLP Noise),E01 (ET Raw),Zero-width reliability,PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION
+C6,B09 (TabICLv2),E01 (ET Raw),Clean accuracy comparison,PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION

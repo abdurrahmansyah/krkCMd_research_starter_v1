@@ -1,0 +1,4 @@
+citation,doi,local_pdf,local_pdf_exists,provenance_note
+"Jakubowski, J. & Tomczak, K. (2024). Deep learning metasensor for crack-width assessment and self-healing evaluation in concrete. Construction and Building Materials, 422, 135768.",10.1016/j.conbuildmat.2024.135768,papers/2024 Deep learning metasensor for crack-width assessment and self-healing evaluation in concrete.pdf,True,DIRECTLY_VERIFIED_FROM_LOCAL_PDF
+"Jakubowski, J. & Tomczak, K. (2025). Dataset for developing deep learning models to assess crack width and self-healing progress in concrete. Scientific Data, 12, 165.",10.1038/s41597-025-04485-z,papers/2025 Dataset for developing deep learning models to assess crack width and self-healing progress in concrete.pdf,True,DIRECTLY_VERIFIED_FROM_LOCAL_PDF
+"Jakubowski, J. & Tomczak, K. (2024/2025). krkCMd Dataset & Scripts Repository.",https://zenodo.org/records/14568863,N/A,False,REFERENCED_IN_DATA_AND_PAPERS_MD

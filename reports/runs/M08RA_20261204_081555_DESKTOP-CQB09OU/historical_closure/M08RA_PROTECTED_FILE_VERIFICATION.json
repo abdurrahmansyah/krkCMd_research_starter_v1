@@ -1,0 +1,112 @@
+{
+  "total_protected": 15,
+  "matched_count": 13,
+  "all_matched": false,
+  "files": [
+    {
+      "path": "C:\\PROJECT\\krkCMd_research_starter_v1\\AGENT.md",
+      "exists": true,
+      "expected_sha256": "14c41e24c9e5d8758376e870afb6b63216ac3772a7140b3e4ad26531a4e7b9d3",
+      "actual_sha256": "14c41e24c9e5d8758376e870afb6b63216ac3772a7140b3e4ad26531a4e7b9d3",
+      "matched": true
+    },
+    {
+      "path": "C:\\PROJECT\\krkCMd_research_starter_v1\\configs\\model_registry.yaml",
+      "exists": true,
+      "expected_sha256": "6b902c8ced47d4bbd7a4fef0176940211b48a4d109108eda9ac06753c6909d11",
+      "actual_sha256": "6b902c8ced47d4bbd7a4fef0176940211b48a4d109108eda9ac06753c6909d11",
+      "matched": true
+    },
+    {
+      "path": "C:\\PROJECT\\krkCMd_research_starter_v1\\data\\raw\\krkCMd_table.csv",
+      "exists": true,
+      "expected_sha256": "ccca7965b225f77d35567573bb557a6e0476122c381e14ab1bda898df9f9b909",
+      "actual_sha256": "ccca7965b225f77d35567573bb557a6e0476122c381e14ab1bda898df9f9b909",
+      "matched": true
+    },
+    {
+      "path": "C:\\PROJECT\\krkCMd_research_starter_v1\\data\\raw\\krkCMd_scripts.zip",
+      "exists": true,
+      "expected_sha256": "8e4c8f527ecef98a6394f302fa894787eed6f35335032c6dca9f76c36875e567",
+      "actual_sha256": "8e4c8f527ecef98a6394f302fa894787eed6f35335032c6dca9f76c36875e567",
+      "matched": true
+    },
+    {
+      "path": "C:\\PROJECT\\krkCMd_research_starter_v1\\data\\interim\\krkCMd_scripts\\CrackWidthAED_VBA.txt",
+      "exists": true,
+      "expected_sha256": "e0d05438310b16c45a7a168f9d3fd18014f840135b9e46159365bf35f91ba128",
+      "actual_sha256": "e0d05438310b16c45a7a168f9d3fd18014f840135b9e46159365bf35f91ba128",
+      "matched": true
+    },
+    {
+      "path": "C:\\PROJECT\\krkCMd_research_starter_v1\\data\\interim\\krkCMd_scripts\\CrackWidthDLM_Matlab.m",
+      "exists": true,
+      "expected_sha256": "df523e8a482962646a844b48ceabcf7d65a44ef01d8e845098e4b1f962c60a78",
+      "actual_sha256": "df523e8a482962646a844b48ceabcf7d65a44ef01d8e845098e4b1f962c60a78",
+      "matched": true
+    },
+    {
+      "path": "C:\\PROJECT\\krkCMd_research_starter_v1\\data\\interim\\krkCMd_scripts\\Crack_Multi_Intersection_ROI_ImagJ.txt",
+      "exists": true,
+      "expected_sha256": "30df8598a7ab2ec8931a3ce6196da70b88ccdc77c1c5e82986853649823ef5c4",
+      "actual_sha256": "30df8598a7ab2ec8931a3ce6196da70b88ccdc77c1c5e82986853649823ef5c4",
+      "matched": true
+    },
+    {
+      "path": "C:\\PROJECT\\krkCMd_research_starter_v1\\data\\interim\\krkCMd_scripts\\krknet.mat",
+      "exists": true,
+      "expected_sha256": "af3668ea17c814c242125e9d8e6aca7984614546266508b82c4dcdef24c894e9",
+      "actual_sha256": "af3668ea17c814c242125e9d8e6aca7984614546266508b82c4dcdef24c894e9",
+      "matched": true
+    },
+    {
+      "path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M03_20261126_132016_DESKTOP-CQB09OU\\M03_PROPOSED_SPLIT_MANIFESTS\\protocol_b_primary_grouped_3fold.csv",
+      "exists": false,
+      "expected_sha256": NaN,
+      "actual_sha256": null,
+      "matched": false
+    },
+    {
+      "path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M03_20261126_132016_DESKTOP-CQB09OU\\M03_PROPOSED_SPLIT_MANIFESTS\\protocol_b_sensitivity_grouped_5fold.csv",
+      "exists": false,
+      "expected_sha256": NaN,
+      "actual_sha256": null,
+      "matched": false
+    },
+    {
+      "path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M03_20261126_132016_DESKTOP-CQB09OU\\M03_PROPOSED_SPLIT_MANIFESTS\\protocol_c_leave_one_series_out.csv",
+      "exists": true,
+      "expected_sha256": "91c4d158981984f8b1841cb0a892850ec01bfbba518bbbc9f172eded7f60838b",
+      "actual_sha256": "91c4d158981984f8b1841cb0a892850ec01bfbba518bbbc9f172eded7f60838b",
+      "matched": true
+    },
+    {
+      "path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08B2_20261204_020217_DESKTOP-CQB09OU\\persistent_ledger\\m08b2_scientific_budget.sqlite",
+      "exists": true,
+      "expected_sha256": "a919e7957dbf3b11dd8b487299b4e146cc3cceef9affe81fffaca9687182ad8c",
+      "actual_sha256": "a919e7957dbf3b11dd8b487299b4e146cc3cceef9affe81fffaca9687182ad8c",
+      "matched": true
+    },
+    {
+      "path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08B2_20261204_020217_DESKTOP-CQB09OU\\synthetic_readiness\\m08b2_synthetic_budget.sqlite",
+      "exists": true,
+      "expected_sha256": "29679184836a0b887c439a53b422d17fccea0d1f6e46a51894eff77f2f8178b3",
+      "actual_sha256": "29679184836a0b887c439a53b422d17fccea0d1f6e46a51894eff77f2f8178b3",
+      "matched": true
+    },
+    {
+      "path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08B1_20261203_163201_DESKTOP-CQB09OU\\persistent_ledger\\m08b1_scientific_budget.sqlite",
+      "exists": true,
+      "expected_sha256": "0cb8feee960c8a648367c4e2efdb13cb3561fee7af9408d6917cf40022a12709",
+      "actual_sha256": "0cb8feee960c8a648367c4e2efdb13cb3561fee7af9408d6917cf40022a12709",
+      "matched": true
+    },
+    {
+      "path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08B1R_20261204_012925_DESKTOP-CQB09OU\\persistent_ledger\\m08b1r_recovery_budget.sqlite",
+      "exists": true,
+      "expected_sha256": "25eaa8111539f5415c2e57cff4ec3fc0a9ca57fd445c9d7bdf8b356fdf21ed53",
+      "actual_sha256": "25eaa8111539f5415c2e57cff4ec3fc0a9ca57fd445c9d7bdf8b356fdf21ed53",
+      "matched": true
+    }
+  ]
+}

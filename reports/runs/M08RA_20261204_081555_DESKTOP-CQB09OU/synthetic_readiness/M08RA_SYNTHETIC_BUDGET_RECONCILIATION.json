@@ -1,0 +1,12 @@
+{
+  "registered_jobs": 5,
+  "attempted_jobs": 5,
+  "finalized_jobs": 2,
+  "blocked_jobs": 3,
+  "failed_jobs": 0,
+  "cumulative_elapsed_sec": 4.170999999972992,
+  "cumulative_cap_sec": 1800.0,
+  "actual_data_scientific_fits": 0,
+  "actual_data_scientific_inference": 0,
+  "automatic_retries": 0
+}

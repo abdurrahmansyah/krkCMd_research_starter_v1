@@ -1,0 +1,5 @@
+milestone,finding,status
+M05C,Historical RF05 numerical failure (unnormalized input/target scale mismatch before RF05DLMNormalizedAdapter),HISTORICAL_FAILURE_PRESERVED
+M06,Metadata-only artifact limitation (state dict not saved for full reload),HISTORICAL_LIMITATION_PRESERVED
+M06B,Recovered PyTorch RF05 with monitor-membership discrepancy and clean-prediction parity failure,HISTORICAL_LIMITATION_PRESERVED
+M08R-A,RF05 future scientific procedure requires researcher decision on fixed-epoch vs grouped monitor epoch-selection,RF05_FUTURE_PROCEDURE_REQUIRES_RESEARCHER_DECISION
