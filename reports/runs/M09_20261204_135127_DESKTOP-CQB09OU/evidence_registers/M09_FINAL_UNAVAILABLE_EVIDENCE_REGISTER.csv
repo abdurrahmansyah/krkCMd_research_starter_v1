@@ -1,0 +1,6 @@
+item,status,reason
+HY03 5-fold predictions,UNAVAILABLE,M08B1 loader error & M08B1-R KeyError: 'mean'
+FM03 5-fold Fold 0,FAILED_G08,Context reconstruction discrepancy 0.1241 > 0.10 um
+RF03 P01-P16 predictions,NOT_AUTHORIZED_HALTED,"CLEAN reproduction gate failed (18,725/19,098 px, 13 boundary stacks)"
+RF04 corrupted DLM predictions,UNAVAILABLE,MATLAB & Deep Learning Toolbox absent
+RF05 Protocol B predictions,BLOCKED_PROCEDURE_IDENTITY,LR schedule conflict (D-030I vs M05C constant 0.001)

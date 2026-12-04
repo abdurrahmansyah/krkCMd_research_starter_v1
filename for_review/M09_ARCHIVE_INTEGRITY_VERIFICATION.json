@@ -1,0 +1,64 @@
+{
+  "run_id": "M09_20261204_135127_DESKTOP-CQB09OU",
+  "environment_verification": {
+    "n_venvs": 9,
+    "n_diffs": 0,
+    "diffs": [],
+    "unchanged": true
+  },
+  "protected_file_verification": {
+    "n_protected": 16,
+    "n_changed": 0,
+    "all_unchanged": true
+  },
+  "archives": [
+    {
+      "zip_name": "M09_bilingual_manuscript_package.zip",
+      "zip_size_bytes": 4060231,
+      "zip_sha256": "bb544be96429203d37dd5d579553da49b54a3bc3747fa023406c18b69b91bbdd",
+      "n_archived_files": 5,
+      "crc_ok": true,
+      "internal_manifest_verified": true
+    },
+    {
+      "zip_name": "M09_publication_assets.zip",
+      "zip_size_bytes": 2166982,
+      "zip_sha256": "1dc68e6346b0179896634ba0635f9202c256e9c7504a1f8fbbe6690155d8e364",
+      "n_archived_files": 36,
+      "crc_ok": true,
+      "internal_manifest_verified": true
+    },
+    {
+      "zip_name": "M09_literature_and_claim_verification.zip",
+      "zip_size_bytes": 35393,
+      "zip_sha256": "f1a7053c7c5403752483ef4f7f35c3926e7616cf25ff5249bf4a3083eb6bcba5",
+      "n_archived_files": 10,
+      "crc_ok": true,
+      "internal_manifest_verified": true
+    },
+    {
+      "zip_name": "M09_consolidated_reproducibility_package.zip",
+      "zip_size_bytes": 1638914,
+      "zip_sha256": "5958902e38b6caa5e0eda9f3081ef986438ef772e4601a0688547c6581fbe132",
+      "n_archived_files": 35,
+      "crc_ok": true,
+      "internal_manifest_verified": true
+    },
+    {
+      "zip_name": "M09_supplementary_scientific_evidence.zip",
+      "zip_size_bytes": 26399,
+      "zip_sha256": "635e705d1ebc279785f7f33e9ec90620fb6d9a01a57c9afe1691fda9cb02e68e",
+      "n_archived_files": 13,
+      "crc_ok": true,
+      "internal_manifest_verified": true
+    },
+    {
+      "zip_name": "M09_review_package.zip",
+      "zip_size_bytes": 4087127,
+      "zip_sha256": "43d1d8cf1acfea1e2795152204020dc4a61df5d3fe9e54a16aebedfab53faef7",
+      "n_archived_files": 20,
+      "crc_ok": true,
+      "internal_manifest_verified": true
+    }
+  ]
+}

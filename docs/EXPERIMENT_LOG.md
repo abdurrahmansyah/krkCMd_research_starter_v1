@@ -510,3 +510,20 @@ Append-only log. Do not rewrite old results.
   - `C6 (B09-E01 CLEAN)`: `+0.1596 µm` | Marg `[-0.2452, 0.5541]` | Bonf `[-0.3960, 0.7098]` -> `INCLUDES_ZERO`
 - Deliverables & Caps: `0` new model fits/inference/predictions, `0` formal p-values/Holm/equivalence tests, `15` PNG+SVG figures (+ `_data.csv`), executed Notebook 20 (`krkcmd-research-newpc`) + `.html`, `9/9` venvs unchanged, `11/11` protected files matched, `5/5` verified ZIPs in `for_review/` with `INTERNAL_SHA256_MANIFEST.csv` & `M08C_SHA256SUMS.txt`. Final `M09` plans marked `PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION`.
 - Next: Stop cleanly (`D-031L`) and await explicit researcher authorization for `M09` consolidated reproducibility & manuscript finalization.
+
+## EXP-031 — Milestone M09: Final Consolidated Scientific Reproducibility, Evidence Reconciliation, Publication Assets, and Bilingual Research Manuscripts
+- Date: 2026-12-04
+- Run ID: `M09_20261204_135127_DESKTOP-CQB09OU`
+- Parent Run: `M08C_20261204_121442_DESKTOP-CQB09OU` (`COMPLETE_WITH_DOCUMENTED_LIMITATIONS`)
+- Approved Governance: `D-032A–D-032L` (`docs/DECISIONS.md`).
+- Execution Classification: `ANALYSIS_ONLY + DOCUMENTATION + LITERATURE_VERIFICATION + MANUSCRIPT_CREATION` (`0` new scientific model fits/inference/predictions/bootstrap draws/formal p-values; `51.297 s <= 7,200.0 s` Stages D–F reconstruction/replay).
+- Status & Verification:
+  - Run 33 Closure & Errata (`D-032A–C`): `COMPLETE_WITH_DOCUMENTED_LIMITATIONS` (`M08C` accepted with documented errata: LOSO `C2` sign corrected `+0.294560 -> -0.638750 µm` obs-pooled / `-0.223129 µm` SB; 5-fold `FM03` vs `E01` common support `15,264` rows `C6 = +0.439580 µm`; LOSO `C5` SB corrected `-3.524037 µm`).
+  - Master Prediction Allowlist & Provenance: `152` outer slots (`66` Primary 3-fold + `54` 5-fold + `32` LOSO) verified; `32/32` permanent model registry IDs documented in `M09_FINAL_32_MODEL_PARTICIPATION_REGISTER.csv` (`14` 3-fold, `6` 5-fold, `5` LOSO, `3` Reference Track).
+  - Computational Reconstruction & Replay: `22` Protocol B pipelines, `11` 5-fold (`10` complete + `FM03` `4/5` folds), `8` LOSO pipelines, `2` stored historical references (`RF03` `34.053778 µm`, `RF04` `13.855390 µm`); `20,000` saved `M08C` draws replayed with `max_replay_disc_um = 3.55e-15 µm`. Integrated Pareto frontier: `["B01 / E01", "B02", "E03", "E04", "E06", "E05"]`.
+  - Literature & Claim Verification: `38` verified references (`[1]–[38]`) in `krkCMd_references_v1.0.bib` / `.csl.json` / `M09_VERIFIED_BIBLIOGRAPHY_REGISTER.csv`; `6` headline claims verified against canonical CSVs.
+  - Publication Assets & Notebook 21: `8` canonical tables (`T1–T8`), `11` high-resolution figures (`300 dpi` PNG + SVG + `_data.csv`), and executed `notebooks/21_M09_consolidated_reproducibility_and_scientific_results.ipynb` (`1,090,823` bytes) + `.html` (`1,342,812` bytes) on kernel `krkcmd-research-newpc`.
+  - Bilingual Manuscripts & QA: `manuscript/final/krkCMd_paper_en_v1.0.docx` (`2,025,181` bytes, `121` paragraphs, `9` tables, `11` embedded figures, `38` refs) and `manuscript/final/krkCMd_paper_id_v1.0.docx` (`2,024,763` bytes, `121` paragraphs, `9` tables, `11` embedded figures, `38` refs), plus `M09_SUPPLEMENTARY_SCIENTIFIC_REPORT.md`, `M09_BILINGUAL_CONSISTENCY_REPORT.md`, and `M09_DOCUMENT_QA_REPORT.md`. Visual PDF rendering: `UNAVAILABLE` (`soffice`/`Word COM` absent).
+  - Packaging & Protected Verification: `9/9` venvs unchanged (`0` diffs), `16/16` protected files unchanged (`0` diffs), `6/6` ZIPs in `for_review/` verified via `testzip()` + `INTERNAL_SHA256_MANIFEST.csv`, plus `M09_ARCHIVE_INTEGRITY_VERIFICATION.json` and `M09_SHA256SUMS.txt`.
+  - Overall Run 34 (`M09`): `COMPLETE_WITH_DOCUMENTED_LIMITATIONS`.
+- Next: Stop cleanly (`D-032L`), deliver `for_review/result_run_34_M09.md`, and await researcher review for manual metadata confirmation (`[Researcher Confirmation Required]`) and journal submission.

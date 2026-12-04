@@ -1,0 +1,11 @@
+{
+  "verified": true,
+  "primary_22_reconstructed": 22,
+  "five_fold_reconstructed": 11,
+  "loso_reconstructed": 8,
+  "saved_draw_replay_max_discrepancy_um": 3.552713678800501e-15,
+  "new_bootstrap_draws": 0,
+  "new_model_fits": 0,
+  "computational_elapsed_sec": 51.29700000002049,
+  "computational_cap_sec": 7200.0
+}

@@ -1,0 +1,10 @@
+
+test_01_find_repo_root_portable (tests.test_m09_consolidated_analysis.TestM09ConsolidatedAnalysis.test_01_find_repo_root_portable) ... ok
+test_02_duplicate_and_target_and_condition_rejection (tests.test_m09_consolidated_analysis.TestM09ConsolidatedAnalysis.test_02_duplicate_and_target_and_condition_rejection) ... ok
+test_03_pareto_unrounded_dominance (tests.test_m09_consolidated_analysis.TestM09ConsolidatedAnalysis.test_03_pareto_unrounded_dominance) ... ok
+test_04_lins_ccc_exact (tests.test_m09_consolidated_analysis.TestM09ConsolidatedAnalysis.test_04_lins_ccc_exact) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.015s
+
+OK

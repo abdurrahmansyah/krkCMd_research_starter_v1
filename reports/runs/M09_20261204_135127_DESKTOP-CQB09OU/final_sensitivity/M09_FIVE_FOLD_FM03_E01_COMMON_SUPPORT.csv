@@ -1,0 +1,2 @@
+protocol,n_obs,excluded_obs,n_zw,fm03_clean_mae_um,e01_clean_mae_um,c6_delta_fm03_minus_e01_um
+Protocol_B5_5Fold_Partial_Support,15264,3834,4073,15.596898068872541,15.15731839215503,0.43957967671751064

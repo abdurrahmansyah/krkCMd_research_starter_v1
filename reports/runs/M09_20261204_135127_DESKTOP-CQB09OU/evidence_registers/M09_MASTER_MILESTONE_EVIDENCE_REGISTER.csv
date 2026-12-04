@@ -1,0 +1,11 @@
+milestone,role,coverage
+M00-M03,"Baseline, registry, env readiness, frozen splits",32 IDs registered; 3/5/LOSO manifests
+M04-M05C,"Screening (23 eligible) & HPO (95 slots, 92 completed, 17,858.169s)",Frozen Track I+II configs
+M06-M06B,Comparative robustness & neural recovery,CLOSED_WITH_DOCUMENTED_LIMITATIONS
+M07A-D,"Representation (RP00-05), Aug (AU00-04), HY03 v1.1, CD01 attribution",CLOSED
+M08A/AC/AFR,Primary Protocol B 3-fold,"22/22 complete (66 slots, 7,142,652 rows)"
+M08B1/B1R,5-fold grouped sensitivity,"10/12 complete + FM03 4/5 (54 slots, 3,506,148 rows)"
+M08B2,Protocol C LOSO,"8/8 complete (32 slots, 2,597,328 rows)"
+M08R-A/B,Reference Track (RF03/RF04/RF05),"CLOSED (stored AED/DLM, RF03 CLEAN failed, RF05 blocked)"
+M08C,"Cluster-aware bootstrap (7 endpoints, 20,000 draws)",COMPLETE_SEVEN_ENDPOINT_FAMILY
+M09,Consolidated reproducibility & bilingual manuscripts,ACTIVE
