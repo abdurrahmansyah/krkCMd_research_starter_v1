@@ -1,0 +1,13 @@
+{
+  "sha256": "ccca7965b225f77d35567573bb557a6e0476122c381e14ab1bda898df9f9b909",
+  "n_obs": 19098,
+  "n_cols": 510,
+  "zero_width": 4900,
+  "positive_width": 14198,
+  "series_counts": {
+    "CMd_0.23_20mths": 5844,
+    "CMd_0.23_2mths": 3936,
+    "CMd_0.28_20mths": 2292,
+    "CMd_0.28_2mths": 7026
+  }
+}

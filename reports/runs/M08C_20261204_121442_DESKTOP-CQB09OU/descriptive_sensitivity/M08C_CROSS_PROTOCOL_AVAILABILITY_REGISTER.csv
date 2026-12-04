@@ -1,0 +1,4 @@
+protocol,endpoints_available,note
+Protocol_B_3Fold,7/7,Primary statistical population
+Protocol_B5_5Fold,"3/7 complete (C3,C4,C5) + C6 partial",HY03 unavailable; FM03 4/5
+Protocol_C_LOSO,7/7 obs-pooled; 6/7 SB,4 held-out Series

@@ -1,0 +1,32 @@
+{
+  "run_id": "M08C_20261204_121442_DESKTOP-CQB09OU",
+  "authorization": "D-031H..D-031K",
+  "endpoints": 7,
+  "schemes": [
+    "STRATIFIED_SERIES_IMAGE_CLUSTER",
+    "UNSTRATIFIED_IMAGE_CLUSTER"
+  ],
+  "draws_per_scheme": 10000,
+  "rng": {
+    "bit_generator": "PCG64",
+    "base_seed": 42,
+    "namespace": 80033,
+    "stratified_seq": [
+      42,
+      80033,
+      1
+    ],
+    "unstratified_seq": [
+      42,
+      80033,
+      2
+    ]
+  },
+  "quantile_method": "linear",
+  "bonferroni_alpha": 0.0071428571428571435,
+  "arithmetic_tolerance_um": {
+    "rtol": 0.0,
+    "atol": 1e-09
+  },
+  "cumulative_cap_sec": 1800.0
+}

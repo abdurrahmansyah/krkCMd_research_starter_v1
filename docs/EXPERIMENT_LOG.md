@@ -487,3 +487,26 @@ Append-only log. Do not rewrite old results.
   - `6` PNG+SVG figures (+ `_data.csv`), executed Notebook 19 (`krkcmd-research-newpc`) + `.html`, `9/9` venvs unchanged, `14/14` protected files matched, `5` verified ZIPs in `for_review/` with `INTERNAL_SHA256_MANIFEST.csv` & `M08RB_SHA256SUMS.txt`.
   - Final proposed `M08C` statistical plan (`7` endpoint contrasts `C1a–C6`, `10,000` paired `Series+Image` cluster bootstrap) marked `PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION`.
 - Next: Stop cleanly (`D-030L`), formally close Reference Track, and await explicit researcher authorization for `M08C`.
+
+## EXP-030 — Milestone M08C: Cluster-Aware Statistical Analysis, Conditional Uncertainty Estimation, Scientific Interpretation, and Final Analysis Closure
+- Date: 2026-12-04
+- Run ID: `M08C_20261204_121442_DESKTOP-CQB09OU`
+- Parent Run: `M08RB_20261204_110854_DESKTOP-CQB09OU` (`COMPLETE_WITH_DOCUMENTED_LIMITATIONS`)
+- Approved Governance: `D-031A–D-031L` (`docs/DECISIONS.md`).
+- Status (Section 113):
+  - Historical Closure: `COMPLETE_WITH_DOCUMENTED_LIMITATIONS` (Run 32 accepted; Reference Track `CLOSED_WITH_ACTUAL_RECORDED_DISPOSITIONS`; scientific model execution `M00–M08R-B` formally closed with `13,246,128` accepted outer AI predictions)
+  - Prediction Evidence Identity: `COMPLETE_VERIFIED` (`7` pipelines x `3` folds x `17` conditions = `2,272,662` rows verified, `0` duplicates, `0` target mismatches)
+  - Statistical Preflight: `COMPLETE_VERIFIED` (`7/7` fixture & negative tests PASS; `1.066e-14 µm` max point-estimate discrepancy)
+  - Statistical Execution: `COMPLETE_SEVEN_ENDPOINT_FAMILY` (`20,000` draws = `10,000` Series-stratified + `10,000` unstratified, `PCG64`, `9.094 s <= 1,800.0 s` cumulative; `0` invalid primary draws; `138` unstratified draws omitted a Series -> `966` invalid secondary Series-balanced slots)
+  - Independent Verification: `COMPLETE_VERIFIED` (`max_loop_discrepancy = 2.84e-14 µm`, `max_row_replay_discrepancy = 2.42e-14 µm <= 1e-9 µm`)
+  - Overall Run 33: `COMPLETE_WITH_DOCUMENTED_LIMITATIONS`
+- Primary Stratified Observation-Pooled Results (`N=10,000`, Marginal 95% & Bonferroni `0.05/7` 99.29% Percentile Intervals):
+  - `C1a (E06-E01 CLEAN)`: `+4.1414 µm` | Marg `[3.0787, 5.2714]` | Bonf `[2.7167, 5.6726]` -> `ENTIRELY_ABOVE_ZERO`
+  - `C1b (E06-E01 Mean Corr)`: `-14.5949 µm` | Marg `[-18.5755, -10.6339]` | Bonf `[-20.4747, -9.2579]` -> `ENTIRELY_BELOW_ZERO`
+  - `C2 (E06-E07 Mean Corr)`: `+0.2946 µm` | Marg `[-0.4347, 0.9418]` | Bonf `[-0.7401, 1.1292]` -> `INCLUDES_ZERO`
+  - `C3 (E05-E01 Mean Corr)`: `-14.9623 µm` | Marg `[-18.8227, -11.1195]` | Bonf `[-20.5678, -9.7718]` -> `ENTIRELY_BELOW_ZERO`
+  - `C4 (E10-E07 Worst Cond)`: `-1.0027 µm` | Marg `[-2.2957, 0.8071]` | Bonf `[-2.8837, 1.3153]` -> `INCLUDES_ZERO`
+  - `C5 (E09-E01 Mean Corr ZW)`: `-2.9109 µm` | Marg `[-3.9695, -1.9753]` | Bonf `[-4.4126, -1.7628]` -> `ENTIRELY_BELOW_ZERO`
+  - `C6 (B09-E01 CLEAN)`: `+0.1596 µm` | Marg `[-0.2452, 0.5541]` | Bonf `[-0.3960, 0.7098]` -> `INCLUDES_ZERO`
+- Deliverables & Caps: `0` new model fits/inference/predictions, `0` formal p-values/Holm/equivalence tests, `15` PNG+SVG figures (+ `_data.csv`), executed Notebook 20 (`krkcmd-research-newpc`) + `.html`, `9/9` venvs unchanged, `11/11` protected files matched, `5/5` verified ZIPs in `for_review/` with `INTERNAL_SHA256_MANIFEST.csv` & `M08C_SHA256SUMS.txt`. Final `M09` plans marked `PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION`.
+- Next: Stop cleanly (`D-031L`) and await explicit researcher authorization for `M09` consolidated reproducibility & manuscript finalization.

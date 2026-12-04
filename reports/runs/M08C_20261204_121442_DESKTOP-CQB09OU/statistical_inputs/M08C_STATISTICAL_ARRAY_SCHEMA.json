@@ -1,0 +1,45 @@
+{
+  "S_shape": [
+    7,
+    17,
+    36
+  ],
+  "N_shape": [
+    36
+  ],
+  "S_dtype": "float64",
+  "models": [
+    "E01",
+    "E05",
+    "E06",
+    "E07",
+    "E09",
+    "E10",
+    "B09"
+  ],
+  "conditions": [
+    "CLEAN",
+    "P01_bright_m20",
+    "P02_bright_p20",
+    "P03_contrast_08",
+    "P04_contrast_12",
+    "P05_gnoise_5",
+    "P06_gnoise_10",
+    "P07_gsmooth_1",
+    "P08_bright_m40",
+    "P09_bright_p40",
+    "P10_contrast_06",
+    "P11_gamma_07",
+    "P12_gamma_15",
+    "P13_illum_grad_20",
+    "P14_impulse_002",
+    "P15_downsample_4",
+    "P16_combined"
+  ],
+  "series_order": [
+    "CMd_0.23_20mths",
+    "CMd_0.23_2mths",
+    "CMd_0.28_20mths",
+    "CMd_0.28_2mths"
+  ]
+}

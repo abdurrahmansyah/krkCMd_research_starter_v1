@@ -1,0 +1,8 @@
+{
+  "verified": true,
+  "pipelines": 7,
+  "conditions": 17,
+  "rows_per_pipeline": 324666,
+  "total_verified_rows": 2272662,
+  "duplicates": 0
+}

@@ -1,0 +1,5 @@
+protocol,complete_pipelines,accepted_rows
+Primary 3-fold Protocol B,22/22,7142652
+5-fold sensitivity,10/12 + FM03 4/5,3506148
+Protocol C LOSO,8/8,2597328
+Total Accepted Outer AI Records,N/A,13246128

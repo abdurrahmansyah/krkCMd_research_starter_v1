@@ -1,0 +1,8 @@
+endpoint_id,model_a,model_b,population,estimand
+C1a,E06,E01,ALL_19098,CLEAN MAE diff (A-B)
+C1b,E06,E01,ALL_19098,"Mean corrupted MAE diff (A-B, P01-P16)"
+C2,E06,E07,ALL_19098,"Mean corrupted MAE diff (A-B, P01-P16)"
+C3,E05,E01,ALL_19098,"Mean corrupted MAE diff (A-B, P01-P16)"
+C4,E10,E07,ALL_19098,Model-specific worst-condition MAE diff (max P01-P16)
+C5,E09,E01,ZERO_WIDTH_4900,"Mean corrupted MAE diff (A-B, MANwidth==0)"
+C6,B09,E01,ALL_19098,CLEAN MAE diff (A-B)

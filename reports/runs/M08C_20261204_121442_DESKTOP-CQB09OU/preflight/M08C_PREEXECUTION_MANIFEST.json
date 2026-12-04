@@ -1,0 +1,9 @@
+{
+  "sources": {
+    "src\\evaluation\\m08c_cluster_statistics.py": "c4886e5b0bc6283b06e511fae3c1229157310dfe67c6b228b1c70f487ab3edc1",
+    "src\\evaluation\\m08c_resampling.py": "404ce3214c3cb9bc05bc0e8b27308ed160e90a6cf23e31ded36960f7cc21bf2d",
+    "src\\evaluation\\m08c_intervals.py": "333827c902098e3d1d71c1a6354411948fe46e8adb940297b93d19d25d0f5349",
+    "src\\evaluation\\m08c_budget.py": "781caef99d9edda6b9393a69a8e4fa54a779e5692bf98d26934183f4ea7295aa",
+    "tests\\test_m08c_statistical_analysis.py": "93f1cde6c36351f0e9c44b458e6a43d5598d5e1faa08143c8e0f3568ce7978d2"
+  }
+}

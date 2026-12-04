@@ -1,0 +1,99 @@
+{
+  "run_id": "M08C_20261204_121442_DESKTOP-CQB09OU",
+  "phase": "after",
+  "total_envs": 9,
+  "unchanged_count": 9,
+  "all_unchanged": true,
+  "environments": [
+    {
+      "venv": ".venv",
+      "exists": true,
+      "python_version": "3.11.9",
+      "package_count": 114,
+      "pip_freeze_sha256": "f5d137a8866f4cff2061f9551b5bd4f4a9d0476ffb6bc986fbcb7614f83ecd04",
+      "pyvenv_cfg_sha256": "8bd9390f04c1b19d01acf0eff61e3520b059d9eebf158fe445dbab51d1f0be48",
+      "status": "OK",
+      "matched_before": true
+    },
+    {
+      "venv": ".venv-boost",
+      "exists": true,
+      "python_version": "3.11.9",
+      "package_count": 52,
+      "pip_freeze_sha256": "10db864d6a32aa2b0abd59ed8d62cacc71c69ee0d83409ec15deb143f98d4f08",
+      "pyvenv_cfg_sha256": "bd8c21f7d792e59f442cdb0bc16a6165ae033ae69a332bbdf4f9b12c9d78c629",
+      "status": "OK",
+      "matched_before": true
+    },
+    {
+      "venv": ".venv-deep",
+      "exists": true,
+      "python_version": "3.11.9",
+      "package_count": 66,
+      "pip_freeze_sha256": "e4cf1cf13caeb9f9b6ad786b9e628355bc77fdb5fc52f439f856d659e2c08a0c",
+      "pyvenv_cfg_sha256": "7551f1be1b9aae3b6620f8beb2560643170741015de5885f6745d7d084938d56",
+      "status": "OK",
+      "matched_before": true
+    },
+    {
+      "venv": ".venv-foundation",
+      "exists": true,
+      "python_version": "3.11.9",
+      "package_count": 83,
+      "pip_freeze_sha256": "48caa5f32e84ef5ca6244b007c0b9a1af3c20c63859d808aa54f7dd44deae884",
+      "pyvenv_cfg_sha256": "29e5fd3281091d17616947ae82cc68a328a519315d1fa92353da1e20125dc56d",
+      "status": "OK",
+      "matched_before": true
+    },
+    {
+      "venv": ".venv-hpo",
+      "exists": true,
+      "python_version": "3.11.9",
+      "package_count": 14,
+      "pip_freeze_sha256": "a9b52a7864c3360abff13007e651501a2063d476c15c3143b5c1eeaf991aeb59",
+      "pyvenv_cfg_sha256": "563448893a69748069fe311ecd4b290647d25cc3c906ebcab693df7c9b51ab4b",
+      "status": "OK",
+      "matched_before": true
+    },
+    {
+      "venv": ".venv-signal-cpu",
+      "exists": true,
+      "python_version": "3.11.9",
+      "package_count": 44,
+      "pip_freeze_sha256": "d35bf0016843a44ba98fb68c3902ae0969d3561f8de52ac46f89ba1bad81d6ad",
+      "pyvenv_cfg_sha256": "0ed7a891db88f26afa8d9eec2bedf4106c2b21f38b263409c443fbbecb38097c",
+      "status": "OK",
+      "matched_before": true
+    },
+    {
+      "venv": ".venv-signal-hydra",
+      "exists": true,
+      "python_version": "3.11.9",
+      "package_count": 52,
+      "pip_freeze_sha256": "346ed4075e210fde6ee1bc3597b582cce4a26b733cd4b162810efbae62153f84",
+      "pyvenv_cfg_sha256": "f1c91db5e8ecff2d5b7d52e568086e2ef9f6049e0b5127122de4547edb7a4304",
+      "status": "OK",
+      "matched_before": true
+    },
+    {
+      "venv": ".venv-signal-tf",
+      "exists": true,
+      "python_version": "3.11.9",
+      "package_count": 70,
+      "pip_freeze_sha256": "2db5addedd767bf57ab3999c13871868929cd71e3b9daeae22d34e016b79060b",
+      "pyvenv_cfg_sha256": "6458342138e009f583944306e7ac089622d65831940f50bcbcab655712c11131",
+      "status": "OK",
+      "matched_before": true
+    },
+    {
+      "venv": ".venv-tabr",
+      "exists": true,
+      "python_version": "3.11.9",
+      "package_count": 64,
+      "pip_freeze_sha256": "01d0afca5dc91148db4f2f436c6e79c693db926e7092fab4fb1a16cfb8c500bc",
+      "pyvenv_cfg_sha256": "bd9a8479386ef8459bfc92facd755042a98b97d2919a73e61a46857b61b813e5",
+      "status": "OK",
+      "matched_before": true
+    }
+  ]
+}

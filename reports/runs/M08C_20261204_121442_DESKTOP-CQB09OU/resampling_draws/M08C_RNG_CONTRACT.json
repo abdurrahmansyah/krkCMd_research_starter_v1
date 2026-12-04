@@ -1,0 +1,23 @@
+{
+  "numpy_version": "2.4.6",
+  "stratified": {
+    "scheme": "STRATIFIED_SERIES_IMAGE_CLUSTER",
+    "seed_seq": [
+      42,
+      80033,
+      1
+    ],
+    "n_draws": 10000,
+    "n_clusters": 36
+  },
+  "unstratified": {
+    "scheme": "UNSTRATIFIED_IMAGE_CLUSTER",
+    "seed_seq": [
+      42,
+      80033,
+      2
+    ],
+    "n_draws": 10000,
+    "n_clusters": 36
+  }
+}

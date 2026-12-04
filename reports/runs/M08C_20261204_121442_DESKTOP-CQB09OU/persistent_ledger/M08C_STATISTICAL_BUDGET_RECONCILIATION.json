@@ -1,0 +1,10 @@
+{
+  "schemes_executed": 2,
+  "stratified_draws": 10000,
+  "unstratified_draws": 10000,
+  "total_draws": 20000,
+  "elapsed_sec": 9.09399999998277,
+  "cap_sec": 1800.0,
+  "new_model_fits": 0,
+  "formal_pvalues": 0
+}

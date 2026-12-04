@@ -1,0 +1,6 @@
+{
+  "verified": true,
+  "max_loop_discrepancy_um": 2.842170943040401e-14,
+  "max_row_replay_discrepancy_um": 2.4202861936828413e-14,
+  "invalid_replicates_total": 966
+}

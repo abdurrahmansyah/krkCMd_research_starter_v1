@@ -1,0 +1,13 @@
+
+test_01_identical_predictions_zero_and_known_clean_diff (tests.test_m08c_statistical_analysis.TestM08CStatisticalAnalysis.test_01_identical_predictions_zero_and_known_clean_diff) ... ok
+test_02_unequal_cluster_weighting_and_multiplicity (tests.test_m08c_statistical_analysis.TestM08CStatisticalAnalysis.test_02_unequal_cluster_weighting_and_multiplicity) ... ok
+test_03_mean_corrupted_excludes_clean_and_c4_model_specific_max (tests.test_m08c_statistical_analysis.TestM08CStatisticalAnalysis.test_03_mean_corrupted_excludes_clean_and_c4_model_specific_max) ... ok
+test_04_c5_zero_denominator_and_missing_series_sb_invalid (tests.test_m08c_statistical_analysis.TestM08CStatisticalAnalysis.test_04_c5_zero_denominator_and_missing_series_sb_invalid) ... ok
+test_05_vectorized_matches_independent_loop (tests.test_m08c_statistical_analysis.TestM08CStatisticalAnalysis.test_05_vectorized_matches_independent_loop) ... ok
+test_06_intervals_quantiles_and_bonferroni (tests.test_m08c_statistical_analysis.TestM08CStatisticalAnalysis.test_06_intervals_quantiles_and_bonferroni) ... ok
+test_07_budget_ledger_guards (tests.test_m08c_statistical_analysis.TestM08CStatisticalAnalysis.test_07_budget_ledger_guards) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.156s
+
+OK

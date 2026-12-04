@@ -1,0 +1,9 @@
+{
+  "family_size": 7,
+  "family_alpha": 0.05,
+  "per_endpoint_alpha": 0.0071428571428571435,
+  "adjusted_level": 0.9928571428571429,
+  "q_lo": 0.0035714285714285718,
+  "q_hi": 0.9964285714285714,
+  "quantile_method": "linear"
+}
