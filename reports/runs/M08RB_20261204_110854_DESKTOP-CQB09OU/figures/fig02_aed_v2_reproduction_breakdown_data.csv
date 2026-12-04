@@ -1,0 +1,7 @@
+category,count
+"Exact Pixel Match
+(<= 0.0001 um)",18725
+"Pixel Mismatch
+(Valid Stack)",295
+"Unsupported
+Worksheet Boundary",78

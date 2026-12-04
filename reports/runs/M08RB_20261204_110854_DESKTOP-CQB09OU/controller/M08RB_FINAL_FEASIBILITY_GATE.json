@@ -1,0 +1,14 @@
+{
+  "RF03": {
+    "eligibility": "ELIGIBLE",
+    "rationale": "AED V2 source-conformant, RB-S01 & RB-S02 PASS, 600s ceiling feasible"
+  },
+  "RF04": {
+    "eligibility": "HISTORICAL_STORED_REFERENCE_ONLY",
+    "rationale": "D-030H stored-only closure"
+  },
+  "RF05": {
+    "eligibility": "BLOCKED_PROCEDURE_IDENTITY",
+    "rationale": "Unresolved LR schedule conflict (D-030I 0.001..0.00001 vs M05C constant 0.001); blocked per Section 42 & Section 3"
+  }
+}

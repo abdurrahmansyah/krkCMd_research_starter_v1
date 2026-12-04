@@ -1,0 +1,9 @@
+{
+  "scientific_attempts_registered": 4,
+  "scientific_fits_executed": 0,
+  "scientific_evals_executed": 1,
+  "preds_generated": 19098,
+  "preds_accepted": 0,
+  "cumulative_elapsed_sec": 2.0,
+  "cumulative_cap_sec": 6000.0
+}

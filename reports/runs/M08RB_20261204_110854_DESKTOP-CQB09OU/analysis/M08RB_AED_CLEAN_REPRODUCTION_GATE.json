@@ -1,0 +1,14 @@
+{
+  "gate_pass": false,
+  "n_total": 19098,
+  "n_valid": 19020,
+  "unsupported_stacks": 13,
+  "exact_px_match_count": 18725,
+  "within_0_0001_um_count": 18725,
+  "mean_abs_discrepancy_um": 0.3824881808622513,
+  "median_abs_discrepancy_um": 0.0,
+  "p90_abs_discrepancy_um": 4.999999998744897e-05,
+  "p95_abs_discrepancy_um": 5.000000001587068e-05,
+  "p99_abs_discrepancy_um": 3.96875,
+  "max_abs_discrepancy_um": 234.15625000000003
+}

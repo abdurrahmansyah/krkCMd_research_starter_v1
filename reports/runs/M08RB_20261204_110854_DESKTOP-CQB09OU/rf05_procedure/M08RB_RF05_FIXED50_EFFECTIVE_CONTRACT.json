@@ -1,0 +1,5 @@
+{
+  "pipeline_id": "RF05__RP00__AU00__FIXED50",
+  "eligibility": "BLOCKED_PROCEDURE_IDENTITY",
+  "reason": "Unresolved LR schedule conflict between D-030I (0.001..0.00001) and historical M05C (constant 0.001)."
+}

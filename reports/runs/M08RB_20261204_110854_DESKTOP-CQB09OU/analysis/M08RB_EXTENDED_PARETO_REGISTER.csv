@@ -1,0 +1,2 @@
+frontier,eligible_members,rf03_eligible,rf04_eligible,rf05_eligible,reason
+AI_Pareto_C_Protocol_B,"E01, E09, E06 (from M08AFR)",False,False,False,"RF03 CLEAN_REPRODUCTION_FAILED, RF04 stored-only, RF05 BLOCKED_PROCEDURE_IDENTITY"

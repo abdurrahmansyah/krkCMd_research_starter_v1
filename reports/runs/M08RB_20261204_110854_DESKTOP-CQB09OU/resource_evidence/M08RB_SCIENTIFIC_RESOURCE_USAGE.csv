@@ -1,0 +1,5 @@
+attempt_id,elapsed_sec,peak_rss_mb,cuda_alloc_mb
+RF05_F0,0.0,,
+RF05_F1,0.0,,
+RF05_F2,0.0,,
+RF03_SCI_ATTEMPT,2.0,,

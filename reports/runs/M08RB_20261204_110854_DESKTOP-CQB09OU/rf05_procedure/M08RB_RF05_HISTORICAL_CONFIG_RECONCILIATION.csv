@@ -1,0 +1,6 @@
+field,d030i_auth,m05c_frozen,reconciled
+optimizer,SGDM,SGD,MATCH
+momentum,0.9,0.9,MATCH
+batch_size,128,128,MATCH
+epochs,fixed 50,max_epochs=50 (early stopping),D030I_SUPERSEDES_EARLY_STOPPING
+lr_schedule,0.001 to 0.00001,constant lr=0.001 (no scheduler),CONFLICT_UNRESOLVED_BLOCKED_PROCEDURE_IDENTITY

@@ -1,0 +1,46 @@
+{
+  "run_id": "M08RB_20261204_110854_DESKTOP-CQB09OU",
+  "all_ok": true,
+  "archives": [
+    {
+      "zip": "M08RB_review_package.zip",
+      "entries": 78,
+      "manifest_entries": 77,
+      "ok": true,
+      "sha256": "bcff74609a7e959ba858cc36581f9fbe626f1f70f427014cc85a0a0a729c8b48",
+      "size_bytes": 1139474
+    },
+    {
+      "zip": "M08RB_execution_source_evidence.zip",
+      "entries": 25,
+      "manifest_entries": 24,
+      "ok": true,
+      "sha256": "1cc86ef1d53e7d6f9cd101e98005c7a50aa8f2dd9c7b02eab8871ec294025112",
+      "size_bytes": 52414
+    },
+    {
+      "zip": "M08RB_synthetic_readiness_evidence.zip",
+      "entries": 8,
+      "manifest_entries": 7,
+      "ok": true,
+      "sha256": "89ff6a7d610919817fa61e1a94d9995461c962b883af18271ae6dace525b8972",
+      "size_bytes": 4706
+    },
+    {
+      "zip": "M08RB_rejected_evidence.zip",
+      "entries": 4,
+      "manifest_entries": 3,
+      "ok": true,
+      "sha256": "2b8be3b1497111f414ad1292e98fcc3c1cf1a979319b2f31838cbf25d7715e74",
+      "size_bytes": 248513
+    },
+    {
+      "zip": "M08RB_corrected_matched_analysis_evidence.zip",
+      "entries": 12,
+      "manifest_entries": 11,
+      "ok": true,
+      "sha256": "95fa441e057f1fa5b9f671425b6ad11a2d08d3362a3409e5bcdf7a1f1116f20e",
+      "size_bytes": 22290
+    }
+  ]
+}

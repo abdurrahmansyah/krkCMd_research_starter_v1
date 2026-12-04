@@ -1,0 +1,12 @@
+{
+  "implementation_id": "RF03_AED_ORIGINAL_PORT_V2",
+  "v2_path": "src\\reference\\aed_original_port_v2.py",
+  "v2_sha256": "cdebd25812b2352a39127cf90014a25697a07a393a229706fc79b021987d97c5",
+  "v1_preserved_sha256": "3697303f36011dea925659364632028ac6143b15463d58add4f8b95e35ef2903",
+  "original_vba_sha256": "e0d05438310b16c45a7a168f9d3fd18014f840135b9e46159365bf35f91ba128",
+  "reproduction_criterion": {
+    "exact_integer_pixel_match": true,
+    "max_abs_um_diff": 0.0001
+  },
+  "complete_attempt_ceiling_sec": 600.0
+}

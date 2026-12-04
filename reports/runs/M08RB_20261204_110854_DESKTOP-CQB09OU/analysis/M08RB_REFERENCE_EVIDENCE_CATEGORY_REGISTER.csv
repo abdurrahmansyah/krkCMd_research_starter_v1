@@ -1,0 +1,8 @@
+category,label,n_methods,leakage_free,corrupted_available
+A,Historical stored AEDwidth,1,False,False
+B,Historical stored DLMwidth,1,False,False
+C,RF03 Port V2 CLEAN diagnostic (rejected),1,True,False
+E,RF05 controlled grouped retraining (BLOCKED_PROCEDURE_IDENTITY),0,False,False
+F,Accepted primary 3-fold AI benchmark (22 unique),22,True,True
+G,Closed 5-fold sensitivity (10 complete + 1 partial FM03),11,True,True
+H,Accepted LOSO AI (8 complete),8,True,True

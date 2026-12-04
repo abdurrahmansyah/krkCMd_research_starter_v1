@@ -1,0 +1,5 @@
+canonical_permanent_id,pipeline_id,role_id,note
+HY03,HY03_SINGLE_RAW__RP00__AU04_UM01,E06,"Single raw, fixed 50 epochs"
+HY03,HY03_DUAL_CONCAT__RP05__AU04,E11,"HY03-V06 dual gated, fixed 100 epochs (DEFINITION_MATCH_PROCEDURE_UNRESOLVED)"
+ML01,ML01__RP00__AU00,B01 / E01,Track I & Track II alias deduplicated
+ML05,ML05__RP00__AU00,B04 / E02,Track I & Track II alias deduplicated

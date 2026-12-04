@@ -1,0 +1,13 @@
+
+test_01_unauthorized_model_and_slot (tests.test_m08rb_controller_integration.TestM08RBControllerIntegration.test_01_unauthorized_model_and_slot) ... ok
+test_02_source_missing_and_hash_mismatch (tests.test_m08rb_controller_integration.TestM08RBControllerIntegration.test_02_source_missing_and_hash_mismatch) ... ok
+test_03_aed_invalid_stage_order_wrong_shape_and_boundary (tests.test_m08rb_controller_integration.TestM08RBControllerIntegration.test_03_aed_invalid_stage_order_wrong_shape_and_boundary) ... ok
+test_04_rf05_missing_preproc_and_g08_token_failures (tests.test_m08rb_controller_integration.TestM08RBControllerIntegration.test_04_rf05_missing_preproc_and_g08_token_failures) ... ok
+test_05_gates_fail_closed_and_aed_clean_block (tests.test_m08rb_controller_integration.TestM08RBControllerIntegration.test_05_gates_fail_closed_and_aed_clean_block) ... ok
+test_06_ledger_lifecycle_duplicate_terminal_mutation_and_budget_exhaustion (tests.test_m08rb_controller_integration.TestM08RBControllerIntegration.test_06_ledger_lifecycle_duplicate_terminal_mutation_and_budget_exhaustion) ... ok
+test_07_missing_ledger_and_crash_before_finalization (tests.test_m08rb_controller_integration.TestM08RBControllerIntegration.test_07_missing_ledger_and_crash_before_finalization) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.154s
+
+OK

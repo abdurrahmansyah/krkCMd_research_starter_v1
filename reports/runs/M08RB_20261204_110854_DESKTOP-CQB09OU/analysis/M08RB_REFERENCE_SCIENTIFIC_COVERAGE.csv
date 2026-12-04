@@ -1,0 +1,4 @@
+candidate,disposition,generated_rows,accepted_rows,conditions_evaluated
+RF03,CLEAN_REPRODUCTION_FAILED,19098,0,1
+RF04,HISTORICAL_STORED_REFERENCE_ONLY,0,0,0
+RF05,BLOCKED_PROCEDURE_IDENTITY,0,0,0

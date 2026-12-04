@@ -1,0 +1,7 @@
+item,vba_line,v1,v2,status
+Right-side delta_lower init,y_lower + step vs y_lower,Started at y_lower + 1,Initialized at y_lower + step - y_lower before j_lower=y_lower+1,CORRECTED
+Left-side delta_upper init,y_upper - step - 1 vs y_upper - 1,Started at j_upper - step,Initialized at y_upper - step - 1 vs y_upper - 1,CORRECTED
+Worksheet boundary,j_upper - step = 2 / j_lower + step = 507,Silent clamp,Explicit UnsupportedWorksheetBoundaryError (no silent clamp/wrap),CORRECTED
+Inner boundary expansion,j - 2 < j_upper / j + 2 > j_lower,j - 1 >= j_upper,Exact j - 2 < j_upper and j + 2 > j_lower,CORRECTED
+Variant/Null semantics,local_extreme_points(0) <> Null,Treated as non-empty list,Exact VBA Null propagation semantics (falsy in If),CORRECTED
+Stage indexing,((i - 2) Mod 6) = 0,Row index mod 6,Explicit Series+Image+Gridline Stack [1..6] -> [0..5],CORRECTED

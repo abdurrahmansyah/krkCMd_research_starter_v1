@@ -1,0 +1,5 @@
+operation,vba_ref,v2_fn
+Stage 1 global min & valley,"Cells(i, 7..507)",_eval_stage0_v2
+Outer bounds j_upper/j_lower,delta_upper/delta_lower loops,_eval_stage0_v2
+Follow-up Stages 2..6,lpe + CrackWidth0,_eval_followup_v2
+Stack validation,k=6 stack,AEDOriginalPortV2.predict_stacks

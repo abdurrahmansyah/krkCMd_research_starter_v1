@@ -1,0 +1,12 @@
+{
+  "pipeline_id": "RF05__RP00__AU00__FIXED50",
+  "permanent_model_id": "RF05",
+  "input_shape": [
+    "B",
+    1,
+    501
+  ],
+  "expected_param_count": 70113,
+  "verified_historical_param_count": 70113,
+  "match": true
+}

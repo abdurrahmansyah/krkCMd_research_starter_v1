@@ -1,0 +1,11 @@
+{
+  "d030i_authorized_endpoints": {
+    "initial_lr": 0.001,
+    "final_lr": 1e-05
+  },
+  "historical_m05c_lr": 0.001,
+  "historical_scheduler_found": false,
+  "conflict_detected": true,
+  "disposition": "BLOCKED_PROCEDURE_IDENTITY",
+  "rationale": "Per Section 42 & Section 3: Historical M05C/M06B PyTorch RF05 used constant lr=0.001 with no scheduler, conflicting with D-030I (0.001 to 0.00001), and no historical schedule shape (linear/cosine/exponential) exists. Scientific execution of RF05 is blocked pending explicit researcher schedule specification."
+}

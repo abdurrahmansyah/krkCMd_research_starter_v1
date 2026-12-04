@@ -1,0 +1,9 @@
+{
+  "manifest_path": "reports\\runs\\M03_20261126_132016_DESKTOP-CQB09OU\\M03_PROPOSED_SPLIT_MANIFESTS\\protocol_b_series_image_3fold.csv",
+  "sha256": "6c4c73640447a90ca69e36b27635504cb2c525d43b1fb18de59c9ea27488ca6a",
+  "heldout_counts": {
+    "0": 6246,
+    "1": 6444,
+    "2": 6408
+  }
+}

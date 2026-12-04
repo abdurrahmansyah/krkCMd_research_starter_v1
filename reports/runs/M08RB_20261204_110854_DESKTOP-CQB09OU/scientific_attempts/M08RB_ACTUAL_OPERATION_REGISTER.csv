@@ -1,0 +1,5 @@
+attempt_id,fits_executed,evals_executed,preds_generated,preds_accepted
+RF05_F0,0,0,0,0
+RF05_F1,0,0,0,0
+RF05_F2,0,0,0,0
+RF03_SCI_ATTEMPT,0,1,19098,0

@@ -1,0 +1,9 @@
+{
+  "rf03_clean_rows_verified": 19098,
+  "rf03_valid_rows": 19020,
+  "rf03_px_match_recomputed": 18725,
+  "rf03_max_discrepancy_recomputed_um": 234.15625000000003,
+  "matches_controller_report": true,
+  "rf03_accepted_predictions": 0,
+  "rf05_accepted_predictions": 0
+}

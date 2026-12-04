@@ -1,0 +1,12 @@
+{
+  "seed": 3201,
+  "npz_sha256": "e6ed45c3828023e22b68b1dbcaabd5d2ccf66fc43b202544f62b250babc9b6e2",
+  "x_rf5_shape": [
+    64,
+    501
+  ],
+  "x_probe_shape": [
+    64,
+    501
+  ]
+}

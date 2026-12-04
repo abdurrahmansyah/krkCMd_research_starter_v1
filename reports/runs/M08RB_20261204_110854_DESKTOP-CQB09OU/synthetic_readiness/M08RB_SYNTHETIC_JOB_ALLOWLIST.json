@@ -1,0 +1,22 @@
+{
+  "RB-S01": {
+    "candidate_id": "RF03",
+    "purpose": "AED V2 source-grounded branch and stack verification",
+    "ceiling_sec": 300.0
+  },
+  "RB-S02": {
+    "candidate_id": "RF03",
+    "purpose": "AED V2 boundary, condition isolation and reproduction-gate fixture",
+    "ceiling_sec": 300.0
+  },
+  "RB-S03": {
+    "candidate_id": "RF05",
+    "purpose": "RF05 exact 70,113-param architecture, preprocessing, SGDM & CUDA persistence",
+    "ceiling_sec": 300.0
+  },
+  "RB-S04": {
+    "candidate_id": "RF05",
+    "purpose": "RF05 worker path, numerical handshake & representative capacity",
+    "ceiling_sec": 300.0
+  }
+}

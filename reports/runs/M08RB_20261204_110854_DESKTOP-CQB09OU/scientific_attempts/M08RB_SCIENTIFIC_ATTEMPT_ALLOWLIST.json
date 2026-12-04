@@ -1,0 +1,22 @@
+{
+  "RF03_SCI_ATTEMPT": {
+    "candidate_id": "RF03",
+    "fold_id": null,
+    "ceiling_sec": 600.0
+  },
+  "RF05_F0": {
+    "candidate_id": "RF05",
+    "fold_id": 0,
+    "ceiling_sec": 1800.0
+  },
+  "RF05_F1": {
+    "candidate_id": "RF05",
+    "fold_id": 1,
+    "ceiling_sec": 1800.0
+  },
+  "RF05_F2": {
+    "candidate_id": "RF05",
+    "fold_id": 2,
+    "ceiling_sec": 1800.0
+  }
+}

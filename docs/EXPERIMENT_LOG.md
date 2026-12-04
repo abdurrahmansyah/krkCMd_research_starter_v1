@@ -466,3 +466,24 @@ Append-only log. Do not rewrite old results.
 - Synthetic Readiness (`D-029I`): `14/14` fixture tests PASS; `5/5` registered synthetic jobs (`RR01–RR05`, `4.171 s <= 1,800.0 s` cumulative): `RR01` & `RR05` `FINALIZED`, `RR02/RR03/RR04` `BLOCKED`; `0` actual-data fits/inference, `0` retries.
 - Deliverables & Verification: `15` PNG+SVG figures (+ `_data.csv`), executed Notebook 18 (`krkcmd-research-newpc`) + `.html`, `9/9` venvs unchanged, `13/13` existing protected files matched, `5` verified ZIPs in `for_review/` with `INTERNAL_SHA256_MANIFEST.csv` & `M08RA_SHA256SUMS.txt`. Future `M08R-B` & `M08C` plans marked `PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION`.
 - Next: Stop cleanly (`D-029L`) and await explicit researcher authorization for `M08R-B` (`RF03`/`RF05`) and `M08C` statistical analysis.
+
+## EXP-029 — Milestone M08R-B: Final Bounded Original Reference Reproduction, Controlled DLM Retraining, and Scientific Reference Track Closure
+- Date: 2026-12-04
+- Run ID: `M08RB_20261204_110854_DESKTOP-CQB09OU`
+- Parent Run: `M08RA_20261204_081555_DESKTOP-CQB09OU` (`COMPLETE_WITH_DOCUMENTED_LIMITATIONS`)
+- Approved Governance: `D-030A–D-030L` (`docs/DECISIONS.md`).
+- Status (Section 119):
+  - Historical Matched-Analysis Correction: `COMPLETE_VERIFIED` (`22` unique approved Protocol B AI definitions = `420,156` CLEAN rows + `2` stored references; `10` complete 5-fold + separate `FM03` `4/5` common support `15,264` rows; `8` complete LOSO; `0` duplicates)
+  - `RF03` (`RF03_AED_ORIGINAL_PORT_V2`): `CLEAN_REPRODUCTION_FAILED` (`18,725/19,098` exact integer pixel matches, `13` stacks `UNSUPPORTED_WORKSHEET_BOUNDARY`, `max_abs_discrepancy_um = 234.15625 µm > 0.0001 µm`; `P01–P16` halted per `D-030G`)
+  - `RF04`: `HISTORICAL_STORED_REFERENCE_ONLY` (`0` new inference/fitting/conversion)
+  - `RF05` (`RF05__RP00__AU00__FIXED50`): `BLOCKED_PROCEDURE_IDENTITY` (unresolved LR schedule conflict between `D-030I` `0.001..0.00001` and `M05C` constant `0.001`; blocked per Section 42 & Section 3)
+  - Infrastructure: `COMPLETE_VERIFIED` (`7/7` integration tests PASS; `4/4` synthetic readiness jobs `RB-S01..RB-S04` `FINALIZATION_VERIFIED` in `8.077 s <= 1,200.0 s`)
+  - Overall Run 32: `COMPLETE_WITH_DOCUMENTED_LIMITATIONS`
+  - Reference Track: `CLOSED_WITH_ACTUAL_RECORDED_DISPOSITIONS`
+- Operation & Budget Reconciliation (`m08rb_scientific_budget.sqlite`):
+  - Registered attempts: `4` (`RF03_SCI_ATTEMPT`, `RF05_F0..F2`); fits executed: `0`; evals executed: `1` (`RF03` CLEAN); generated predictions: `19,098` (all preserved as rejected/diagnostic evidence, `0` accepted); cumulative scientific time: `2.0 s <= 6,000.0 s`; `0` automatic retries.
+- Verification & Deliverables:
+  - Independent saved-prediction verification: `18,725` px match & `max_abs_discrepancy = 234.15625 µm` independently recomputed (`matches_controller_report = True`); `0.0 µm` metric discrepancy.
+  - `6` PNG+SVG figures (+ `_data.csv`), executed Notebook 19 (`krkcmd-research-newpc`) + `.html`, `9/9` venvs unchanged, `14/14` protected files matched, `5` verified ZIPs in `for_review/` with `INTERNAL_SHA256_MANIFEST.csv` & `M08RB_SHA256SUMS.txt`.
+  - Final proposed `M08C` statistical plan (`7` endpoint contrasts `C1a–C6`, `10,000` paired `Series+Image` cluster bootstrap) marked `PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION`.
+- Next: Stop cleanly (`D-030L`), formally close Reference Track, and await explicit researcher authorization for `M08C`.

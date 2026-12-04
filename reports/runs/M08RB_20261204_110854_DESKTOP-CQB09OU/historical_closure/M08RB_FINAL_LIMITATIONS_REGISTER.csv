@@ -1,0 +1,4 @@
+id,limitation
+L1,"RF03 AED V2 matched 18,725/19,098 CLEAN rows; 13 stacks hit UNSUPPORTED_WORKSHEET_BOUNDARY; P01-P16 halted."
+L2,RF04 MATLAB & Deep Learning Toolbox unavailable; stored DLMwidth retained as qualified historical reference only.
+L3,RF05 blocked at Stage E/H due to unresolved LR schedule conflict (D-030I 0.001..0.00001 vs M05C constant 0.001).

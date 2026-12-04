@@ -1,0 +1,16 @@
+{
+  "sha256": "ccca7965b225f77d35567573bb557a6e0476122c381e14ab1bda898df9f9b909",
+  "n_rows": 19098,
+  "n_cols": 510,
+  "stages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "zero_width_count": 4900,
+  "positive_width_count": 14198,
+  "n_gridlines": 3183
+}
