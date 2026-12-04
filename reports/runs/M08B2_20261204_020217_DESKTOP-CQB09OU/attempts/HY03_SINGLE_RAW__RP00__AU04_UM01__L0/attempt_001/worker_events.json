@@ -1,0 +1,52 @@
+[
+  {
+    "event": "FIT_STARTED",
+    "utc": "2026-12-03T20:44:02.298131+00:00",
+    "detail": ""
+  },
+  {
+    "event": "FIT_RETURNED",
+    "utc": "2026-12-03T20:46:51.425645+00:00",
+    "detail": ""
+  },
+  {
+    "event": "PROBE_CALL_STARTED",
+    "utc": "2026-12-03T20:46:51.425645+00:00",
+    "detail": "orig"
+  },
+  {
+    "event": "PROBE_CALL_COMPLETED",
+    "utc": "2026-12-03T20:46:51.442320+00:00",
+    "detail": "orig"
+  },
+  {
+    "event": "ARTIFACT_SAVE_COMPLETED",
+    "utc": "2026-12-03T20:46:51.442320+00:00",
+    "detail": ""
+  },
+  {
+    "event": "LOAD_STARTED",
+    "utc": "2026-12-03T20:46:51.509396+00:00",
+    "detail": ""
+  },
+  {
+    "event": "LOAD_RETURNED",
+    "utc": "2026-12-03T20:46:51.525031+00:00",
+    "detail": ""
+  },
+  {
+    "event": "LOADED_STATE_VERIFIED",
+    "utc": "2026-12-03T20:46:51.525762+00:00",
+    "detail": "9f250090908f88d4"
+  },
+  {
+    "event": "PROBE_CALL_STARTED",
+    "utc": "2026-12-03T20:46:51.526094+00:00",
+    "detail": "reload"
+  },
+  {
+    "event": "PROBE_CALL_COMPLETED",
+    "utc": "2026-12-03T20:46:51.526094+00:00",
+    "detail": "reload"
+  }
+]

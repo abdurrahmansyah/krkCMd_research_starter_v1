@@ -1,0 +1,6 @@
+limitation_id,description
+LOSO-L01,"Internal grouped LOSO evaluation across 4 Series on the same 19,098 observations; not external validation."
+LOSO-L02,"Series sizes are unequal (2,292 to 7,026 rows); observation-pooled and Series-balanced metrics are reported separately."
+LOSO-L03,"Protocol B vs LOSO gaps reflect combined Series shift, fitting size/composition, augmentation draws (80030), and optimizer exposure."
+LOSO-L04,"Synthetic photometric corruptions are stress tests, not proven field imaging invariance."
+LOSO-L05,FM03 pretraining overlap remains UNKNOWN.

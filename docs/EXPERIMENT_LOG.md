@@ -423,3 +423,25 @@ Append-only log. Do not rewrite old results.
   - Measured non-zero failed elapsed times recorded (`3.641s, 3.610s, 3.516s, 3.422s, 3.406s`; total `17.595 s <= 3,000.0 s` cap); `0` automatic retries, `0` refits, `0` FM03 operations.
 - Verification & Deliverables: `env_unchanged=True` (`9/9`), protected historical files unchanged; `5` figures (`PNG`+`SVG`) and executed `16_M08B1R_hy03_artifact_recovery_and_integrated_sensitivity.ipynb` (+ `.html`) generated on `krkcmd-research-newpc`; `6` verified ZIPs in `for_review/` (`M08B1R_SHA256SUMS.txt`, including `M08B1R_rejected_evidence.zip` and zero-prediction manifest); future `M08B2`/LOSO, Reference Track, and `M08C` plans marked `PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION`.
 - Next: Stop cleanly (`D-027L`) and await explicit researcher review before authorizing a fix-and-rerun for `HY03` (`mu_train`/`sd_train` key alignment + `KeyError` systemic containment) or proceeding to `M08B2` (LOSO).
+
+## EXP-027 — Milestone M08B2: Frozen Leave-One-Series-Out (Protocol C) Generalization Evaluation, Actual-Dependency Readiness, and Controlled Robustness Assessment
+- Date: 2026-12-04
+- Run ID: `M08B2_20261204_020217_DESKTOP-CQB09OU`
+- Parent Run: `M08B1R_20261204_012925_DESKTOP-CQB09OU` (`FAILED` corrective recovery; Run 28 5-fold scientific coverage preserved)
+- Status:
+  - Scientific Coverage: `COMPLETE_WITH_NO_LIMITATIONS` (`32/32` slots `FINALIZATION_VERIFIED`, `8/8` pipelines complete across all 4 LOSO folds)
+  - Synthetic Readiness: `PASS_WITH_DOCUMENTED_TIMEOUT` (`SR02/03/06/07/08` PASS with `0.0` to `5.68e-14 µm` discrepancy; `SR05` SG06 hit `600s` synthetic timeout, resolved under `1800s` scientific cap; `SR01/04` historical `sd_train` catch)
+  - Overall Run 30: `COMPLETE`
+- Approved Governance: `D-028A–D-028L` (`docs/DECISIONS.md`).
+- Scope & Budget Reconciliation (`D-028B`, `D-028C`, `D-028G`):
+  - Roster: `8` frozen pipelines (`E01/B01 ML01__RP00__AU00`, `E05 ML01__RP05__AU02`, `E07 ML01__RP05__AU04`, `E10 ML01__RP02__AU04`, `E09 DL03__RP05__AU03`, `E06 HY03_SINGLE_RAW__RP00__AU04_UM01`, `B11 SG06__RP00__AU00`, `B09 FM03__RP00__AU00`) across `4` LOSO folds (`protocol_c_leave_one_series_out.csv`: `0: CMd_0.23_20mths`, `1: CMd_0.23_2mths`, `2: CMd_0.28_20mths`, `3: CMd_0.28_2mths`).
+  - Actual operations: `32/32` slots `FINALIZATION_VERIFIED`, `28/28` fits started & returned, `4` primary FM03 contexts + `4` verification contexts (`8` total), `544` eval conditions, `2,597,328` verified predictions (`all_keys_unique=True`, `all_manwidth_exact=True`, `all_nonneg_clip_exact=True`), cumulative elapsed `15,168.004 s <= 43,200.0 s` cap, `0` retries.
+- Key Scientific Findings (`D-028H`, `D-028I`):
+  - **Pareto Frontier C (3 members, identical for both Observation-Pooled and Series-Balanced):**
+    1. `ML01__RP00__AU00` (`E01/B01`): Obs-pooled Clean `15.4293 µm` / Corr `39.6281 µm` / Worst `129.8611 µm` (`P10_contrast_06`); Series-balanced Clean `18.9776 µm` / Corr `45.6192 µm`.
+    2. `DL03__RP05__AU03` (`E09`): Obs-pooled Clean `16.6183 µm` / Corr `39.1888 µm` / Worst `135.7981 µm`; Series-balanced Clean `20.2149 µm` / Corr `44.9946 µm`.
+    3. `HY03_SINGLE_RAW__RP00__AU04_UM01` (`E06`): Obs-pooled Clean `19.3126 µm` / Corr `24.5390 µm` / Worst `33.0489 µm` (`P08_bright_m40`); Series-balanced Clean `21.5912 µm` / Corr `27.8918 µm` / Best Worst-Series Clean `34.3626 µm`.
+  - **Non-Pareto Pipelines:** `FM03__RP00__AU00` (`B09`) Obs-pooled Clean `15.9850 µm` / Corr `42.5109 µm` (dominated by `E01/B01`); `ML01__RP05__AU02` (`E05`) `20.5070 / 25.3167 µm`; `ML01__RP05__AU04` (`E07`) `21.4488 / 25.1777 µm`; `SG06__RP00__AU00` (`B11`) `24.6208 / 57.5919 µm` (Worst `209.3254 µm` on `P14_impulse_002`); `ML01__RP02__AU04` (`E10`) `26.2093 / 27.3272 µm` (lowest Worst-Condition MAE `30.1686 µm`).
+  - **Generalization Gap (Matched 3-Fold & 5-Fold vs LOSO):** Clean MAE increased by `+0.37` to `+1.20 µm` vs 3-fold and `+0.59` to `+1.36 µm` vs 5-fold across all comparable pipelines, confirming modest, well-behaved cross-series generalization without catastrophic collapse.
+- Verification & Deliverables: `env_unchanged=True` (`9/9`), protected files `100%` matched; `12` PNG+SVG figures & `17_M08B2_loso_generalization_and_robustness_analysis.ipynb` (+ `.html`) executed on `krkcmd-research-newpc`; `10` verified ZIPs in `for_review/` with `M08B2_SHA256SUMS.txt`; future Reference Track & `M08C` plans marked `PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION`.
+- Next: Stop cleanly (`D-028L`) and await explicit researcher review before authorizing Reference Track (`RF03`/`RF04`/`RF05`), `M08C` cluster-aware statistical analysis, or `M09` manuscript finalization.

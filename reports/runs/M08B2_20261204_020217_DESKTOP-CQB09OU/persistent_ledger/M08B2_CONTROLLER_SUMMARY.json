@@ -1,0 +1,261 @@
+{
+  "run_id": "M08B2_20261204_020217_DESKTOP-CQB09OU",
+  "results": [
+    {
+      "slot_id": "ML01__RP00__AU00__L0",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 34.73499999998603,
+      "clean_mae_raw_um": 9.163203118072037,
+      "overall_mae_raw_um": 28.165989517255433,
+      "systemic_halt": false
+    },
+    {
+      "slot_id": "ML01__RP00__AU00__L1",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 41.0,
+      "clean_mae_raw_um": 16.74812924756017,
+      "overall_mae_raw_um": 53.77838930641323,
+      "systemic_halt": false
+    },
+    {
+      "slot_id": "ML01__RP00__AU00__L2",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 44.89100000000326,
+      "clean_mae_raw_um": 37.1979312181479,
+      "overall_mae_raw_um": 65.25982586187948,
+      "systemic_halt": false
+    },
+    {
+      "slot_id": "ML01__RP00__AU00__L3",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 29.60999999998603,
+      "clean_mae_raw_um": 12.801224530272917,
+      "overall_mae_raw_um": 29.004040029904306,
+      "systemic_halt": false
+    },
+    {
+      "slot_id": "ML01__RP05__AU02__L0",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 246.375,
+      "clean_mae_raw_um": 12.504991540859058,
+      "overall_mae_raw_um": 18.11551475865232,
+      "systemic_halt": false
+    },
+    {
+      "slot_id": "ML01__RP05__AU02__L1",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 321.96899999998277,
+      "clean_mae_raw_um": 25.89947963268892,
+      "overall_mae_raw_um": 30.772475185162357,
+      "systemic_halt": false
+    },
+    {
+      "slot_id": "ML01__RP05__AU02__L2",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 344.90600000001723,
+      "clean_mae_raw_um": 35.54567876271604,
+      "overall_mae_raw_um": 42.06937412996127,
+      "systemic_halt": false
+    },
+    {
+      "slot_id": "ML01__RP05__AU02__L3",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 201.76499999995576,
+      "clean_mae_raw_um": 19.236163912916506,
+      "overall_mae_raw_um": 22.015980999701103,
+      "systemic_halt": false
+    },
+    {
+      "slot_id": "ML01__RP05__AU04__L0",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 245.84400000004098,
+      "clean_mae_raw_um": 13.40642689191763,
+      "overall_mae_raw_um": 17.816788274784038,
+      "systemic_halt": false
+    },
+    {
+      "slot_id": "ML01__RP05__AU04__L1",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 315.344000000041,
+      "clean_mae_raw_um": 26.43358577942683,
+      "overall_mae_raw_um": 30.233618181593943,
+      "systemic_halt": false
+    },
+    {
+      "slot_id": "ML01__RP05__AU04__L2",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 347.719000000041,
+      "clean_mae_raw_um": 35.47876170728306,
+      "overall_mae_raw_um": 40.608074821513604,
+      "systemic_halt": false
+    },
+    {
+      "slot_id": "ML01__RP05__AU04__L3",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 200.65599999995902,
+      "clean_mae_raw_um": 20.76877025072462,
+      "overall_mae_raw_um": 22.83816104058352,
+      "systemic_halt": false
+    },
+    {
+      "slot_id": "ML01__RP02__AU04__L0",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 82.18800000002375,
+      "clean_mae_raw_um": 18.016660484834453,
+      "overall_mae_raw_um": 19.278036992058382,
+      "systemic_halt": false
+    },
+    {
+      "slot_id": "ML01__RP02__AU04__L1",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 110.31300000002375,
+      "clean_mae_raw_um": 30.396665357371493,
+      "overall_mae_raw_um": 31.489887789523294,
+      "systemic_halt": false
+    },
+    {
+      "slot_id": "ML01__RP02__AU04__L2",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 126.18699999997625,
+      "clean_mae_raw_um": 37.66622590228224,
+      "overall_mae_raw_um": 40.17855851452716,
+      "systemic_halt": false
+    },
+    {
+      "slot_id": "ML01__RP02__AU04__L3",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 72.54599999997299,
+      "clean_mae_raw_um": 26.940311306940366,
+      "overall_mae_raw_um": 27.31910645275622,
+      "systemic_halt": false
+    },
+    {
+      "slot_id": "DL03__RP05__AU03__L0",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 354.31300000002375,
+      "clean_mae_raw_um": 10.267009615491466,
+      "overall_mae_raw_um": 27.333322789874526,
+      "systemic_halt": false
+    },
+    {
+      "slot_id": "DL03__RP05__AU03__L1",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 398.0469999999623,
+      "clean_mae_raw_um": 18.024952476416175,
+      "overall_mae_raw_um": 49.920363517779556,
+      "systemic_halt": false
+    },
+    {
+      "slot_id": "DL03__RP05__AU03__L2",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 434.35999999998603,
+      "clean_mae_raw_um": 38.63724855311529,
+      "overall_mae_raw_um": 66.31398564146102,
+      "systemic_halt": false
+    },
+    {
+      "slot_id": "DL03__RP05__AU03__L3",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 323.51600000000326,
+      "clean_mae_raw_um": 13.930218203447811,
+      "overall_mae_raw_um": 30.58035738276318,
+      "systemic_halt": false
+    },
+    {
+      "slot_id": "HY03_SINGLE_RAW__RP00__AU04_UM01__L0",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 178.0,
+      "clean_mae_raw_um": 14.137077512050094,
+      "overall_mae_raw_um": 19.193970499184758,
+      "systemic_halt": false
+    },
+    {
+      "slot_id": "HY03_SINGLE_RAW__RP00__AU04_UM01__L1",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 199.28200000000652,
+      "clean_mae_raw_um": 18.959126572783628,
+      "overall_mae_raw_um": 25.515972452572367,
+      "systemic_halt": false
+    },
+    {
+      "slot_id": "HY03_SINGLE_RAW__RP00__AU04_UM01__L2",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 216.93800000002375,
+      "clean_mae_raw_um": 34.362596337636454,
+      "overall_mae_raw_um": 44.18019376266725,
+      "systemic_halt": false
+    },
+    {
+      "slot_id": "HY03_SINGLE_RAW__RP00__AU04_UM01__L3",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 167.26600000000326,
+      "clean_mae_raw_um": 18.905979423524553,
+      "overall_mae_raw_um": 21.194564309576915,
+      "systemic_halt": false
+    },
+    {
+      "slot_id": "SG06__RP00__AU00__L0",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 813.640000000014,
+      "clean_mae_raw_um": 21.45034237909023,
+      "overall_mae_raw_um": 41.67572923672427,
+      "systemic_halt": false
+    },
+    {
+      "slot_id": "SG06__RP00__AU00__L1",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 742.25,
+      "clean_mae_raw_um": 24.27082047025479,
+      "overall_mae_raw_um": 65.4948071083847,
+      "systemic_halt": false
+    },
+    {
+      "slot_id": "SG06__RP00__AU00__L2",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 775.905999999959,
+      "clean_mae_raw_um": 39.41388179720201,
+      "overall_mae_raw_um": 65.64784547775139,
+      "systemic_halt": false
+    },
+    {
+      "slot_id": "SG06__RP00__AU00__L3",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 837.0160000000033,
+      "clean_mae_raw_um": 22.628204443392384,
+      "overall_mae_raw_um": 58.50327417814451,
+      "systemic_halt": false
+    },
+    {
+      "slot_id": "FM03__RP00__AU00__L0",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 1707.0779999999795,
+      "clean_mae_raw_um": 9.145769692218735,
+      "overall_mae_raw_um": 31.818227947354693,
+      "systemic_halt": false
+    },
+    {
+      "slot_id": "FM03__RP00__AU00__L1",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 1767.7810000000172,
+      "clean_mae_raw_um": 17.149853780918974,
+      "overall_mae_raw_um": 56.11795536765327,
+      "systemic_halt": false
+    },
+    {
+      "slot_id": "FM03__RP00__AU00__L2",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 1811.5470000000205,
+      "clean_mae_raw_um": 40.910086130565624,
+      "overall_mae_raw_um": 69.40042619667567,
+      "systemic_halt": false
+    },
+    {
+      "slot_id": "FM03__RP00__AU00__L3",
+      "status": "FINALIZATION_VERIFIED",
+      "complete_elapsed_sec": 1675.0160000000033,
+      "clean_mae_raw_um": 12.890105831719584,
+      "overall_mae_raw_um": 30.768826351038722,
+      "systemic_halt": false
+    }
+  ]
+}

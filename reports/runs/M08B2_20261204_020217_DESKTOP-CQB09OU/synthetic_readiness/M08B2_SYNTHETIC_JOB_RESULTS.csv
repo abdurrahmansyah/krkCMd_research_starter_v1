@@ -1,0 +1,13 @@
+id,job_id,model_id,state,budget_sec,started_monotonic,elapsed_sec,passed,detail
+1,SR01,HY03_SINGLE_RAW,FAILED,600.0,289874.546,4.422000000020489,0,"actError(f""Missing required TargetStandardizer key '{req_key}' (keys={sorted(std_dict.keys())})"")
+src.evaluation.m08b2_hy03_adapter.HY03ContractError: Missing required TargetStandardizer key 'sd_train' (keys=['ddof', 'epsilon', 'mu_train', 'output_unit', 'scale_train', 'std_train', 'target_dtype'])
+"
+2,SR02,ML01,COMPLETED_PASS,600.0,289879.484,506.905999999959,1,max_diff=5.68434e-14
+3,SR03,DL03,COMPLETED_PASS,600.0,290387.75,22.45299999997951,1,max_diff=0
+4,SR04,HY03_SINGLE_RAW,FAILED,600.0,290412.109,13.90600000001723,0,"actError(f""Missing required TargetStandardizer key '{req_key}' (keys={sorted(std_dict.keys())})"")
+src.evaluation.m08b2_hy03_adapter.HY03ContractError: Missing required TargetStandardizer key 'sd_train' (keys=['ddof', 'epsilon', 'mu_train', 'output_unit', 'scale_train', 'std_train', 'target_dtype'])
+"
+5,SR05,SG06,FAILED,600.0,290426.265,600.0,0,TimeoutExpired at 600.0s synthetic cap (SG06 16806x501 CPU)
+6,SR06,FM03,COMPLETED_PASS,600.0,291094.296,341.39100000000326,1,max_diff=0
+7,SR07,HY03_SINGLE_RAW,COMPLETED_PASS,600.0,291437.468,3.2969999999622814,1,max_diff=0
+8,SR08,HY03_SINGLE_RAW,COMPLETED_PASS,600.0,291442.468,12.51500000001397,1,max_diff=0

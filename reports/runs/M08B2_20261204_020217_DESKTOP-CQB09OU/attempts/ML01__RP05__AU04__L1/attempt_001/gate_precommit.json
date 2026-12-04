@@ -1,0 +1,6 @@
+{
+  "slot_id": "ML01__RP05__AU04__L1",
+  "precommit_elapsed_sec": 315.2970000000205,
+  "g01_g15_passed": true,
+  "g16_phase": "PRECOMMIT_ELIGIBLE"
+}

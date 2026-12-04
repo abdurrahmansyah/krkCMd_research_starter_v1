@@ -1,0 +1,51 @@
+{
+  "coverage": {
+    "complete_pipelines": 8,
+    "authorized_pipelines": 8,
+    "partial_pipelines": 0,
+    "total_verified_prediction_rows": 2597328,
+    "all_keys_unique": true,
+    "all_manwidth_exact": true,
+    "all_nonneg_clip_exact": true
+  },
+  "pooled_pareto_c": [
+    {
+      "pipeline_id": "ML01__RP00__AU00",
+      "role_id": "E01/B01",
+      "raw_clean_mae_um": 15.429335932668463,
+      "raw_mean_corrupted_mae_um": 39.628067265953945
+    },
+    {
+      "pipeline_id": "DL03__RP05__AU03",
+      "role_id": "E09",
+      "raw_clean_mae_um": 16.61833196781185,
+      "raw_mean_corrupted_mae_um": 39.188797895573934
+    },
+    {
+      "pipeline_id": "HY03_SINGLE_RAW__RP00__AU04_UM01",
+      "role_id": "E06",
+      "raw_clean_mae_um": 19.312634066731768,
+      "raw_mean_corrupted_mae_um": 24.53899905921477
+    }
+  ],
+  "series_balanced_pareto_c": [
+    {
+      "pipeline_id": "ML01__RP00__AU00",
+      "role_id": "E01/B01",
+      "raw_clean_mae_um": 18.977622028513256,
+      "raw_mean_corrupted_mae_um": 45.619213625759976
+    },
+    {
+      "pipeline_id": "DL03__RP05__AU03",
+      "role_id": "E09",
+      "raw_clean_mae_um": 20.214857212117685,
+      "raw_mean_corrupted_mae_um": 44.99464171552281
+    },
+    {
+      "pipeline_id": "HY03_SINGLE_RAW__RP00__AU04_UM01",
+      "role_id": "E06",
+      "raw_clean_mae_um": 21.591194961498683,
+      "raw_mean_corrupted_mae_um": 27.891799024406673
+    }
+  ]
+}

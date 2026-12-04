@@ -1,0 +1,25 @@
+{
+  "ML01": {
+    "tolerance_um": 1e-06,
+    "comparison": "orig_vs_reloaded"
+  },
+  "DL03": {
+    "tolerance_um": 0.0001,
+    "comparison": "orig_vs_reloaded"
+  },
+  "HY03_SINGLE_RAW": {
+    "tolerance_um": 1e-05,
+    "comparison": "orig_vs_reloaded",
+    "expected_params": 63169
+  },
+  "SG06": {
+    "tolerance_um": 0.0001,
+    "comparison": "orig_vs_reloaded"
+  },
+  "FM03": {
+    "tolerance_um": 0.1,
+    "comparison": "A1_A2_B1_B2",
+    "checkpoint_path": "C:\\Users\\Nur Ridho A\\.cache\\huggingface\\hub\\models--jingang--TabICL\\snapshots\\4dcd344ece2c00be9e831fdd35bed57b5ad83e19\\tabicl-regressor-v2-20260212.ckpt",
+    "checkpoint_sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a"
+  }
+}

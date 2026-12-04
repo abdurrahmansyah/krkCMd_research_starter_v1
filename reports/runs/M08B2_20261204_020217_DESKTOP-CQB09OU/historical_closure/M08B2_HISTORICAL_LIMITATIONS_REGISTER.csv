@@ -1,0 +1,4 @@
+limitation_id,description
+H-L01,"Run 28/29 5-fold sensitivity closed as PARTIAL_SCIENTIFIC_COVERAGE (10/12 complete, FM03 4/5, HY03 0/5)."
+H-L02,Run 29 copied Run 28 scientific tables are classified as PRESERVED_HISTORICAL_SCIENTIFIC_ANALYSIS.
+H-L03,"Run 28 failed-attempt time (1303.402455 s) is timestamp-derived, not monotonic measured."

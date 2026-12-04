@@ -1,0 +1,161 @@
+{
+  "ML01__RP00__AU00": {
+    "role_id": "E01/B01",
+    "model_id": "ML01",
+    "pipeline_id": "ML01__RP00__AU00",
+    "representation": "RP00",
+    "augmentation": "AU00",
+    "venv": ".venv",
+    "track": "BOTH",
+    "config": {
+      "n_estimators": 300,
+      "max_depth": 35,
+      "max_features": 1.0,
+      "min_samples_leaf": 3,
+      "n_jobs": 16,
+      "random_state": 42
+    },
+    "config_sha256": "f784d248ac0d9fae26434bdfa0693fc2955e3ea92de107bd0df1fcb051dade65",
+    "procedure_fingerprint": "be068aa39792c7b108ec0b40f88871b2faeecadeecc0bc3893a1cf02f2228b18"
+  },
+  "ML01__RP05__AU02": {
+    "role_id": "E05",
+    "model_id": "ML01",
+    "pipeline_id": "ML01__RP05__AU02",
+    "representation": "RP05",
+    "augmentation": "AU02",
+    "venv": ".venv",
+    "track": "TRACK_II",
+    "config": {
+      "n_estimators": 300,
+      "max_depth": 35,
+      "max_features": 1.0,
+      "min_samples_leaf": 3,
+      "n_jobs": 16,
+      "random_state": 42
+    },
+    "config_sha256": "f784d248ac0d9fae26434bdfa0693fc2955e3ea92de107bd0df1fcb051dade65",
+    "procedure_fingerprint": "4d2fced8923705510f2ebd1dda742304d47ef591da138f0adc27da074a5ed58d"
+  },
+  "ML01__RP05__AU04": {
+    "role_id": "E07",
+    "model_id": "ML01",
+    "pipeline_id": "ML01__RP05__AU04",
+    "representation": "RP05",
+    "augmentation": "AU04",
+    "venv": ".venv",
+    "track": "TRACK_II",
+    "config": {
+      "n_estimators": 300,
+      "max_depth": 35,
+      "max_features": 1.0,
+      "min_samples_leaf": 3,
+      "n_jobs": 16,
+      "random_state": 42
+    },
+    "config_sha256": "f784d248ac0d9fae26434bdfa0693fc2955e3ea92de107bd0df1fcb051dade65",
+    "procedure_fingerprint": "06dcf94e53f20e8da7e21a0aa2238d97d2955701a8e2078a0a23e639de28b59f"
+  },
+  "ML01__RP02__AU04": {
+    "role_id": "E10",
+    "model_id": "ML01",
+    "pipeline_id": "ML01__RP02__AU04",
+    "representation": "RP02",
+    "augmentation": "AU04",
+    "venv": ".venv",
+    "track": "TRACK_II",
+    "config": {
+      "n_estimators": 300,
+      "max_depth": 35,
+      "max_features": 1.0,
+      "min_samples_leaf": 3,
+      "n_jobs": 16,
+      "random_state": 42
+    },
+    "config_sha256": "f784d248ac0d9fae26434bdfa0693fc2955e3ea92de107bd0df1fcb051dade65",
+    "procedure_fingerprint": "381da6c9f69248a208d9b049adfe1f13c41b78e82b0a795b1d24b0553a999857"
+  },
+  "DL03__RP05__AU03": {
+    "role_id": "E09",
+    "model_id": "DL03",
+    "pipeline_id": "DL03__RP05__AU03",
+    "representation": "RP05",
+    "augmentation": "AU03",
+    "venv": ".venv-deep",
+    "track": "TRACK_II",
+    "config": {
+      "hidden_sizes": [
+        512,
+        256,
+        128
+      ],
+      "lr": 0.08,
+      "batch_size": 128,
+      "n_epochs": 140,
+      "use_early_stopping": false,
+      "val_fraction": 0.0,
+      "random_state": 42,
+      "device": "cuda:0"
+    },
+    "config_sha256": "ecc8530db96ea32775ba191ceafb576009f456c6ad36be23168f8b4a1f60ee62",
+    "procedure_fingerprint": "1e7afc74d2f02fd09cf2fcb4d811c50528585504174905ada1ce2d9949a7d2b9"
+  },
+  "HY03_SINGLE_RAW__RP00__AU04_UM01": {
+    "role_id": "E06",
+    "model_id": "HY03_SINGLE_RAW",
+    "pipeline_id": "HY03_SINGLE_RAW__RP00__AU04_UM01",
+    "representation": "RP00",
+    "augmentation": "AU04",
+    "venv": ".venv-deep",
+    "track": "TRACK_II",
+    "config": {
+      "architecture_version": "HY03_v1.1_DeterministicEquivalentPooling",
+      "variant": "HY03-V01",
+      "epochs": 50,
+      "batch_size": 128,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "seed": 42
+    },
+    "config_sha256": "195c9b8dfe405bbc586b9c07262d9e1be0293912da27dbf47f18bcb47a5faf3c",
+    "procedure_fingerprint": "1573cdfae37b1f80b78c372a6cfe0db03279ec3e605ebaefdff24c0ac4b9780a"
+  },
+  "SG06__RP00__AU00": {
+    "role_id": "B11",
+    "model_id": "SG06",
+    "pipeline_id": "SG06__RP00__AU00",
+    "representation": "RP00",
+    "augmentation": "AU00",
+    "venv": ".venv-signal-hydra",
+    "track": "TRACK_I",
+    "config": {
+      "n_kernels": 8,
+      "n_groups": 64,
+      "n_jobs": 16,
+      "random_state": 42
+    },
+    "config_sha256": "0cb287ca8b7bbf85d50b289f45a7a3b6abe4b5417c5e93799fbdbdae36f14b3f",
+    "procedure_fingerprint": "44aff1ef14eb473b596a4ff15edd10178919e0cc4b3322d8d3d8e59606a80b92"
+  },
+  "FM03__RP00__AU00": {
+    "role_id": "B09",
+    "model_id": "FM03",
+    "pipeline_id": "FM03__RP00__AU00",
+    "representation": "RP00",
+    "augmentation": "AU00",
+    "venv": ".venv-foundation",
+    "track": "TRACK_I",
+    "config": {
+      "n_estimators": 16,
+      "batch_size": 1,
+      "offload_mode": "cpu",
+      "use_amp": "auto",
+      "use_fa3": false,
+      "random_state": 42,
+      "allow_auto_download": false,
+      "device": "cuda"
+    },
+    "config_sha256": "9a53e8ec85ff97e771b446654354db16192d36b521f66895f33729c9b61403b5",
+    "procedure_fingerprint": "6e4121715d21534685e3156370918b816fc214d6a4c3655e0111512884823fa3"
+  }
+}

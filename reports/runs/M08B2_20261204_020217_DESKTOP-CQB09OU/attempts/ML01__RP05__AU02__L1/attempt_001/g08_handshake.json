@@ -1,0 +1,19 @@
+{
+  "run_id": "M08B2_20261204_020217_DESKTOP-CQB09OU",
+  "attempt_id": "ML01__RP05__AU02__L1__attempt_001",
+  "pipeline_id": "ML01__RP05__AU02",
+  "fold_id": 1,
+  "heldout_series": "CMd_0.23_2mths",
+  "verified_model_or_context_id": "ML01__RP05__AU02__L1:a56d9899f6011853",
+  "probe_input_hash": "B7861F856AB0180B782671ECE4CF7D522F047DAF83206643D96F249BDA9FD3B8",
+  "probe_output_hashes": {
+    "probe_orig.csv": "ad6a3a0f350937b402b0c24413b3cd7a08f0113ffcd60ec04a1a5f7d385803bf",
+    "probe_reload.csv": "431aea6a66fbee740bd220bcb4533c565cce7769bac0f084b9a172180b0ff47e"
+  },
+  "numerical_verification_hash": "5be295dd6b756d61d003ed66e9a78eaa601bd9926af20ca6ffb396bf781bdd25",
+  "approved_tolerance_um": 1e-06,
+  "frozen_contract_hash": "8477db00ca810892b8c87417ff88358291f65c83321af495aa3128f9e1aef287",
+  "authorized_next_state": "SCIENTIFIC_INFERENCE",
+  "decision": "PROCEED",
+  "token_sha256": "c6890fb6f11295553eceb58e5f5aa2b6f1bc47996d5857a8d16d1ed9456b895d"
+}

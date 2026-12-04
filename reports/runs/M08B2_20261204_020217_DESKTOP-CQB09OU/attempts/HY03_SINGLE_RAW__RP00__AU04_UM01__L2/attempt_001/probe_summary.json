@@ -1,0 +1,21 @@
+{
+  "run_id": "M08B2_20261204_020217_DESKTOP-CQB09OU",
+  "attempt_id": "HY03_SINGLE_RAW__RP00__AU04_UM01__L2__attempt_001",
+  "slot_id": "HY03_SINGLE_RAW__RP00__AU04_UM01__L2",
+  "pipeline_id": "HY03_SINGLE_RAW__RP00__AU04_UM01",
+  "model_id": "HY03_SINGLE_RAW",
+  "fold_id": 2,
+  "heldout_series": "CMd_0.28_20mths",
+  "artifact_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08B2_20261204_020217_DESKTOP-CQB09OU\\fitted_artifacts\\HY03_SINGLE_RAW__RP00__AU04_UM01__L2.pt",
+  "artifact_sha256": "aa32c6ab9bdad4f80b1ef853f57754afb173db68fad448160efff0c17d716433",
+  "device": "cuda:0",
+  "actual_epochs": 50,
+  "optimizer_steps": 13150,
+  "trainable_params": 63169,
+  "pooling_buffer_verified": true,
+  "standardizer_verified": true,
+  "peak_cuda_alloc_mb": 172.54150390625,
+  "peak_cuda_reserved_mb": 216.0,
+  "fit_and_probe_sec": 212.96799999999348,
+  "reload_max_abs_diff_um": 0.0
+}

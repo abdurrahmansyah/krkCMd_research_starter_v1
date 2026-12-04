@@ -1,0 +1,513 @@
+slot_id,gate_id,description,passed,evidence_ref
+ML01__RP00__AU00__L0,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+ML01__RP00__AU00__L0,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+ML01__RP00__AU00__L0,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+ML01__RP00__AU00__L0,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP00__AU00__L0,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+ML01__RP00__AU00__L0,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+ML01__RP00__AU00__L0,G07,Fitting/context & persistence completed,True,probe_summary.json
+ML01__RP00__AU00__L0,G08,Prospective numerical readiness,True,g08_verification.json
+ML01__RP00__AU00__L0,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+ML01__RP00__AU00__L0,G10,Exact prediction keys & ordering,True,inference_summary.json
+ML01__RP00__AU00__L0,G11,Complete 17-condition coverage,True,inference_summary.json
+ML01__RP00__AU00__L0,G12,Finite raw predictions,True,scoring_summary.json
+ML01__RP00__AU00__L0,G13,Exact MANwidth & um units,True,scoring_summary.json
+ML01__RP00__AU00__L0,G14,Exact nonnegative clipping,True,scoring_summary.json
+ML01__RP00__AU00__L0,G15,Resource & complete-attempt budget,True,resource_evidence.json
+ML01__RP00__AU00__L0,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,3ff72f3189c1f4ecec1c3c48c8e8d00a5322ef2ef1b507a20f6ce2d97181538b
+ML01__RP00__AU00__L1,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+ML01__RP00__AU00__L1,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+ML01__RP00__AU00__L1,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+ML01__RP00__AU00__L1,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP00__AU00__L1,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+ML01__RP00__AU00__L1,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+ML01__RP00__AU00__L1,G07,Fitting/context & persistence completed,True,probe_summary.json
+ML01__RP00__AU00__L1,G08,Prospective numerical readiness,True,g08_verification.json
+ML01__RP00__AU00__L1,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+ML01__RP00__AU00__L1,G10,Exact prediction keys & ordering,True,inference_summary.json
+ML01__RP00__AU00__L1,G11,Complete 17-condition coverage,True,inference_summary.json
+ML01__RP00__AU00__L1,G12,Finite raw predictions,True,scoring_summary.json
+ML01__RP00__AU00__L1,G13,Exact MANwidth & um units,True,scoring_summary.json
+ML01__RP00__AU00__L1,G14,Exact nonnegative clipping,True,scoring_summary.json
+ML01__RP00__AU00__L1,G15,Resource & complete-attempt budget,True,resource_evidence.json
+ML01__RP00__AU00__L1,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,ac0348c158acba7b44281d839541fcd2b44fcbeff15dc65de88d0a729f07440b
+ML01__RP00__AU00__L2,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+ML01__RP00__AU00__L2,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+ML01__RP00__AU00__L2,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+ML01__RP00__AU00__L2,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP00__AU00__L2,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+ML01__RP00__AU00__L2,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+ML01__RP00__AU00__L2,G07,Fitting/context & persistence completed,True,probe_summary.json
+ML01__RP00__AU00__L2,G08,Prospective numerical readiness,True,g08_verification.json
+ML01__RP00__AU00__L2,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+ML01__RP00__AU00__L2,G10,Exact prediction keys & ordering,True,inference_summary.json
+ML01__RP00__AU00__L2,G11,Complete 17-condition coverage,True,inference_summary.json
+ML01__RP00__AU00__L2,G12,Finite raw predictions,True,scoring_summary.json
+ML01__RP00__AU00__L2,G13,Exact MANwidth & um units,True,scoring_summary.json
+ML01__RP00__AU00__L2,G14,Exact nonnegative clipping,True,scoring_summary.json
+ML01__RP00__AU00__L2,G15,Resource & complete-attempt budget,True,resource_evidence.json
+ML01__RP00__AU00__L2,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,12ea0f06b9ede8cfc203c386f817b745ca635116e5bcb99ac68d8a8cdf152e7b
+ML01__RP00__AU00__L3,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+ML01__RP00__AU00__L3,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+ML01__RP00__AU00__L3,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+ML01__RP00__AU00__L3,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP00__AU00__L3,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+ML01__RP00__AU00__L3,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+ML01__RP00__AU00__L3,G07,Fitting/context & persistence completed,True,probe_summary.json
+ML01__RP00__AU00__L3,G08,Prospective numerical readiness,True,g08_verification.json
+ML01__RP00__AU00__L3,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+ML01__RP00__AU00__L3,G10,Exact prediction keys & ordering,True,inference_summary.json
+ML01__RP00__AU00__L3,G11,Complete 17-condition coverage,True,inference_summary.json
+ML01__RP00__AU00__L3,G12,Finite raw predictions,True,scoring_summary.json
+ML01__RP00__AU00__L3,G13,Exact MANwidth & um units,True,scoring_summary.json
+ML01__RP00__AU00__L3,G14,Exact nonnegative clipping,True,scoring_summary.json
+ML01__RP00__AU00__L3,G15,Resource & complete-attempt budget,True,resource_evidence.json
+ML01__RP00__AU00__L3,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,5eff48732dcc94b1962e5e705ce330de2196a5176dace043d32854571e33f26e
+ML01__RP05__AU02__L0,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+ML01__RP05__AU02__L0,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+ML01__RP05__AU02__L0,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+ML01__RP05__AU02__L0,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP05__AU02__L0,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+ML01__RP05__AU02__L0,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+ML01__RP05__AU02__L0,G07,Fitting/context & persistence completed,True,probe_summary.json
+ML01__RP05__AU02__L0,G08,Prospective numerical readiness,True,g08_verification.json
+ML01__RP05__AU02__L0,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+ML01__RP05__AU02__L0,G10,Exact prediction keys & ordering,True,inference_summary.json
+ML01__RP05__AU02__L0,G11,Complete 17-condition coverage,True,inference_summary.json
+ML01__RP05__AU02__L0,G12,Finite raw predictions,True,scoring_summary.json
+ML01__RP05__AU02__L0,G13,Exact MANwidth & um units,True,scoring_summary.json
+ML01__RP05__AU02__L0,G14,Exact nonnegative clipping,True,scoring_summary.json
+ML01__RP05__AU02__L0,G15,Resource & complete-attempt budget,True,resource_evidence.json
+ML01__RP05__AU02__L0,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,ea30d68937bbbbad85edc6af6587ed86b37e6bc1ab3b59764ef9da9bf12d2651
+ML01__RP05__AU02__L1,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+ML01__RP05__AU02__L1,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+ML01__RP05__AU02__L1,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+ML01__RP05__AU02__L1,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP05__AU02__L1,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+ML01__RP05__AU02__L1,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+ML01__RP05__AU02__L1,G07,Fitting/context & persistence completed,True,probe_summary.json
+ML01__RP05__AU02__L1,G08,Prospective numerical readiness,True,g08_verification.json
+ML01__RP05__AU02__L1,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+ML01__RP05__AU02__L1,G10,Exact prediction keys & ordering,True,inference_summary.json
+ML01__RP05__AU02__L1,G11,Complete 17-condition coverage,True,inference_summary.json
+ML01__RP05__AU02__L1,G12,Finite raw predictions,True,scoring_summary.json
+ML01__RP05__AU02__L1,G13,Exact MANwidth & um units,True,scoring_summary.json
+ML01__RP05__AU02__L1,G14,Exact nonnegative clipping,True,scoring_summary.json
+ML01__RP05__AU02__L1,G15,Resource & complete-attempt budget,True,resource_evidence.json
+ML01__RP05__AU02__L1,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,0e0cb5ae777367588b7cbbe714ccc37818b20556dbdb633df43818d2bdf4aac4
+ML01__RP05__AU02__L2,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+ML01__RP05__AU02__L2,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+ML01__RP05__AU02__L2,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+ML01__RP05__AU02__L2,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP05__AU02__L2,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+ML01__RP05__AU02__L2,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+ML01__RP05__AU02__L2,G07,Fitting/context & persistence completed,True,probe_summary.json
+ML01__RP05__AU02__L2,G08,Prospective numerical readiness,True,g08_verification.json
+ML01__RP05__AU02__L2,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+ML01__RP05__AU02__L2,G10,Exact prediction keys & ordering,True,inference_summary.json
+ML01__RP05__AU02__L2,G11,Complete 17-condition coverage,True,inference_summary.json
+ML01__RP05__AU02__L2,G12,Finite raw predictions,True,scoring_summary.json
+ML01__RP05__AU02__L2,G13,Exact MANwidth & um units,True,scoring_summary.json
+ML01__RP05__AU02__L2,G14,Exact nonnegative clipping,True,scoring_summary.json
+ML01__RP05__AU02__L2,G15,Resource & complete-attempt budget,True,resource_evidence.json
+ML01__RP05__AU02__L2,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,84661ba3aab33163905757c672ca41f7c30447318f59ba00cb591572c473e457
+ML01__RP05__AU02__L3,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+ML01__RP05__AU02__L3,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+ML01__RP05__AU02__L3,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+ML01__RP05__AU02__L3,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP05__AU02__L3,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+ML01__RP05__AU02__L3,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+ML01__RP05__AU02__L3,G07,Fitting/context & persistence completed,True,probe_summary.json
+ML01__RP05__AU02__L3,G08,Prospective numerical readiness,True,g08_verification.json
+ML01__RP05__AU02__L3,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+ML01__RP05__AU02__L3,G10,Exact prediction keys & ordering,True,inference_summary.json
+ML01__RP05__AU02__L3,G11,Complete 17-condition coverage,True,inference_summary.json
+ML01__RP05__AU02__L3,G12,Finite raw predictions,True,scoring_summary.json
+ML01__RP05__AU02__L3,G13,Exact MANwidth & um units,True,scoring_summary.json
+ML01__RP05__AU02__L3,G14,Exact nonnegative clipping,True,scoring_summary.json
+ML01__RP05__AU02__L3,G15,Resource & complete-attempt budget,True,resource_evidence.json
+ML01__RP05__AU02__L3,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,8add5b412a98bd455607098c186722692f2ce5c918d9f88215b58ba8830e1415
+ML01__RP05__AU04__L0,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+ML01__RP05__AU04__L0,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+ML01__RP05__AU04__L0,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+ML01__RP05__AU04__L0,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP05__AU04__L0,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+ML01__RP05__AU04__L0,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+ML01__RP05__AU04__L0,G07,Fitting/context & persistence completed,True,probe_summary.json
+ML01__RP05__AU04__L0,G08,Prospective numerical readiness,True,g08_verification.json
+ML01__RP05__AU04__L0,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+ML01__RP05__AU04__L0,G10,Exact prediction keys & ordering,True,inference_summary.json
+ML01__RP05__AU04__L0,G11,Complete 17-condition coverage,True,inference_summary.json
+ML01__RP05__AU04__L0,G12,Finite raw predictions,True,scoring_summary.json
+ML01__RP05__AU04__L0,G13,Exact MANwidth & um units,True,scoring_summary.json
+ML01__RP05__AU04__L0,G14,Exact nonnegative clipping,True,scoring_summary.json
+ML01__RP05__AU04__L0,G15,Resource & complete-attempt budget,True,resource_evidence.json
+ML01__RP05__AU04__L0,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,1b1f20f190642038829191010cb53f6f1c2a5e9527da95c626966f6633ee497a
+ML01__RP05__AU04__L1,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+ML01__RP05__AU04__L1,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+ML01__RP05__AU04__L1,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+ML01__RP05__AU04__L1,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP05__AU04__L1,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+ML01__RP05__AU04__L1,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+ML01__RP05__AU04__L1,G07,Fitting/context & persistence completed,True,probe_summary.json
+ML01__RP05__AU04__L1,G08,Prospective numerical readiness,True,g08_verification.json
+ML01__RP05__AU04__L1,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+ML01__RP05__AU04__L1,G10,Exact prediction keys & ordering,True,inference_summary.json
+ML01__RP05__AU04__L1,G11,Complete 17-condition coverage,True,inference_summary.json
+ML01__RP05__AU04__L1,G12,Finite raw predictions,True,scoring_summary.json
+ML01__RP05__AU04__L1,G13,Exact MANwidth & um units,True,scoring_summary.json
+ML01__RP05__AU04__L1,G14,Exact nonnegative clipping,True,scoring_summary.json
+ML01__RP05__AU04__L1,G15,Resource & complete-attempt budget,True,resource_evidence.json
+ML01__RP05__AU04__L1,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,b6b5a7c68b5c60b27c98ca7180875e94218c36c7594e3a0aaa39fe3cda3a0f76
+ML01__RP05__AU04__L2,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+ML01__RP05__AU04__L2,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+ML01__RP05__AU04__L2,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+ML01__RP05__AU04__L2,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP05__AU04__L2,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+ML01__RP05__AU04__L2,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+ML01__RP05__AU04__L2,G07,Fitting/context & persistence completed,True,probe_summary.json
+ML01__RP05__AU04__L2,G08,Prospective numerical readiness,True,g08_verification.json
+ML01__RP05__AU04__L2,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+ML01__RP05__AU04__L2,G10,Exact prediction keys & ordering,True,inference_summary.json
+ML01__RP05__AU04__L2,G11,Complete 17-condition coverage,True,inference_summary.json
+ML01__RP05__AU04__L2,G12,Finite raw predictions,True,scoring_summary.json
+ML01__RP05__AU04__L2,G13,Exact MANwidth & um units,True,scoring_summary.json
+ML01__RP05__AU04__L2,G14,Exact nonnegative clipping,True,scoring_summary.json
+ML01__RP05__AU04__L2,G15,Resource & complete-attempt budget,True,resource_evidence.json
+ML01__RP05__AU04__L2,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,ab226a84e757f6d3b277191cea5a5f9cd7c4436798e2b8ca1283fe5ae6bd9555
+ML01__RP05__AU04__L3,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+ML01__RP05__AU04__L3,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+ML01__RP05__AU04__L3,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+ML01__RP05__AU04__L3,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP05__AU04__L3,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+ML01__RP05__AU04__L3,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+ML01__RP05__AU04__L3,G07,Fitting/context & persistence completed,True,probe_summary.json
+ML01__RP05__AU04__L3,G08,Prospective numerical readiness,True,g08_verification.json
+ML01__RP05__AU04__L3,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+ML01__RP05__AU04__L3,G10,Exact prediction keys & ordering,True,inference_summary.json
+ML01__RP05__AU04__L3,G11,Complete 17-condition coverage,True,inference_summary.json
+ML01__RP05__AU04__L3,G12,Finite raw predictions,True,scoring_summary.json
+ML01__RP05__AU04__L3,G13,Exact MANwidth & um units,True,scoring_summary.json
+ML01__RP05__AU04__L3,G14,Exact nonnegative clipping,True,scoring_summary.json
+ML01__RP05__AU04__L3,G15,Resource & complete-attempt budget,True,resource_evidence.json
+ML01__RP05__AU04__L3,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,4f1117fb46599ba87c92f3493eaf15a6c414f686af3ff5d5ecae364bfa82f513
+ML01__RP02__AU04__L0,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+ML01__RP02__AU04__L0,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+ML01__RP02__AU04__L0,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+ML01__RP02__AU04__L0,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP02__AU04__L0,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+ML01__RP02__AU04__L0,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+ML01__RP02__AU04__L0,G07,Fitting/context & persistence completed,True,probe_summary.json
+ML01__RP02__AU04__L0,G08,Prospective numerical readiness,True,g08_verification.json
+ML01__RP02__AU04__L0,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+ML01__RP02__AU04__L0,G10,Exact prediction keys & ordering,True,inference_summary.json
+ML01__RP02__AU04__L0,G11,Complete 17-condition coverage,True,inference_summary.json
+ML01__RP02__AU04__L0,G12,Finite raw predictions,True,scoring_summary.json
+ML01__RP02__AU04__L0,G13,Exact MANwidth & um units,True,scoring_summary.json
+ML01__RP02__AU04__L0,G14,Exact nonnegative clipping,True,scoring_summary.json
+ML01__RP02__AU04__L0,G15,Resource & complete-attempt budget,True,resource_evidence.json
+ML01__RP02__AU04__L0,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,d19a8b80b3156fe2ee38fcac89b8af21e4354e84e59d3f6bfdb5637546c35cfd
+ML01__RP02__AU04__L1,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+ML01__RP02__AU04__L1,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+ML01__RP02__AU04__L1,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+ML01__RP02__AU04__L1,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP02__AU04__L1,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+ML01__RP02__AU04__L1,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+ML01__RP02__AU04__L1,G07,Fitting/context & persistence completed,True,probe_summary.json
+ML01__RP02__AU04__L1,G08,Prospective numerical readiness,True,g08_verification.json
+ML01__RP02__AU04__L1,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+ML01__RP02__AU04__L1,G10,Exact prediction keys & ordering,True,inference_summary.json
+ML01__RP02__AU04__L1,G11,Complete 17-condition coverage,True,inference_summary.json
+ML01__RP02__AU04__L1,G12,Finite raw predictions,True,scoring_summary.json
+ML01__RP02__AU04__L1,G13,Exact MANwidth & um units,True,scoring_summary.json
+ML01__RP02__AU04__L1,G14,Exact nonnegative clipping,True,scoring_summary.json
+ML01__RP02__AU04__L1,G15,Resource & complete-attempt budget,True,resource_evidence.json
+ML01__RP02__AU04__L1,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,4bef8b64aecd8343f13adf913eb9cd65ea432651bb6bdc25b57880e0a4ccc567
+ML01__RP02__AU04__L2,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+ML01__RP02__AU04__L2,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+ML01__RP02__AU04__L2,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+ML01__RP02__AU04__L2,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP02__AU04__L2,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+ML01__RP02__AU04__L2,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+ML01__RP02__AU04__L2,G07,Fitting/context & persistence completed,True,probe_summary.json
+ML01__RP02__AU04__L2,G08,Prospective numerical readiness,True,g08_verification.json
+ML01__RP02__AU04__L2,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+ML01__RP02__AU04__L2,G10,Exact prediction keys & ordering,True,inference_summary.json
+ML01__RP02__AU04__L2,G11,Complete 17-condition coverage,True,inference_summary.json
+ML01__RP02__AU04__L2,G12,Finite raw predictions,True,scoring_summary.json
+ML01__RP02__AU04__L2,G13,Exact MANwidth & um units,True,scoring_summary.json
+ML01__RP02__AU04__L2,G14,Exact nonnegative clipping,True,scoring_summary.json
+ML01__RP02__AU04__L2,G15,Resource & complete-attempt budget,True,resource_evidence.json
+ML01__RP02__AU04__L2,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,9305415e1bb57900d9205f65d96ee3bf9ea5b6c901a0ac027e42765863e24339
+ML01__RP02__AU04__L3,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+ML01__RP02__AU04__L3,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+ML01__RP02__AU04__L3,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+ML01__RP02__AU04__L3,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+ML01__RP02__AU04__L3,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+ML01__RP02__AU04__L3,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+ML01__RP02__AU04__L3,G07,Fitting/context & persistence completed,True,probe_summary.json
+ML01__RP02__AU04__L3,G08,Prospective numerical readiness,True,g08_verification.json
+ML01__RP02__AU04__L3,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+ML01__RP02__AU04__L3,G10,Exact prediction keys & ordering,True,inference_summary.json
+ML01__RP02__AU04__L3,G11,Complete 17-condition coverage,True,inference_summary.json
+ML01__RP02__AU04__L3,G12,Finite raw predictions,True,scoring_summary.json
+ML01__RP02__AU04__L3,G13,Exact MANwidth & um units,True,scoring_summary.json
+ML01__RP02__AU04__L3,G14,Exact nonnegative clipping,True,scoring_summary.json
+ML01__RP02__AU04__L3,G15,Resource & complete-attempt budget,True,resource_evidence.json
+ML01__RP02__AU04__L3,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,de7576792f1a20914b342c49702148134565be591747040d3abb7635771613d5
+DL03__RP05__AU03__L0,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+DL03__RP05__AU03__L0,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+DL03__RP05__AU03__L0,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+DL03__RP05__AU03__L0,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+DL03__RP05__AU03__L0,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+DL03__RP05__AU03__L0,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+DL03__RP05__AU03__L0,G07,Fitting/context & persistence completed,True,probe_summary.json
+DL03__RP05__AU03__L0,G08,Prospective numerical readiness,True,g08_verification.json
+DL03__RP05__AU03__L0,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+DL03__RP05__AU03__L0,G10,Exact prediction keys & ordering,True,inference_summary.json
+DL03__RP05__AU03__L0,G11,Complete 17-condition coverage,True,inference_summary.json
+DL03__RP05__AU03__L0,G12,Finite raw predictions,True,scoring_summary.json
+DL03__RP05__AU03__L0,G13,Exact MANwidth & um units,True,scoring_summary.json
+DL03__RP05__AU03__L0,G14,Exact nonnegative clipping,True,scoring_summary.json
+DL03__RP05__AU03__L0,G15,Resource & complete-attempt budget,True,resource_evidence.json
+DL03__RP05__AU03__L0,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,7648b7cc5fed55f16e22ce3054a7728f9f8e9c41e50fd23c8d554fcc8e9d9fe7
+DL03__RP05__AU03__L1,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+DL03__RP05__AU03__L1,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+DL03__RP05__AU03__L1,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+DL03__RP05__AU03__L1,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+DL03__RP05__AU03__L1,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+DL03__RP05__AU03__L1,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+DL03__RP05__AU03__L1,G07,Fitting/context & persistence completed,True,probe_summary.json
+DL03__RP05__AU03__L1,G08,Prospective numerical readiness,True,g08_verification.json
+DL03__RP05__AU03__L1,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+DL03__RP05__AU03__L1,G10,Exact prediction keys & ordering,True,inference_summary.json
+DL03__RP05__AU03__L1,G11,Complete 17-condition coverage,True,inference_summary.json
+DL03__RP05__AU03__L1,G12,Finite raw predictions,True,scoring_summary.json
+DL03__RP05__AU03__L1,G13,Exact MANwidth & um units,True,scoring_summary.json
+DL03__RP05__AU03__L1,G14,Exact nonnegative clipping,True,scoring_summary.json
+DL03__RP05__AU03__L1,G15,Resource & complete-attempt budget,True,resource_evidence.json
+DL03__RP05__AU03__L1,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,cc30d2d4983656d51688b219a8ee3f68c0bd50790930b70ac9271b8872c8f838
+DL03__RP05__AU03__L2,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+DL03__RP05__AU03__L2,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+DL03__RP05__AU03__L2,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+DL03__RP05__AU03__L2,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+DL03__RP05__AU03__L2,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+DL03__RP05__AU03__L2,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+DL03__RP05__AU03__L2,G07,Fitting/context & persistence completed,True,probe_summary.json
+DL03__RP05__AU03__L2,G08,Prospective numerical readiness,True,g08_verification.json
+DL03__RP05__AU03__L2,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+DL03__RP05__AU03__L2,G10,Exact prediction keys & ordering,True,inference_summary.json
+DL03__RP05__AU03__L2,G11,Complete 17-condition coverage,True,inference_summary.json
+DL03__RP05__AU03__L2,G12,Finite raw predictions,True,scoring_summary.json
+DL03__RP05__AU03__L2,G13,Exact MANwidth & um units,True,scoring_summary.json
+DL03__RP05__AU03__L2,G14,Exact nonnegative clipping,True,scoring_summary.json
+DL03__RP05__AU03__L2,G15,Resource & complete-attempt budget,True,resource_evidence.json
+DL03__RP05__AU03__L2,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,e92ab613c6ec462eb6733f2794694f790d662cf1943eb5d86a1f16d60dfef675
+DL03__RP05__AU03__L3,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+DL03__RP05__AU03__L3,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+DL03__RP05__AU03__L3,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+DL03__RP05__AU03__L3,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+DL03__RP05__AU03__L3,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+DL03__RP05__AU03__L3,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+DL03__RP05__AU03__L3,G07,Fitting/context & persistence completed,True,probe_summary.json
+DL03__RP05__AU03__L3,G08,Prospective numerical readiness,True,g08_verification.json
+DL03__RP05__AU03__L3,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+DL03__RP05__AU03__L3,G10,Exact prediction keys & ordering,True,inference_summary.json
+DL03__RP05__AU03__L3,G11,Complete 17-condition coverage,True,inference_summary.json
+DL03__RP05__AU03__L3,G12,Finite raw predictions,True,scoring_summary.json
+DL03__RP05__AU03__L3,G13,Exact MANwidth & um units,True,scoring_summary.json
+DL03__RP05__AU03__L3,G14,Exact nonnegative clipping,True,scoring_summary.json
+DL03__RP05__AU03__L3,G15,Resource & complete-attempt budget,True,resource_evidence.json
+DL03__RP05__AU03__L3,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,255c0db4d5a7409f1cb55f6fd78865342ec46998817a0fd602fc0acc3325e30a
+HY03_SINGLE_RAW__RP00__AU04_UM01__L0,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+HY03_SINGLE_RAW__RP00__AU04_UM01__L0,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L0,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L0,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L0,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+HY03_SINGLE_RAW__RP00__AU04_UM01__L0,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L0,G07,Fitting/context & persistence completed,True,probe_summary.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L0,G08,Prospective numerical readiness,True,g08_verification.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L0,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+HY03_SINGLE_RAW__RP00__AU04_UM01__L0,G10,Exact prediction keys & ordering,True,inference_summary.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L0,G11,Complete 17-condition coverage,True,inference_summary.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L0,G12,Finite raw predictions,True,scoring_summary.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L0,G13,Exact MANwidth & um units,True,scoring_summary.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L0,G14,Exact nonnegative clipping,True,scoring_summary.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L0,G15,Resource & complete-attempt budget,True,resource_evidence.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L0,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,b03d9341bf053bd4838f165af1ae88707a595860349b01fb47b99e00586841cd
+HY03_SINGLE_RAW__RP00__AU04_UM01__L1,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+HY03_SINGLE_RAW__RP00__AU04_UM01__L1,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L1,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L1,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L1,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+HY03_SINGLE_RAW__RP00__AU04_UM01__L1,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L1,G07,Fitting/context & persistence completed,True,probe_summary.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L1,G08,Prospective numerical readiness,True,g08_verification.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L1,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+HY03_SINGLE_RAW__RP00__AU04_UM01__L1,G10,Exact prediction keys & ordering,True,inference_summary.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L1,G11,Complete 17-condition coverage,True,inference_summary.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L1,G12,Finite raw predictions,True,scoring_summary.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L1,G13,Exact MANwidth & um units,True,scoring_summary.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L1,G14,Exact nonnegative clipping,True,scoring_summary.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L1,G15,Resource & complete-attempt budget,True,resource_evidence.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L1,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,6aafffa0f1b88ad1f41ebe72a64f64641f989934db3394526eb8d416df9890c0
+HY03_SINGLE_RAW__RP00__AU04_UM01__L2,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+HY03_SINGLE_RAW__RP00__AU04_UM01__L2,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L2,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L2,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L2,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+HY03_SINGLE_RAW__RP00__AU04_UM01__L2,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L2,G07,Fitting/context & persistence completed,True,probe_summary.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L2,G08,Prospective numerical readiness,True,g08_verification.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L2,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+HY03_SINGLE_RAW__RP00__AU04_UM01__L2,G10,Exact prediction keys & ordering,True,inference_summary.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L2,G11,Complete 17-condition coverage,True,inference_summary.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L2,G12,Finite raw predictions,True,scoring_summary.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L2,G13,Exact MANwidth & um units,True,scoring_summary.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L2,G14,Exact nonnegative clipping,True,scoring_summary.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L2,G15,Resource & complete-attempt budget,True,resource_evidence.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L2,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,aa597bb03d2405aff12c4766b3334d804cb5e32c5028be0f134ccff44b32ccb3
+HY03_SINGLE_RAW__RP00__AU04_UM01__L3,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+HY03_SINGLE_RAW__RP00__AU04_UM01__L3,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L3,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L3,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L3,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+HY03_SINGLE_RAW__RP00__AU04_UM01__L3,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L3,G07,Fitting/context & persistence completed,True,probe_summary.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L3,G08,Prospective numerical readiness,True,g08_verification.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L3,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+HY03_SINGLE_RAW__RP00__AU04_UM01__L3,G10,Exact prediction keys & ordering,True,inference_summary.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L3,G11,Complete 17-condition coverage,True,inference_summary.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L3,G12,Finite raw predictions,True,scoring_summary.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L3,G13,Exact MANwidth & um units,True,scoring_summary.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L3,G14,Exact nonnegative clipping,True,scoring_summary.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L3,G15,Resource & complete-attempt budget,True,resource_evidence.json
+HY03_SINGLE_RAW__RP00__AU04_UM01__L3,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,40a4e75d14e527c37adf72249417906f7b5f84d816c34ed9f595fa54ecd8473c
+SG06__RP00__AU00__L0,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+SG06__RP00__AU00__L0,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+SG06__RP00__AU00__L0,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+SG06__RP00__AU00__L0,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+SG06__RP00__AU00__L0,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+SG06__RP00__AU00__L0,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+SG06__RP00__AU00__L0,G07,Fitting/context & persistence completed,True,probe_summary.json
+SG06__RP00__AU00__L0,G08,Prospective numerical readiness,True,g08_verification.json
+SG06__RP00__AU00__L0,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+SG06__RP00__AU00__L0,G10,Exact prediction keys & ordering,True,inference_summary.json
+SG06__RP00__AU00__L0,G11,Complete 17-condition coverage,True,inference_summary.json
+SG06__RP00__AU00__L0,G12,Finite raw predictions,True,scoring_summary.json
+SG06__RP00__AU00__L0,G13,Exact MANwidth & um units,True,scoring_summary.json
+SG06__RP00__AU00__L0,G14,Exact nonnegative clipping,True,scoring_summary.json
+SG06__RP00__AU00__L0,G15,Resource & complete-attempt budget,True,resource_evidence.json
+SG06__RP00__AU00__L0,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,7136d7e346b9517d06c09c31aadb130de7c46f3b4407ce78dad3723075500e07
+SG06__RP00__AU00__L1,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+SG06__RP00__AU00__L1,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+SG06__RP00__AU00__L1,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+SG06__RP00__AU00__L1,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+SG06__RP00__AU00__L1,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+SG06__RP00__AU00__L1,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+SG06__RP00__AU00__L1,G07,Fitting/context & persistence completed,True,probe_summary.json
+SG06__RP00__AU00__L1,G08,Prospective numerical readiness,True,g08_verification.json
+SG06__RP00__AU00__L1,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+SG06__RP00__AU00__L1,G10,Exact prediction keys & ordering,True,inference_summary.json
+SG06__RP00__AU00__L1,G11,Complete 17-condition coverage,True,inference_summary.json
+SG06__RP00__AU00__L1,G12,Finite raw predictions,True,scoring_summary.json
+SG06__RP00__AU00__L1,G13,Exact MANwidth & um units,True,scoring_summary.json
+SG06__RP00__AU00__L1,G14,Exact nonnegative clipping,True,scoring_summary.json
+SG06__RP00__AU00__L1,G15,Resource & complete-attempt budget,True,resource_evidence.json
+SG06__RP00__AU00__L1,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,81a66a7ca3d0eb6d19486f84cd95aa75d7ba4fc1e094a21729d01d725be31b40
+SG06__RP00__AU00__L2,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+SG06__RP00__AU00__L2,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+SG06__RP00__AU00__L2,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+SG06__RP00__AU00__L2,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+SG06__RP00__AU00__L2,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+SG06__RP00__AU00__L2,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+SG06__RP00__AU00__L2,G07,Fitting/context & persistence completed,True,probe_summary.json
+SG06__RP00__AU00__L2,G08,Prospective numerical readiness,True,g08_verification.json
+SG06__RP00__AU00__L2,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+SG06__RP00__AU00__L2,G10,Exact prediction keys & ordering,True,inference_summary.json
+SG06__RP00__AU00__L2,G11,Complete 17-condition coverage,True,inference_summary.json
+SG06__RP00__AU00__L2,G12,Finite raw predictions,True,scoring_summary.json
+SG06__RP00__AU00__L2,G13,Exact MANwidth & um units,True,scoring_summary.json
+SG06__RP00__AU00__L2,G14,Exact nonnegative clipping,True,scoring_summary.json
+SG06__RP00__AU00__L2,G15,Resource & complete-attempt budget,True,resource_evidence.json
+SG06__RP00__AU00__L2,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,21e3c6bc42fb5b92152099955c20603caf5817e8499b58d2aded5cbe6d81f6c2
+SG06__RP00__AU00__L3,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+SG06__RP00__AU00__L3,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+SG06__RP00__AU00__L3,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+SG06__RP00__AU00__L3,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+SG06__RP00__AU00__L3,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+SG06__RP00__AU00__L3,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+SG06__RP00__AU00__L3,G07,Fitting/context & persistence completed,True,probe_summary.json
+SG06__RP00__AU00__L3,G08,Prospective numerical readiness,True,g08_verification.json
+SG06__RP00__AU00__L3,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+SG06__RP00__AU00__L3,G10,Exact prediction keys & ordering,True,inference_summary.json
+SG06__RP00__AU00__L3,G11,Complete 17-condition coverage,True,inference_summary.json
+SG06__RP00__AU00__L3,G12,Finite raw predictions,True,scoring_summary.json
+SG06__RP00__AU00__L3,G13,Exact MANwidth & um units,True,scoring_summary.json
+SG06__RP00__AU00__L3,G14,Exact nonnegative clipping,True,scoring_summary.json
+SG06__RP00__AU00__L3,G15,Resource & complete-attempt budget,True,resource_evidence.json
+SG06__RP00__AU00__L3,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,26c458a5b1b82104395309f8e986553109715d63c146b55b80884d131cbea269
+FM03__RP00__AU00__L0,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+FM03__RP00__AU00__L0,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+FM03__RP00__AU00__L0,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+FM03__RP00__AU00__L0,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+FM03__RP00__AU00__L0,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+FM03__RP00__AU00__L0,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+FM03__RP00__AU00__L0,G07,Fitting/context & persistence completed,True,probe_summary.json
+FM03__RP00__AU00__L0,G08,Prospective numerical readiness,True,g08_verification.json
+FM03__RP00__AU00__L0,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+FM03__RP00__AU00__L0,G10,Exact prediction keys & ordering,True,inference_summary.json
+FM03__RP00__AU00__L0,G11,Complete 17-condition coverage,True,inference_summary.json
+FM03__RP00__AU00__L0,G12,Finite raw predictions,True,scoring_summary.json
+FM03__RP00__AU00__L0,G13,Exact MANwidth & um units,True,scoring_summary.json
+FM03__RP00__AU00__L0,G14,Exact nonnegative clipping,True,scoring_summary.json
+FM03__RP00__AU00__L0,G15,Resource & complete-attempt budget,True,resource_evidence.json
+FM03__RP00__AU00__L0,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,19ab65b851c92e2345f443cd8a3a54d2a6ca8cf67c20b1290409981d65a73eab
+FM03__RP00__AU00__L1,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+FM03__RP00__AU00__L1,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+FM03__RP00__AU00__L1,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+FM03__RP00__AU00__L1,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+FM03__RP00__AU00__L1,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+FM03__RP00__AU00__L1,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+FM03__RP00__AU00__L1,G07,Fitting/context & persistence completed,True,probe_summary.json
+FM03__RP00__AU00__L1,G08,Prospective numerical readiness,True,g08_verification.json
+FM03__RP00__AU00__L1,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+FM03__RP00__AU00__L1,G10,Exact prediction keys & ordering,True,inference_summary.json
+FM03__RP00__AU00__L1,G11,Complete 17-condition coverage,True,inference_summary.json
+FM03__RP00__AU00__L1,G12,Finite raw predictions,True,scoring_summary.json
+FM03__RP00__AU00__L1,G13,Exact MANwidth & um units,True,scoring_summary.json
+FM03__RP00__AU00__L1,G14,Exact nonnegative clipping,True,scoring_summary.json
+FM03__RP00__AU00__L1,G15,Resource & complete-attempt budget,True,resource_evidence.json
+FM03__RP00__AU00__L1,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,4abb1fde7c14bc6c6bc95f2366a90bd730204047c78f041175d7a17905b85b40
+FM03__RP00__AU00__L2,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+FM03__RP00__AU00__L2,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+FM03__RP00__AU00__L2,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+FM03__RP00__AU00__L2,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+FM03__RP00__AU00__L2,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+FM03__RP00__AU00__L2,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+FM03__RP00__AU00__L2,G07,Fitting/context & persistence completed,True,probe_summary.json
+FM03__RP00__AU00__L2,G08,Prospective numerical readiness,True,g08_verification.json
+FM03__RP00__AU00__L2,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+FM03__RP00__AU00__L2,G10,Exact prediction keys & ordering,True,inference_summary.json
+FM03__RP00__AU00__L2,G11,Complete 17-condition coverage,True,inference_summary.json
+FM03__RP00__AU00__L2,G12,Finite raw predictions,True,scoring_summary.json
+FM03__RP00__AU00__L2,G13,Exact MANwidth & um units,True,scoring_summary.json
+FM03__RP00__AU00__L2,G14,Exact nonnegative clipping,True,scoring_summary.json
+FM03__RP00__AU00__L2,G15,Resource & complete-attempt budget,True,resource_evidence.json
+FM03__RP00__AU00__L2,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,d7834a787dfb1039f3b3400817c2c6f4126a2e6ec6bb796535f3deef34a31831
+FM03__RP00__AU00__L3,G01,Researcher D-028 authorization,True,M08B2_RESEARCHER_AUTHORIZATION.md
+FM03__RP00__AU00__L3,G02,"Attempt, pipeline & LOSO fold identity",True,worker_spec.json
+FM03__RP00__AU00__L3,G03,Frozen model configuration,True,M08B2_FROZEN_MODEL_CONFIGURATIONS.json
+FM03__RP00__AU00__L3,G04,Preexecution source manifest,True,M08B2_PREEXECUTION_SOURCE_MANIFEST.json
+FM03__RP00__AU00__L3,G05,Authorized LOSO fitting membership,True,M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv
+FM03__RP00__AU00__L3,G06,"Representation, augmentation & X/y hashes",True,worker_spec.json
+FM03__RP00__AU00__L3,G07,Fitting/context & persistence completed,True,probe_summary.json
+FM03__RP00__AU00__L3,G08,Prospective numerical readiness,True,g08_verification.json
+FM03__RP00__AU00__L3,G09,Canonical 68-matrix evaluation identity,True,M08B2_EVALUATION_REPARTITION_REGISTER.csv
+FM03__RP00__AU00__L3,G10,Exact prediction keys & ordering,True,inference_summary.json
+FM03__RP00__AU00__L3,G11,Complete 17-condition coverage,True,inference_summary.json
+FM03__RP00__AU00__L3,G12,Finite raw predictions,True,scoring_summary.json
+FM03__RP00__AU00__L3,G13,Exact MANwidth & um units,True,scoring_summary.json
+FM03__RP00__AU00__L3,G14,Exact nonnegative clipping,True,scoring_summary.json
+FM03__RP00__AU00__L3,G15,Resource & complete-attempt budget,True,resource_evidence.json
+FM03__RP00__AU00__L3,G16,Atomic acceptance & finalization (FINALIZATION_VERIFIED),True,23bf4404d92dc05d43ee9b08efcde1778ce32d21fc7069d9310b28d13686aec0

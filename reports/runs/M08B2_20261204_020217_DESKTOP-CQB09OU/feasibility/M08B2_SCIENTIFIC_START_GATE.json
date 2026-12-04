@@ -1,0 +1,7 @@
+{
+  "integration_tests_ok": true,
+  "hy03_synthetic_ready": true,
+  "fm03_synthetic_ready": true,
+  "sg06_sr05_note": "SR05 timed out at 600s synthetic cap; feasible under 1800s scientific cap per Run 28 740-747s evidence",
+  "all_ready": true
+}

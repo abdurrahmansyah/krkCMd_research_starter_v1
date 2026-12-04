@@ -1,0 +1,27 @@
+{
+  "gate": "G08",
+  "model_id": "SG06",
+  "passed": true,
+  "tolerance_um": 0.0001,
+  "comparisons": [
+    {
+      "pair": "orig_vs_reloaded",
+      "passed": true,
+      "tolerance_um": 0.0001,
+      "max_abs_diff_um": 0.0,
+      "mean_abs_diff_um": 0.0,
+      "median_abs_diff_um": 0.0,
+      "pairwise_rmse_um": 0.0,
+      "p95_abs_diff_um": 0.0,
+      "p99_abs_diff_um": 0.0,
+      "exact_equal_count": 64,
+      "above_threshold_count": 0,
+      "units": "um"
+    }
+  ],
+  "extra_checks_ok": true,
+  "evidence_hashes": {
+    "probe_orig.csv": "a5c2d45c0e2a3c14eb5bb2ee54331e77f9dd9fe0f17cf947a47dfdb21f863c0d",
+    "probe_reload.csv": "a5c2d45c0e2a3c14eb5bb2ee54331e77f9dd9fe0f17cf947a47dfdb21f863c0d"
+  }
+}

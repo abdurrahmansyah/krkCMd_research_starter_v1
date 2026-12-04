@@ -1,0 +1,7 @@
+{
+  "slot_id": "FM03__RP00__AU00__L0",
+  "decision": "ACCEPTED",
+  "committed_utc": "2026-12-03T22:17:56.961878+00:00",
+  "precommit_gate_sha256": "b69bd2e8127989a0302b963fa72a2f73c46177e99fe89036d2c22a3101eba257",
+  "scored_predictions_sha256": "bb72771b5818513f7105f2567cd6d1b01a17af3b6c4fc3287572d2bedc3bb2c5"
+}

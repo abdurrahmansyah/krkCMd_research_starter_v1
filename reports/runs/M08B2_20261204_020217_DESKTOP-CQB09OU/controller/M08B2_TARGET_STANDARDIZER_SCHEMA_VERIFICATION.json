@@ -1,0 +1,9 @@
+{
+  "canonical_keys": [
+    "mu_train",
+    "std_train",
+    "scale_train"
+  ],
+  "permissive_fallback": false,
+  "verified": true
+}

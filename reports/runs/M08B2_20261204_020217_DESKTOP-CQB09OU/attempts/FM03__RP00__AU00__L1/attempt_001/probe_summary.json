@@ -1,0 +1,29 @@
+{
+  "run_id": "M08B2_20261204_020217_DESKTOP-CQB09OU",
+  "attempt_id": "FM03__RP00__AU00__L1__attempt_001",
+  "slot_id": "FM03__RP00__AU00__L1",
+  "pipeline_id": "FM03__RP00__AU00",
+  "model_id": "FM03",
+  "fold_id": 1,
+  "heldout_series": "CMd_0.23_2mths",
+  "checkpoint_sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+  "context_constructions": 2,
+  "context_b_kept_alive": true,
+  "designated_context_id": "FM03_L1_CONTEXT_B",
+  "device": "cuda",
+  "config": {
+    "n_estimators": 16,
+    "batch_size": 1,
+    "offload_mode": "cpu",
+    "use_amp": "auto",
+    "use_fa3": false,
+    "random_state": 42,
+    "allow_auto_download": false,
+    "device": "cuda"
+  },
+  "context_a_sec": 155.625,
+  "context_b_sec": 154.84299999999348,
+  "probe_wall_sec": 310.530999999959,
+  "peak_cuda_alloc_mb": 12109.36669921875,
+  "peak_cuda_reserved_mb": 18476.0
+}

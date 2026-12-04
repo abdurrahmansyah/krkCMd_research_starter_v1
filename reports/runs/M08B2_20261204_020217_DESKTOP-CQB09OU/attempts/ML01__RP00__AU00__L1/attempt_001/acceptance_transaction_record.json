@@ -1,0 +1,7 @@
+{
+  "slot_id": "ML01__RP00__AU00__L1",
+  "decision": "ACCEPTED",
+  "committed_utc": "2026-12-03T19:33:58.421616+00:00",
+  "precommit_gate_sha256": "f543034b4e47ef518965e221cb8cd6c9b3ddc6f38f4f69cff3dea51f0a95203c",
+  "scored_predictions_sha256": "7a48cf8532322cd89daac58af2208ccf045855029e9f31451cbb5bbb6c06022e"
+}

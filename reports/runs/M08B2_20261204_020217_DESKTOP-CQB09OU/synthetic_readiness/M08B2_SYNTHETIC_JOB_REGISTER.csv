@@ -1,0 +1,7 @@
+job_id,model_id,venv,n_rows,epochs,tol,purpose
+SR01,HY03_SINGLE_RAW,.venv-deep,256,5.0,1e-05,"Actual HY03 persistence, TargetStandardizer, load_and_verify_hy03 end-to-end"
+SR02,ML01,.venv,33612,,1e-06,ExtraTrees 33612x1002 RP05 capacity & reload
+SR03,DL03,.venv-deep,33612,5.0,0.0001,RealMLP 33612x1002 RP05 bounded 5-epoch capacity & reload
+SR04,HY03_SINGLE_RAW,.venv-deep,33612,2.0,1e-05,HY03 33612x501 DataLoader 2-epoch capacity & reload
+SR05,SG06,.venv-signal-hydra,16806,,0.0001,SG06 16806x501 CPU capacity & reload
+SR06,FM03,.venv-foundation,16806,,0.1,FM03 16806x501 CUDA Context A/B capacity & 0.10 um readiness

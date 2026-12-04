@@ -1,0 +1,18 @@
+{
+  "frozen_sources": {
+    "scripts\\run_m08b2_controller.py": "eb73305556706ba0a6c2ea9ffc273a237b981c9236e17bf299feb0f71018928b",
+    "scripts\\m08b2_fit_worker.py": "d0ab942fe08680ec20d0bc85b2b3b9e31b9d57b461a8c5cea1abce98e3d4059a",
+    "scripts\\m08b2_fm03_worker.py": "f46e0a6c5332ec939c5d4f48d4ecfe0a17bf7efe7b3dd0de518bfe817b679d01",
+    "scripts\\m08b2_scoring_worker.py": "24562d86e77675580e5b81db62173a83948b8bae823eee9262fb10484d8e3b9a",
+    "src\\evaluation\\m08b2_ledger.py": "5a147ab4e76a21bb595f51f488b5b6332006d1384383683e7dfebd7760cd9450",
+    "src\\evaluation\\m08b2_gates.py": "db436e0b5e36bfa8d9981d2cc7829eefdabc08306b0fd55bada80648ebd72c95",
+    "src\\evaluation\\m08b2_hy03_adapter.py": "6fb3907979edccf54ad9d0e91a86b6cf3503847a8db6333b584ccb968d984244",
+    "src\\evaluation\\m07c_hy03_persistence_v1_1.py": "221a437d45890610542834528cb901d13880f24877a2f514eafb3e9f4c67bdbe",
+    "src\\evaluation\\m07c_hy03_persistence.py": "7913307037f33516f77b9911cb8085a8cf8c83c9c10bb5d3241543be70bda892",
+    "src\\evaluation\\m07c_hy03_training_v1_1.py": "96d511a502edbd577aef692e80c75e238814bf40b84bdc5dcd7629eb405faccc",
+    "src\\features\\m07c_hy03_inputs.py": "3d609a9deb3754e804014a1de7d56c876cf390fd70850b182008d88c1a7488c3",
+    "src\\features\\m07a_representations.py": "ed7b46475c4f12b571b780a5867690b0df2b94a0d31d6c8ec0fe6a07582884de",
+    "src\\models\\hy03_multiscale_cnn_v1_1.py": "530ce81adff037d9096ee1131a2d554788f23a7712918ef9b6b5ef10d184504a",
+    "tests\\test_m08b2_controller_integration.py": "14b3fc7d32bf559d0123e5c51ec273f530a2195012bf03da32749bd5fe55743b"
+  }
+}

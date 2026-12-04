@@ -1,0 +1,7 @@
+{
+  "slot_id": "HY03_SINGLE_RAW__RP00__AU04_UM01__L0",
+  "n_conditions": 17,
+  "n_rows": 99348,
+  "inference_wall_sec": 2.547000000020489,
+  "staged_predictions_sha256": "642c5aea4d0b602e04a8dba3ff2b881704267905cf682564271af21f4bba3d95"
+}

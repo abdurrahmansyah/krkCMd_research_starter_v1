@@ -1,0 +1,7 @@
+{
+  "slot_id": "SG06__RP00__AU00__L1",
+  "n_conditions": 17,
+  "n_rows": 66912,
+  "inference_wall_sec": 254.0779999999795,
+  "staged_predictions_sha256": "70b65e381c6818ca1ec736ae0bec594fb2a854bc1fbdf633fa4760c4cab6d88d"
+}

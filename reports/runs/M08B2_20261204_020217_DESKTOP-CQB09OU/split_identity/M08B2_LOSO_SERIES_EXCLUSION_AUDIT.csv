@@ -1,0 +1,5 @@
+loso_fold,heldout_series,zero_heldout_in_fit,zero_image_overlap,zero_row_overlap
+0,CMd_0.23_20mths,True,True,True
+1,CMd_0.23_2mths,True,True,True
+2,CMd_0.28_20mths,True,True,True
+3,CMd_0.28_2mths,True,True,True

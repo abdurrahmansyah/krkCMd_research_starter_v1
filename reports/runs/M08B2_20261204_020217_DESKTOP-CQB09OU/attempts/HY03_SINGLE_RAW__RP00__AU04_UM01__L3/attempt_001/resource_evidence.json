@@ -1,0 +1,7 @@
+{
+  "slot_id": "HY03_SINGLE_RAW__RP00__AU04_UM01__L3",
+  "peak_cuda_alloc_mb": 172.54150390625,
+  "peak_cuda_reserved_mb": 216.0,
+  "peak_vram_delta_mib": 0.0,
+  "complete_elapsed_sec": 167.26600000000326
+}

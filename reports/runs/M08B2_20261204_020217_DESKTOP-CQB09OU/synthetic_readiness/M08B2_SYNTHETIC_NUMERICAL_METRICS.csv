@@ -1,0 +1,13 @@
+job_id,model_id,elapsed_sec,passed,detail
+SR01,HY03_SINGLE_RAW,4.422000000020489,0,"actError(f""Missing required TargetStandardizer key '{req_key}' (keys={sorted(std_dict.keys())})"")
+src.evaluation.m08b2_hy03_adapter.HY03ContractError: Missing required TargetStandardizer key 'sd_train' (keys=['ddof', 'epsilon', 'mu_train', 'output_unit', 'scale_train', 'std_train', 'target_dtype'])
+"
+SR02,ML01,506.905999999959,1,max_diff=5.68434e-14
+SR03,DL03,22.45299999997951,1,max_diff=0
+SR04,HY03_SINGLE_RAW,13.90600000001723,0,"actError(f""Missing required TargetStandardizer key '{req_key}' (keys={sorted(std_dict.keys())})"")
+src.evaluation.m08b2_hy03_adapter.HY03ContractError: Missing required TargetStandardizer key 'sd_train' (keys=['ddof', 'epsilon', 'mu_train', 'output_unit', 'scale_train', 'std_train', 'target_dtype'])
+"
+SR05,SG06,600.0,0,TimeoutExpired at 600.0s synthetic cap (SG06 16806x501 CPU)
+SR06,FM03,341.39100000000326,1,max_diff=0
+SR07,HY03_SINGLE_RAW,3.296999999962281,1,max_diff=0
+SR08,HY03_SINGLE_RAW,12.51500000001397,1,max_diff=0

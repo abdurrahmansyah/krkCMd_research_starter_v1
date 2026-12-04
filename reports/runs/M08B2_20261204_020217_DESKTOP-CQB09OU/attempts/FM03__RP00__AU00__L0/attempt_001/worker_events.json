@@ -1,0 +1,62 @@
+[
+  {
+    "event": "CONTEXT_STARTED",
+    "utc": "2026-12-03T21:49:34.092285+00:00",
+    "detail": "A"
+  },
+  {
+    "event": "CONTEXT_RETURNED",
+    "utc": "2026-12-03T21:49:40.559900+00:00",
+    "detail": "A"
+  },
+  {
+    "event": "PROBE_CALL_STARTED",
+    "utc": "2026-12-03T21:49:40.559900+00:00",
+    "detail": "A1"
+  },
+  {
+    "event": "PROBE_CALL_COMPLETED",
+    "utc": "2026-12-03T21:50:44.423971+00:00",
+    "detail": "A1"
+  },
+  {
+    "event": "PROBE_CALL_STARTED",
+    "utc": "2026-12-03T21:50:44.423971+00:00",
+    "detail": "A2"
+  },
+  {
+    "event": "PROBE_CALL_COMPLETED",
+    "utc": "2026-12-03T21:51:47.997989+00:00",
+    "detail": "A2"
+  },
+  {
+    "event": "CONTEXT_STARTED",
+    "utc": "2026-12-03T21:51:48.061540+00:00",
+    "detail": "B"
+  },
+  {
+    "event": "CONTEXT_RETURNED",
+    "utc": "2026-12-03T21:51:54.550980+00:00",
+    "detail": "B"
+  },
+  {
+    "event": "PROBE_CALL_STARTED",
+    "utc": "2026-12-03T21:51:54.550980+00:00",
+    "detail": "B1"
+  },
+  {
+    "event": "PROBE_CALL_COMPLETED",
+    "utc": "2026-12-03T21:52:58.537317+00:00",
+    "detail": "B1"
+  },
+  {
+    "event": "PROBE_CALL_STARTED",
+    "utc": "2026-12-03T21:52:58.537317+00:00",
+    "detail": "B2"
+  },
+  {
+    "event": "PROBE_CALL_COMPLETED",
+    "utc": "2026-12-03T21:54:02.451969+00:00",
+    "detail": "B2"
+  }
+]

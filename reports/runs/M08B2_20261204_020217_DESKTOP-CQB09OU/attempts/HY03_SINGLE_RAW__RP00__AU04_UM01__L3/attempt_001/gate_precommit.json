@@ -1,0 +1,6 @@
+{
+  "slot_id": "HY03_SINGLE_RAW__RP00__AU04_UM01__L3",
+  "precommit_elapsed_sec": 167.204000000027,
+  "g01_g15_passed": true,
+  "g16_phase": "PRECOMMIT_ELIGIBLE"
+}

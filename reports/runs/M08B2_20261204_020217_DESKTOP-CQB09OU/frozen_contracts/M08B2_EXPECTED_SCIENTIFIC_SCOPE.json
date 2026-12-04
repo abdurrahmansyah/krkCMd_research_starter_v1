@@ -1,0 +1,13 @@
+{
+  "pipelines": 8,
+  "folds": 4,
+  "primary_slots": 32,
+  "non_fm03_fits": 28,
+  "fm03_primary_contexts": 4,
+  "fm03_total_contexts_max": 8,
+  "eval_conditions": 544,
+  "max_predictions": 2597328,
+  "non_fm03_cap_sec": 1800.0,
+  "fm03_cap_sec": 7200.0,
+  "cumulative_cap_sec": 43200.0
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "slot_id": "SG06__RP00__AU00__L2",
+    "gate_id": "G01",
+    "description": "Researcher D-028 authorization",
+    "passed": true,
+    "evidence_ref": "M08B2_RESEARCHER_AUTHORIZATION.md"
+  },
+  {
+    "slot_id": "SG06__RP00__AU00__L2",
+    "gate_id": "G02",
+    "description": "Attempt, pipeline & LOSO fold identity",
+    "passed": true,
+    "evidence_ref": "worker_spec.json"
+  },
+  {
+    "slot_id": "SG06__RP00__AU00__L2",
+    "gate_id": "G03",
+    "description": "Frozen model configuration",
+    "passed": true,
+    "evidence_ref": "M08B2_FROZEN_MODEL_CONFIGURATIONS.json"
+  },
+  {
+    "slot_id": "SG06__RP00__AU00__L2",
+    "gate_id": "G04",
+    "description": "Preexecution source manifest",
+    "passed": true,
+    "evidence_ref": "M08B2_PREEXECUTION_SOURCE_MANIFEST.json"
+  },
+  {
+    "slot_id": "SG06__RP00__AU00__L2",
+    "gate_id": "G05",
+    "description": "Authorized LOSO fitting membership",
+    "passed": true,
+    "evidence_ref": "M08B2_LOSO_SERIES_EXCLUSION_AUDIT.csv"
+  },
+  {
+    "slot_id": "SG06__RP00__AU00__L2",
+    "gate_id": "G06",
+    "description": "Representation, augmentation & X/y hashes",
+    "passed": true,
+    "evidence_ref": "worker_spec.json"
+  },
+  {
+    "slot_id": "SG06__RP00__AU00__L2",
+    "gate_id": "G07",
+    "description": "Fitting/context & persistence completed",
+    "passed": true,
+    "evidence_ref": "probe_summary.json"
+  },
+  {
+    "slot_id": "SG06__RP00__AU00__L2",
+    "gate_id": "G08",
+    "description": "Prospective numerical readiness",
+    "passed": true,
+    "evidence_ref": "g08_verification.json"
+  },
+  {
+    "slot_id": "SG06__RP00__AU00__L2",
+    "gate_id": "G09",
+    "description": "Canonical 68-matrix evaluation identity",
+    "passed": true,
+    "evidence_ref": "M08B2_EVALUATION_REPARTITION_REGISTER.csv"
+  },
+  {
+    "slot_id": "SG06__RP00__AU00__L2",
+    "gate_id": "G10",
+    "description": "Exact prediction keys & ordering",
+    "passed": true,
+    "evidence_ref": "inference_summary.json"
+  },
+  {
+    "slot_id": "SG06__RP00__AU00__L2",
+    "gate_id": "G11",
+    "description": "Complete 17-condition coverage",
+    "passed": true,
+    "evidence_ref": "inference_summary.json"
+  },
+  {
+    "slot_id": "SG06__RP00__AU00__L2",
+    "gate_id": "G12",
+    "description": "Finite raw predictions",
+    "passed": true,
+    "evidence_ref": "scoring_summary.json"
+  },
+  {
+    "slot_id": "SG06__RP00__AU00__L2",
+    "gate_id": "G13",
+    "description": "Exact MANwidth & um units",
+    "passed": true,
+    "evidence_ref": "scoring_summary.json"
+  },
+  {
+    "slot_id": "SG06__RP00__AU00__L2",
+    "gate_id": "G14",
+    "description": "Exact nonnegative clipping",
+    "passed": true,
+    "evidence_ref": "scoring_summary.json"
+  },
+  {
+    "slot_id": "SG06__RP00__AU00__L2",
+    "gate_id": "G15",
+    "description": "Resource & complete-attempt budget",
+    "passed": true,
+    "evidence_ref": "resource_evidence.json"
+  },
+  {
+    "slot_id": "SG06__RP00__AU00__L2",
+    "gate_id": "G16",
+    "description": "Atomic acceptance & finalization (FINALIZATION_VERIFIED)",
+    "passed": true,
+    "evidence_ref": "21e3c6bc42fb5b92152099955c20603caf5817e8499b58d2aded5cbe6d81f6c2"
+  }
+]

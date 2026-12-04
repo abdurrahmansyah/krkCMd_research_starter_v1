@@ -1,0 +1,7 @@
+{
+  "slot_id": "HY03_SINGLE_RAW__RP00__AU04_UM01__L0",
+  "decision": "ACCEPTED",
+  "committed_utc": "2026-12-03T20:46:57.414201+00:00",
+  "precommit_gate_sha256": "41b2a28f9652551ef6389a60bde776308ec9c6ac056f2bdd09806e7097a9fab4",
+  "scored_predictions_sha256": "47646ba23582ff4a8853c4254484cf28e2ef3b5f0fcd5d7d08336dbd28713a10"
+}

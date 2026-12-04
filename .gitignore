@@ -47,3 +47,5 @@ reports/runs/*/artifacts
 reports/runs/*/refit/artifacts
 papers/*.pdf
 !papers/.gitkeep
+for_review/M08B2_synthetic_readiness_evidence.zip
+reports/runs/M08B2_20261204_020217_DESKTOP-CQB09OU/synthetic_readiness/SR02_art.bin

@@ -1,0 +1,86 @@
+{
+  "run_id": "M08B2_20261204_020217_DESKTOP-CQB09OU",
+  "all_ok": true,
+  "archives": [
+    {
+      "zip": "M08B2_review_package.zip",
+      "entries": 72,
+      "bad_entry": null,
+      "ok": true,
+      "sha256": "300a2bdbb610dc0f0ce67efe02ffedddd677c06a90ac297fc297b0e1e708b908",
+      "size_bytes": 3158618
+    },
+    {
+      "zip": "M08B2_execution_evidence.zip",
+      "entries": 684,
+      "bad_entry": null,
+      "ok": true,
+      "sha256": "1750b3d0d705545ca22ecba6cba12fd1b34ec8497348d1174b91750ac7f96d53",
+      "size_bytes": 541755
+    },
+    {
+      "zip": "M08B2_synthetic_readiness_evidence.zip",
+      "entries": 27,
+      "bad_entry": null,
+      "ok": true,
+      "sha256": "e5d2adaf9356c1f6d2b7e18ac2bd7d4805683c932a812a36b80607da9b039ba3",
+      "size_bytes": 136860922
+    },
+    {
+      "zip": "M08B2_data_identity_evidence.zip",
+      "entries": 5,
+      "bad_entry": null,
+      "ok": true,
+      "sha256": "c981545ca3363d838fe9e4ba0dc8e6c7945c319d0d9dfd88e85fabd268cff666",
+      "size_bytes": 2239
+    },
+    {
+      "zip": "M08B2_numerical_probe_evidence.zip",
+      "entries": 108,
+      "bad_entry": null,
+      "ok": true,
+      "sha256": "91d9fb386819318faea07fef32c283e4898fc57f06e5a66e5cc7d672de36f1d3",
+      "size_bytes": 90477
+    },
+    {
+      "zip": "M08B2_prediction_evidence_ML01.zip",
+      "entries": 16,
+      "bad_entry": null,
+      "ok": true,
+      "sha256": "a89a150acb58f44a7615477ae75025b23f0d593f6d821784e4d5fefedfb99fe9",
+      "size_bytes": 28518571
+    },
+    {
+      "zip": "M08B2_prediction_evidence_DL03.zip",
+      "entries": 4,
+      "bad_entry": null,
+      "ok": true,
+      "sha256": "03d021b3696783baea8ae8b6367662e93bdb239aed5b1c49760258048719af77",
+      "size_bytes": 6964650
+    },
+    {
+      "zip": "M08B2_prediction_evidence_HY03.zip",
+      "entries": 4,
+      "bad_entry": null,
+      "ok": true,
+      "sha256": "6ae5859fc17f3c078434ad013b03511dc7c90f9a8bd9691e7705e8d96c717a46",
+      "size_bytes": 7424041
+    },
+    {
+      "zip": "M08B2_prediction_evidence_FM03.zip",
+      "entries": 4,
+      "bad_entry": null,
+      "ok": true,
+      "sha256": "ae9cb2ce686a82c03c4b3703d7a593eb8cc9d5bfed09a058ee282b5103158924",
+      "size_bytes": 7475925
+    },
+    {
+      "zip": "M08B2_prediction_evidence_SG06.zip",
+      "entries": 4,
+      "bad_entry": null,
+      "ok": true,
+      "sha256": "07017a6c2d2476ac64716150f405edff3fba0b2a45716108302eabf58ee0b8ca",
+      "size_bytes": 7326780
+    }
+  ]
+}

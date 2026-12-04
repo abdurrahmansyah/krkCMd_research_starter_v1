@@ -1,0 +1,7 @@
+{
+  "slot_id": "SG06__RP00__AU00__L2",
+  "decision": "ACCEPTED",
+  "committed_utc": "2026-12-03T21:35:32.836146+00:00",
+  "precommit_gate_sha256": "5b93b5c2699f92942fc751b5e513870a4a100d3f6d554824a7f42db76d07ae1b",
+  "scored_predictions_sha256": "b4d597c3ab62ebae48433783eb40b1c5a88fb89d07fc83f90bb8a76707f5ad9d"
+}

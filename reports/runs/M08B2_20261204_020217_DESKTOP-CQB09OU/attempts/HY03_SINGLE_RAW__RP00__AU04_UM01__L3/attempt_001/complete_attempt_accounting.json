@@ -1,0 +1,9 @@
+{
+  "slot_id": "HY03_SINGLE_RAW__RP00__AU04_UM01__L3",
+  "precommit_elapsed_sec": 167.23500000004424,
+  "complete_elapsed_sec": 167.26600000000326,
+  "precommit_sha256": "f87f1aca336b6532ce715b973d5d38926756eb61425c0192dbf799145ddde22a",
+  "transaction_sha256": "809c26c02261d62134cd1c7cd9616f6a2ef19bc10c6f4cd0358b305cf8b92023",
+  "postcommit_sha256": "85724d3a8eb55be1c78863f3615f02fa5b3399c76a058fe3e387d572623e9566",
+  "publication_sha256": "b9b35efc5147b08eacc55948efca0cc730f907b1ac431e1cd7e3ac4f8a136ca9"
+}

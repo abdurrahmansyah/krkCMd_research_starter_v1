@@ -1,0 +1,11 @@
+{
+  "status": "COMPLETE",
+  "n_scored_rows": 38964,
+  "scored_predictions_path": "C:\\PROJECT\\krkCMd_research_starter_v1\\reports\\runs\\M08B2_20261204_020217_DESKTOP-CQB09OU\\attempts\\ML01__RP02__AU04__L2\\attempt_001\\staged_scored_predictions.csv.gz",
+  "scored_predictions_sha256": "c0b9602a051136031fe83e8fd85bee10d2ab21baafa89d3be08cf619decf1863",
+  "clean_mae_raw_um": 37.66622590228224,
+  "overall_mae_raw_um": 40.17855851452716,
+  "finite_raw_ok": true,
+  "nonneg_clip_ok": true,
+  "manwidth_units_ok": true
+}
