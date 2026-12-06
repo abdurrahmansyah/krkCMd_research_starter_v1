@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "title": "Accuracy–Robustness Trade-offs in Concrete Crack-Width Estimation: A Multi-Paradigm AI Benchmark with Controlled Photometric Augmentation and Grouped Evaluation",
+    "authors": "Nur Ridho Abdurrahmansyah",
+    "affiliation": "Master of Informatics Engineering, Institut Teknologi Sepuluh Nopember (ITS), Surabaya, Indonesia",
+    "corresponding": "*Corresponding author: [Researcher Confirmation Required — email & ORCID pending researcher confirmation]",
+    "highlights_heading": "H I G H L I G H T S",
+    "highlights": [
+      "• Grouped 3-fold, 5-fold, and 4-Series LOSO evaluation across 22 unique pipelines on 19,098 krkCMd brightness profiles.",
+      "• Raw Extra Trees (E01: 14.799 µm) and TabICLv2 (B09: 14.959 µm) lead clean MAE but exceed 127 µm under P10 0.6x contrast.",
+      "• Raw+SNV concatenation + contrast augmentation (E05) and HY03 Single Raw (E06) reduce mean corrupted MAE by 38.32% and 37.38%.",
+      "• Paired image-cluster bootstrap (10,000 draws) bounds E05/E06 robustness gains away from zero under 99.29% Bonferroni intervals."
+    ],
+    "keywords": "Concrete crack width; Photometric robustness; Tabular machine learning; TabICLv2; 1D convolutional neural network; Grouped cross-validation; Cluster bootstrap",
+    "article_history": "M09-R Corrected Researcher-Review Manuscript v1.1 | Target Journal: [Researcher Confirmation Required]",
+    "abstract": "Automated concrete crack-width estimation models are routinely selected on unperturbed benchmark accuracy, leaving their sensitivity to photometric shifts poorly characterized. Using the krkCMd dataset (19,098 spatial brightness profiles x1–x501 across 36 images and four concrete Series, MANwidth reference 0.00–813.59 µm), we conduct a Series+Image grouped evaluation of 22 unique pipelines spanning 14 participating model IDs from a 32-ID registry, supplemented by 5-fold sensitivity, 4-Series Leave-One-Series-Out (LOSO) generalization, qualified historical Reference Track audits, and conditional paired image-cluster bootstrap uncertainty across seven pre-specified endpoints (C1a–C6; 10,000 Series-stratified draws). Under clean conditions, Extra Trees on raw profiles (E01) achieves 14.799 µm MAE (CCC = 0.9737) and TabICLv2 (B09) reaches 14.959 µm, outperforming the custom HY03 single-stream 1D-CNN (E06, fixed 50 epochs, 63,169 parameters, 18.941 µm) by +4.141 µm (99.29% Bonferroni interval [+2.717, +5.673] µm). However, across 16 synthetic profile perturbations (P01–P16), unenhanced E01 degrades to 39.046 µm mean corrupted MAE and 132.782 µm under 0.6x contrast reduction (P10). Training-only contrast augmentation paired with raw+SNV concatenation (1,002 features, E05) reduces mean corrupted MAE by 38.32% to 24.084 µm (C3 = -14.962 µm, 99.29% CI [-20.568, -9.772] µm), while HY03 E06 reaches 24.451 µm (-37.38%, C1b = -14.595 µm, 99.29% CI [-20.475, -9.258] µm). SNV normalization with mixed augmentation (E10) achieves the lowest worst-condition MAE (29.770 µm) at a clean-MAE cost of 25.571 µm. Across protocols, E06 versus E07 mean corrupted MAE (C2 = +0.295 µm, 99.29% CI [-0.740, +1.129] µm) reverses direction in LOSO (-0.639 µm observation-pooled), while stored historical DLMwidth (13.855 µm) and AEDwidth (34.054 µm) remain descriptive comparators due to non-equivalent provenance."
+  },
+  "sections": [
+    [
+      "1. Introduction",
+      [
+        "Quantitative measurement of surface crack width in concrete structures is critical for durability assessment, serviceability monitoring, and self-healing evaluation [1–4]. Automated vision-based workflows reduce manual inspection effort and enable dense spatial profiling across structural elements [5–9]. The open krkCMd dataset [6] provides 19,098 one-dimensional spatial brightness profiles extracted across concrete specimens undergoing healing, paired with manual reference measurements (MANwidth) and historical automated outputs [5, 6].",
+        "Despite strong clean-condition regression accuracy [10–14], machine learning models trained on unperturbed profiles can fail severely when brightness, contrast, gamma, noise, or blur conditions shift [15, 31]. Standard random row-wise splitting further masks fragility by leaking adjacent gridlines from the same image between training and test folds [34], while single aggregate error metrics obscure zero-width versus positive-width behavior and image-clustered uncertainty [35, 37].",
+        "This study addresses the need for systematic comparison of diverse AI paradigms under shared grouped evaluation and controlled synthetic profile perturbations. Specifically, we evaluate conventional tree ensembles [15–19], tabular deep learning [20–23], tabular foundation models including TabICLv2 [24–26], adapted spatial signal regressors [27–30], and a custom multiscale 1D-CNN family (HY03) across six research questions: (RQ1) clean estimation performance, (RQ2) synthetic corruption robustness, (RQ3) representation and training-only augmentation trade-offs, (RQ4) HY03 vs enhanced tabular models, (RQ5) sensitivity to 5-fold and Leave-One-Series-Out (LOSO) splits, and (RQ6) conditional image-cluster uncertainty and qualified historical reference comparisons."
+      ]
+    ],
+    [
+      "2. Materials and Methods",
+      [
+        "2.1 Dataset and Hierarchical Structure. We use the raw krkCMd corpus [6] (SHA-256 verified, 19,098 rows, 510 columns). Each observation contains 501 spatial brightness features x1–x501 (0–255 intensity), manual reference MANwidth (0.00–813.59 µm; 4,900 exact zero-width and 14,198 positive-width rows), and historical reference columns AEDwidth and DLMwidth (excluded from model inputs) (Table 1, Figure 1). Observations are hierarchically grouped into four concrete Series, 36 Series+Image groups, 3,183 Gridlines, and six Stages (1–6) per Gridline. MANwidth is treated as a manual measurement reference subject to human measurement uncertainty.",
+        "2.2 Permanent 32-Model Registry and Primary 22-Pipeline Roster. Thirty-two model IDs were pre-registered across classical ML (ML01–ML07), tabular deep learning (DL01–DL05), tabular foundation models (FM01–FM04, where FM03 is TabICLv2 [25] and FM01/FM02 are separate TabPFN candidates [24] blocked by licensing), spatial signal regressors (SG01–SG06, where SG06 is MultiROCKET-HYDRA Regression [28, 29], not a CNN), hybrid/custom models (HY01–HY05), and reference/basic comparators (RF01–RF05) (Table 2). After screening and hyperparameter optimization (95 configuration slots: 92 completed, 3 reused/duplicate), 22 unique pipelines spanning 14 distinct model IDs entered the primary Protocol B evaluation (Track I baselines B01–B13 and Track II enhancements E01–E11, with aliases E01=B01 and E02=B04).",
+        "2.3 Grouped Evaluation Protocols and Synthetic Corruptions. Unlike historical exploratory Protocol A (12,216/3,060/3,822 with image overlap), Protocol B primary uses 3-fold Series+Image grouped cross-validation (held-out folds: 6,246 / 6,444 / 6,408 rows; 66 outer slots) [34]. Sensitivity is evaluated via 5-fold grouped CV (10 complete pipelines + partial 4/5-fold FM03; no accepted E06 predictions) and 4-Series LOSO (Protocol C, 8 complete pipelines) (Figure 2). Held-out test profiles are evaluated under CLEAN plus 16 deterministic synthetic perturbations (P01–P16) [31]: brightness shifts (P01 -20, P02 +20, P08 -40, P09 +40), contrast scaling (P03 0.8x, P04 1.2x, P10 0.6x), Gaussian noise (P05 sigma=5, P06 sigma=10), Gaussian smoothing (P07 sigma=1), gamma (P11 0.7, P12 1.5), illumination gradient (P13 +/-20), salt-and-pepper impulse noise (P14 p=0.02), 4x downsampling (P15), and combined contrast+brightness+noise (P16), assuming label preservation.",
+        "2.4 Representations, Training-Only Augmentation, and HY03 Architecture. Six frozen representations are defined (Table 4, Figure 3): RP00 raw (501), RP01 mean-centered (501), RP02 per-profile Standard Normal Variate SNV(x) = (x - mean(x)) / max(std(x, ddof=0), 1e-8) [38] (501), RP03 first spatial derivative (501), RP04 Gaussian-smoothed derivative (501), and RP05 concatenation [RP00(x), RP02(x)] (1,002 features, retaining raw brightness/contrast alongside SNV; no L2 normalization or derivatives). Training-only augmentations (PCG64, 2x fitting rows = original + 1 augmented copy; no blur) comprise AU00 (none), AU01 (brightness U[-40, 40]), AU02 (contrast U[0.6, 1.4] around profile mean), AU03 (Gaussian noise sigma U[0, 10]), and AU04 (contrast -> brightness -> noise -> single [0, 255] clip). The HY03 v1.1 branch (61,056 params) applies three parallel standard convolutions (k=3, 7, 15; 1->16 channels; dilation=1; GELU), concatenation (48ch), Conv1d(48->64, k=5), MaxPool1d(2), Conv1d(64->64, k=3), a fixed non-trainable [250, 8] adaptive-average-equivalent pooling buffer (256 entries of 1/32), Flatten(512), and Linear(512->64) (Figure 4). E06 uses single-stream Raw + AU04_UM01 (fixed 50 epochs, 63,169 params); E11 uses V06 Dual Gated fusion g = sigmoid(FC128->64([h_raw, h_snv])) + AU04 (fixed 100 epochs, 132,481 params; retained historical display alias DUAL_CONCAT).",
+        "2.5 Metrics, Reference Track, and Conditional Cluster Bootstrap. Primary rankings use raw predictions (MAE, RMSE, Lin's CCC [36]), with post-hoc nonnegative clipping y_nn = max(0, y_raw) reported separately. Historical stored columns AEDwidth (RF03) and DLMwidth (RF04) are audited descriptively; prospective RF03 V2 reproduction failed (analytical method, 295 mismatches, max 234.156 µm) and RF05 was blocked before fitting due to unresolved LR schedule identity. Conditional uncertainty (M08C) evaluates seven pre-specified endpoints (C1a–C6, signed A - B in µm, Table 7) via 10,000 Series-stratified paired Series+Image cluster bootstrap draws (plus 10,000 unstratified sensitivity draws) [35, 37], reporting marginal 95% and Bonferroni-adjusted 99.29% (1 - 0.05/7) percentile intervals without formal p-values or equivalence testing."
+      ]
+    ],
+    [
+      "3. Results",
+      [
+        "3.1 Primary Clean Accuracy and Synthetic Corruption Robustness. Across all 22 primary Protocol B pipelines (Table 3, Figure 5), Extra Trees Raw (E01/B01) achieves the lowest raw CLEAN MAE at 14.799 µm (RMSE 32.088 µm, CCC 0.9737), followed by Random Forest Raw (B02, 14.948 µm) and TabICLv2 Raw (B09, 14.959 µm), whereas HY03 E06 reaches 18.941 µm. Under P01–P16 corruptions, unenhanced E01 degrades to 39.046 µm mean corrupted MAE (132.782 µm under P10 0.6x contrast) and TabICLv2 B09 degrades to 41.685 µm (127.979 µm worst).",
+        "3.2 Representations, Augmentation, HY03, and 2D Pareto Frontier. Training-only contrast augmentation with raw+SNV (E05) reduces mean corrupted MAE by 38.32% to 24.084 µm (worst 34.218 µm), and HY03 E06 reaches 24.451 µm (-37.38%, worst 34.725 µm). Pure SNV with mixed augmentation (E10) achieves the lowest worst-condition MAE (29.770 µm) at a CLEAN MAE cost of 25.571 µm, while Dual Gated HY03 E11 records 20.287 µm CLEAN / 26.021 µm mean corrupted. Six pipelines form the accepted two-dimensional Pareto frontier (raw CLEAN MAE vs raw Mean Corrupted MAE): E01/B01, B02, E03, E04, E06, and E05 (Figure 6).",
+        "3.3 Raw vs Nonnegative Postprocessing and Zero-Width Regimes. Table 8 decomposes zero-width (ZW) and positive-width (PW) errors alongside nonnegative clipping. Contrary to raw-only assumptions, HY03 E06 produces 9.195% negative predictions on CLEAN (clipping shifts CLEAN MAE from 18.941 to 18.531 µm and mean corrupted from 24.451 to 24.005 µm), E11 produces 8.833% (20.287 -> 19.934 µm), B09 TabICLv2 produces 4.288% (14.959 -> 14.954 µm), and B11 MultiROCKET-HYDRA produces 11.111% (mean corrupted 50.594 -> 48.667 µm), whereas E01 and E05 maintain 0.00% negative predictions. E09 (RealMLP Raw+SNV Noise) achieves 8.609 µm CLEAN ZW MAE.",
+        "3.4 Five-Fold Sensitivity, LOSO Heterogeneity, and Historical References. In 5-fold sensitivity (Table 5, Figure 7), E05 reduces mean corrupted MAE from 39.131 µm (E01) to 23.901 µm. FM03 TabICLv2 failed Fold 0 under G08 (0.1241 > 0.10 µm), leaving 4/5 folds (15,264 rows; 4,073 ZW): on matched 15,264-row common support, TabICLv2 minus Extra Trees CLEAN MAE is +0.4396 µm (15.5969 vs 15.1573 µm) compared with +0.3560 µm in restricted 3-fold (15.5172 vs 15.1613 µm) and +0.1596 µm in full 3-fold (N=19,098). HY03 E06 had five original 5-fold loader failures and failed bounded recovery. In 4-Series LOSO, C2 (E06 - E07 MeanCorr) reverses direction from +0.2946 µm (3-fold) to -0.6388 µm (LOSO obs-pooled) and -0.2231 µm (LOSO Series-balanced), while C5 Series-balanced is -3.5240 µm. Stored historical references (Table 6) record DLMwidth at 13.855 µm and AEDwidth at 34.054 µm CLEAN MAE.",
+        "3.5 Conditional Statistical Uncertainty (C1a–C6). Under M08C paired image-cluster bootstrap (Table 7, Figure 8), four 99.29% Bonferroni intervals lie entirely on one side of zero: C1a (+4.141 [+2.717, +5.673] µm, E06 > E01 CLEAN), C1b (-14.595 [-20.475, -9.258] µm, E06 < E01 MeanCorr), C3 (-14.962 [-20.568, -9.772] µm, E05 < E01 MeanCorr), and C5 (-2.911 [-4.413, -1.763] µm, E09 < E01 MeanCorr ZW). Three adjusted intervals include zero—C2 (+0.295 [-0.740, +1.129] µm, E06 - E07 MeanCorr), C4 (-1.003 [-2.884, +1.315] µm, E10 - E07 Worst), and C6 (+0.160 [-0.396, +0.710] µm, B09 - E01 CLEAN)—indicating that the available evidence does not establish a clear direction of difference for those pairs."
+      ]
+    ],
+    [
+      "4. Discussion",
+      [
+        "Our findings demonstrate that conventional tree ensembles (E01, B02) and TabICLv2 (B09) are highly competitive on clean krkCMd profiles, challenging assumptions that custom 1D deep networks automatically dominate clean tabular profile regression [20, 25]. However, clean accuracy fails to predict robustness under synthetic contrast, brightness, and noise perturbations: E01 and B09 suffer >127 µm worst-case errors under 0.6x contrast (P10). Combining raw+SNV features with training-only contrast augmentation (E05) or training single-stream HY03 with mixed augmentation (E06) substantially improves robustness without sacrificing practical usefulness.",
+        "Mechanistically, RP05 preserves raw intensity alongside per-profile SNV rather than removing all brightness and contrast information, while AU01–AU04 double the fitting sample count—meaning augmentation diversity and increased training exposure co-occur and cannot be fully isolated without dedicated update-matched controls. Similarly, E11 (Dual Gated, 100 epochs) differed from E06 (Single Raw, 50 epochs) in both architecture and training schedule, so E11's higher MAE does not prove dual-stream processing is unnecessary. Context-dependent ordering (e.g., C2 reversing in LOSO) and unequal provenance of stored DLM/AED references underscore the need for grouped multi-protocol evaluation."
+      ]
+    ],
+    [
+      "5. Limitations",
+      [
+        "Key limitations bound all interpretations: (1–5) single public dataset (N=19,098), only 4 Series and 36 image clusters with repeated Gridline/Stage observations and possible residual cross-image dependence; (6–10) manual reference MANwidth uncertainty, dataset-level candidate-selection dependence, historical Protocol A image overlap, prior exploratory test access, and overlapping CV training folds; (11–13) synthetic 1D profile perturbations (unknown real-world severity representativeness) assuming label preservation rather than physical re-imaging; (14–17) fixed-prediction bootstrap omitting model-refitting variability, post-descriptive endpoint specification, approximate percentile coverage, and finite tail resolution (no formal p-values or equivalence margins); (18–21) foundation-model pretraining overlap uncertainty, incomplete FM03 5-fold (Fold 0 G08 failure), absent HY03 5-fold coverage, and provisional infrastructure qualifications; (22–27) failed prospective RF03 AED reproduction, uncertain RF04 DLM provenance, blocked RF05 primary fitting, no external validation, no engineering safety certification, and incomplete historical dependency packaging."
+      ]
+    ],
+    [
+      "6. Conclusion",
+      [
+        "On krkCMd spatial brightness profiles, Extra Trees (E01) and TabICLv2 (B09) achieve competitive clean crack-width accuracy but degrade sharply under synthetic photometric corruptions. Training-only augmentation paired with raw+SNV representation (E05) or deterministic multiscale HY03 (E06) substantially improves mean corrupted MAE, with 99.29% Bonferroni conditional cluster-bootstrap intervals bounded away from zero for C1b, C3, and C5. Different error objectives favor different pipelines, alternative grouped splits reveal context-dependent ordering, and independent external datasets with measured physical acquisition perturbations remain essential future work."
+      ]
+    ]
+  ],
+  "declarations": [
+    [
+      "CRediT Authorship Contribution Statement",
+      "[Researcher Confirmation Required — confirm CRediT roles before submission]"
+    ],
+    [
+      "Declaration of Competing Interest",
+      "[Researcher Confirmation Required — confirm competing-interest statement]"
+    ],
+    [
+      "Funding",
+      "[Researcher Confirmation Required — specify funding/grant or confirm none]"
+    ],
+    [
+      "AI-Assisted Writing Disclosure",
+      "[Researcher Confirmation Required — specify AI-assisted editorial tool disclosure]"
+    ],
+    [
+      "Data and Code Availability",
+      "[Researcher Confirmation Required — confirm public release scope; krkCMd source dataset is available via [6]]"
+    ]
+  ]
+}

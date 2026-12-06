@@ -1,0 +1,163 @@
+run_id: M09R_20261204_190524_DESKTOP-CQB09OU
+facts:
+- fact_id: FACT-DS-01
+  canonical_value:
+    n_obs: 19098
+    n_cols: 510
+    features: x1..x501 (501)
+    n_zw: 4900
+    n_pw: 14198
+    n_series: 4
+    n_images: 36
+    n_gridlines: 3183
+    stages: 1..6
+    sha256: CCCA7965B225F77D35567573BB557A6E0476122C381E14AB1BDA898DF9F9B909
+  unit: count/um
+  applicable_protocol: All
+  applicable_population: Full krkCMd corpus
+  source_path: data/raw/krkCMd_table.csv
+  source_hash: ccca7965b225f77d35567573bb557a6e0476122c381e14ab1bda898df9f9b909
+  researcher_decision: D-001/D-033C
+  evidence_classification: IDENTITY_VERIFIED
+  verification_status: IDENTITY_VERIFIED
+  limitation: Single public dataset; MANwidth is manual reference with measurement
+    uncertainty
+- fact_id: FACT-REG-01
+  canonical_value:
+    total_ids: 32
+    ML: ML01-ML07 (7)
+    DL: DL01-DL05 (5)
+    FM: FM01-FM04 (4)
+    SG: SG01-SG06 (6)
+    HY: HY01-HY05 (5)
+    RF: RF01-RF05 (5)
+    FM03: TabICLv2
+    SG06: MultiROCKET-HYDRA Regression
+  unit: registry
+  applicable_protocol: Registry
+  applicable_population: 32 candidates
+  source_path: configs/model_registry.yaml
+  source_hash: 6b902c8ced47d4bbd7a4fef0176940211b48a4d109108eda9ac06753c6909d11
+  researcher_decision: D-002/D-033C
+  evidence_classification: IDENTITY_VERIFIED
+  verification_status: IDENTITY_VERIFIED
+  limitation: Only 14 distinct model IDs participated in primary Protocol B (22 pipelines)
+- fact_id: FACT-REP-01
+  canonical_value:
+    RP00: Raw (501)
+    RP01: Mean-centered (501)
+    RP02: Per-profile SNV ddof=0 eps=1e-8 (501)
+    RP03: First spatial derivative (501)
+    RP04: Gaussian sigma=1 nearest + derivative (501)
+    RP05: Concat [RP00, RP02] (1,002)
+  unit: dim/formula
+  applicable_protocol: M07A+
+  applicable_population: Training & Test
+  source_path: src/features/m07a_representations.py
+  source_hash: ed7b46475c4f12b571b780a5867690b0df2b94a0d31d6c8ec0fe6a07582884de
+  researcher_decision: D-017/D-033C
+  evidence_classification: IDENTITY_VERIFIED
+  verification_status: IDENTITY_VERIFIED
+  limitation: RP05 retains raw brightness/contrast information alongside SNV
+- fact_id: FACT-AUG-01
+  canonical_value:
+    AU00: None
+    AU01: Brightness uniform [-40, 40]
+    AU02: Contrast uniform [0.6, 1.4] around profile mean
+    AU03: Gaussian noise sigma uniform [0, 10]
+    AU04: Contrast -> Brightness -> Noise -> single clip [0,255] (NO blur)
+  unit: policy
+  applicable_protocol: Training-only
+  applicable_population: Fitting folds (1x orig + 1x aug)
+  source_path: src/features/m07b_augmentation.py
+  source_hash: 6ee361eaf05a172796c4f1321a5bb03ecd1c38c9b6001185d6f8a3e5ff9b3380
+  researcher_decision: D-018/D-033C
+  evidence_classification: IDENTITY_VERIFIED
+  verification_status: IDENTITY_VERIFIED
+  limitation: Doubles training row count (diversity + exposure co-occur)
+- fact_id: FACT-HY03-01
+  canonical_value:
+    E06: HY03 Single Raw AU04_UM01 fixed 50 epochs (63,169 params)
+    E11: HY03 V06 Dual Gated AU04 fixed 100 epochs (132,481 params)
+    stems: Parallel Conv1d k=3,7,15 (1->16, dilation=1, GELU)
+    pool_buffer: Fixed [250,8] adaptive-avg-equivalent (256 nonzeros = 1/32)
+    dual_concat_params: 126273
+  unit: architecture
+  applicable_protocol: M07C-R/M08A-C
+  applicable_population: CUDA FP32 Seed 42
+  source_path: src/models/hy03_multiscale_cnn_v1_1.py
+  source_hash: 530ce81adff037d9096ee1131a2d554788f23a7712918ef9b6b5ef10d184504a
+  researcher_decision: D-019/D-033C
+  evidence_classification: IDENTITY_VERIFIED
+  verification_status: IDENTITY_VERIFIED
+  limitation: E11 display alias contains DUAL_CONCAT but executed V06 Dual Gated
+- fact_id: FACT-PARETO-01
+  canonical_value:
+    objectives:
+    - raw_clean_mae_um
+    - raw_mean_corrupted_mae_um
+    members:
+    - B01 / E01
+    - B02
+    - E03
+    - E04
+    - E06
+    - E05
+  unit: um (2D)
+  applicable_protocol: Protocol B 3-fold
+  applicable_population: N=19,098
+  source_path: reports/runs/M09_20261204_135127_DESKTOP-CQB09OU/consolidated_analysis/M09_FINAL_PARETO_REGISTER.csv
+  source_hash: cb7cf1d3fc9953dcc8a3973f31694598f4fb89101af52372d6590c6d543f2e85
+  researcher_decision: D-033D
+  evidence_classification: INHERITED_ACCEPTED_RESULT
+  verification_status: IDENTITY_VERIFIED
+  limitation: Two-dimensional frontier only; worst-condition MAE reported separately
+- fact_id: FACT-SENS-01
+  canonical_value:
+    FM03_5fold_fail: Fold 0 FAILED_G08 (0.124099731 > 0.10 um)
+    HY03_5fold_fail: 5 loader failures + schema recovery failure
+    FM03_common_support_15264:
+      3fold_full: 0.159568
+      3fold_restricted: 0.355962
+      5fold_matched: 0.43958
+  unit: um
+  applicable_protocol: 5-Fold / 3-Fold
+  applicable_population: N=19,098 / 15,264
+  source_path: reports/runs/M09_20261204_135127_DESKTOP-CQB09OU/consolidated_analysis/M09_FINAL_FIVE_FOLD_RESULTS.csv
+  source_hash: c4923843a8558865e827faa26d08fd8cd161163ee066cd40cfb7bb2cc4589a2c
+  researcher_decision: D-032B/D-033E
+  evidence_classification: INHERITED_ACCEPTED_RESULT
+  verification_status: IDENTITY_VERIFIED
+  limitation: 3,834 Fold 0 rows excluded for common-support comparison
+- fact_id: FACT-LOSO-01
+  canonical_value:
+    C2_3fold_obs: 0.29456
+    C2_loso_obs: -0.63875
+    C2_loso_sb: -0.223129
+    C5_loso_sb: -3.524037
+  unit: um
+  applicable_protocol: Protocol C LOSO
+  applicable_population: 4 Series (19,098)
+  source_path: manuscript/final/tables/T6_cross_protocol_effects.csv
+  source_hash: 56e7047a92577094d873ff7482cb4166b6c866a4f06208c11f4df7ff2502d53f
+  researcher_decision: D-032A/D-032C/D-033E
+  evidence_classification: INHERITED_ACCEPTED_RESULT
+  verification_status: IDENTITY_VERIFIED
+  limitation: C2 (E06-E07 MeanCorr) reverses direction in LOSO
+- fact_id: FACT-REF-01
+  canonical_value:
+    RF03_stored_mae: 34.05377827783014
+    RF04_stored_mae: 13.855389507907423
+    RF03_repro: FAILED (19,020 valid, 18,725 exact, 295 mismatches, 78 unsupported,
+      max 234.15625 um)
+    RF04_status: HISTORICAL_STORED_REFERENCE_ONLY
+    RF05_status: BLOCKED_PROCEDURE_IDENTITY
+  unit: um/status
+  applicable_protocol: Reference Track
+  applicable_population: N=19,098
+  source_path: reports/runs/M09_20261204_135127_DESKTOP-CQB09OU/consolidated_analysis/M09_FINAL_HISTORICAL_REFERENCE_RESULTS.csv
+  source_hash: b86bbab8a5f7bb2b8a31543970f10632f1ac88a02a405988ea995d1dd9ad5a5b
+  researcher_decision: D-030/D-033E
+  evidence_classification: INHERITED_ACCEPTED_RESULT
+  verification_status: IDENTITY_VERIFIED
+  limitation: Not equal-provenance grouped evaluation; no corruption testing

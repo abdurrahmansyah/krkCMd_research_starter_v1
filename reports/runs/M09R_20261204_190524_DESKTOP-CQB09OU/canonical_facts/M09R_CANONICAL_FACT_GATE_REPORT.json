@@ -1,0 +1,20 @@
+{
+  "run_id": "M09R_20261204_190524_DESKTOP-CQB09OU",
+  "gate_status": "PASS",
+  "checks": {
+    "dataset_x1_x501_sha256": true,
+    "permanent_32_registry_ranges": true,
+    "fm03_tabiclv2_identity": true,
+    "rp02_snv_rp05_raw_snv_1002": true,
+    "au01_au04_frozen_no_blur": true,
+    "p01_p16_frozen_mapping": true,
+    "e06_single_fixed50_63169": true,
+    "e11_dual_gated_fixed100_132481": true,
+    "evaluation_protocol_scope": true,
+    "seven_endpoint_d031h_identities": true,
+    "raw_vs_nonnegative_policy": true,
+    "two_dimensional_pareto": true,
+    "partial_5fold_coverage": true,
+    "historical_reference_dispositions": true
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "title": "Trade-off Akurasi dan Ketahanan dalam Estimasi Lebar Retak Beton: Benchmark AI Multiparadigma dengan Augmentasi Fotometrik Terkontrol dan Evaluasi Berkelompok",
+    "authors": "Nur Ridho Abdurrahmansyah",
+    "affiliation": "Magister Teknik Informatika, Institut Teknologi Sepuluh Nopember (ITS), Surabaya, Indonesia",
+    "corresponding": "*Penulis korespondensi: [Researcher Confirmation Required — email & ORCID menunggu konfirmasi peneliti]",
+    "highlights_heading": "P O I N   U T A M A",
+    "highlights": [
+      "• Evaluasi berkelompok 3-fold, 5-fold, dan LOSO 4-Seri pada 22 pipeline unik dan 19.098 profil intensitas krkCMd.",
+      "• Extra Trees mentah (E01: 14,799 µm) dan TabICLv2 (B09: 14,959 µm) unggul pada kondisi bersih namun >127 µm saat kontras 0,6x (P10).",
+      "• Konkatenasi raw+SNV + augmentasi kontras (E05) dan HY03 Single Raw (E06) menurunkan MAE gangguan rata-rata sebesar 38,32% dan 37,38%.",
+      "• Bootstrap klaster-citra berpasangan (10.000 penarikan) menjaga IK Bonferroni 99,29% untuk C1b, C3, dan C5 di bawah nol."
+    ],
+    "keywords": "Lebar retak beton; Ketahanan fotometrik; Pembelajaran mesin tabular; TabICLv2; Jaringan saraf konvolusional 1D; Validasi silang berkelompok; Bootstrap klaster",
+    "article_history": "Manuskrip Tinjauan Peneliti Terkoreksi M09-R v1.1 | Jurnal Target: [Researcher Confirmation Required]",
+    "abstract": "Model estimasi lebar retak beton otomatis umumnya dipilih berdasarkan akurasi kondisi tanpa gangguan, sehingga sensitivitasnya terhadap pergeseran fotometrik kurang terkarakterisasi. Menggunakan dataset krkCMd (19.098 profil intensitas spasial x1–x501 dari 36 citra dan empat Seri beton, acuan MANwidth 0,00–813,59 µm), kami mengevaluasi 22 pipeline unik (14 ID model berpartisipasi dari registri 32 ID) di bawah validasi silang berkelompok Series+Image, dilengkapi sensitivitas 5-fold, generalisasi Leave-One-Series-Out (LOSO), audit Reference Track historis berkualifikasi, serta ketidakpastian bersyarat bootstrap klaster-citra berpasangan pada tujuh titik akhir (C1a–C6; 10.000 penarikan terstratifikasi-Seri). Pada kondisi tanpa gangguan, Extra Trees profil mentah (E01) mencapai MAE 14,799 µm (CCC = 0,9737) dan TabICLv2 (B09) mencapai 14,959 µm, mengungguli CNN 1D multiskala HY03 aliran-tunggal (E06, 50 epoch tetap, 63.169 parameter, 18,941 µm) sebesar +4,141 µm (IK Bonferroni 99,29% [+2,717; +5,673] µm). Namun pada 16 perturbasi sintetis (P01–P16), E01 tanpa peningkatan memburuk menjadi MAE gangguan rata-rata 39,046 µm dan 132,782 µm pada kontras 0,6x (P10). Augmentasi kontras khusus data pelatihan dengan konkatenasi raw+SNV (1.002 fitur, E05) memangkas MAE gangguan rata-rata sebesar 38,32% menjadi 24,084 µm (C3 = -14,962 µm, IK 99,29% [-20,568; -9,772] µm), sementara HY03 E06 mencapai 24,451 µm (-37,38%, C1b = -14,595 µm, IK 99,29% [-20,475; -9,258] µm). Normalisasi SNV dengan augmentasi campuran (E10) meraih MAE kondisi terburuk terendah (29,770 µm) dengan biaya MAE bersih 25,571 µm. Lintas protokol, selisih MAE gangguan rata-rata E06 terhadap E07 (C2 = +0,295 µm, IK 99,29% [-0,740; +1,129] µm) berbalik arah pada LOSO (-0,639 µm pooled observasi), sedangkan DLMwidth (13,855 µm) dan AEDwidth (34,054 µm) historis tersimpan tetap bersifat pembanding deskriptif."
+  },
+  "sections": [
+    [
+      "1. Pendahuluan",
+      [
+        "Pengukuran kuantitatif lebar retak permukaan beton sangat penting untuk evaluasi durabilitas, kelayakan layan, dan pemantauan penyembuhan mandiri struktur [1–4]. Alur kerja berbasis visi otomatis mengurangi beban inspeksi manual dan memungkinkan pemrofilan spasial rapat [5–9]. Dataset terbuka krkCMd [6] menyediakan 19.098 profil intensitas kecerahan spasial satu dimensi beserta pengukuran acuan manual (MANwidth) dan keluaran metode terdahulu [5, 6].",
+        "Meskipun akurasi regresi pada kondisi tanpa gangguan sangat tinggi [10–14], model pembelajaran mesin dapat mengalami degradasi tajam saat kondisi kecerahan, kontras, gamma, derau, atau kekaburan berubah [15, 31]. Pemisahan acak tingkat baris membocorkan garis kisi berdekatan dari citra yang sama [34], sedangkan metrik agregat tunggal menutupi perilaku lebar-nol dan ketidakpastian struktur klaster citra [35, 37].",
+        "Studi ini menjawab kebutuhan perbandingan sistematis lintas paradigma AI di bawah evaluasi berkelompok bersama dan perturbasi profil sintetis terkontrol. Kami mengevaluasi ansambel pohon konvensional [15–19], pembelajaran dalam tabular [20–23], model fondasi tabular termasuk TabICLv2 [24–26], regresor sinyal spasial teradaptasi [27–30], dan keluarga CNN 1D multiskala kustom (HY03) pada enam pertanyaan penelitian (RQ1–RQ6)."
+      ]
+    ],
+    [
+      "2. Bahan dan Metode",
+      [
+        "2.1 Dataset dan Struktur Hierarkis. Kami menggunakan korpus mentah krkCMd [6] (SHA-256 terverifikasi, 19.098 baris, 510 kolom) dengan 501 fitur intensitas spasial x1–x501 (0–255), acuan manual MANwidth (0,00–813,59 µm; 4.900 observasi lebar-nol dan 14.198 lebar-positif), serta kolom acuan historis AEDwidth dan DLMwidth yang tidak dimasukkan sebagai input (Tabel 1, Gambar 1). Data terkelompok dalam 4 Seri, 36 kelompok Series+Image, 3.183 Gridline, dan 6 Stage (1–6). MANwidth diposisikan sebagai pengukuran acuan manual dengan potensi ketidakpastian pengukuran.",
+        "2.2 Registri Permanen 32 Model dan Daftar 22 Pipeline. Sebanyak 32 ID model didaftarkan pada kategori ML klasik (ML01–ML07), DL tabular (DL01–DL05), model fondasi tabular (FM01–FM04, dengan FM03 = TabICLv2 [25] dan FM01/FM02 kandidat TabPFN terpisah yang terhalang lisensi [24]), sinyal spasial (SG01–SG06, dengan SG06 = MultiROCKET-HYDRA Regression [28, 29], bukan CNN), hibrida/kustom (HY01–HY05), dan pembanding acuan (RF01–RF05) (Tabel 2). Sebanyak 22 pipeline unik (14 ID model berpartisipasi) masuk ke evaluasi utama Protocol B (B01–B13 dan E01–E11; alias E01=B01, E02=B04).",
+        "2.3 Protokol Evaluasi Berkelompok dan Gangguan Sintetis. Berbeda dari Protocol A historis (12.216/3.060/3.822 dengan tumpang-tindih citra), Protocol B utama memakai CV berkelompok 3-fold berbasis Series+Image (6.246 / 6.444 / 6.408 baris; 66 slot) [34], dilengkapi sensitivitas 5-fold (10 pipeline penuh + FM03 parsial 4/5 fold; tanpa E06) dan LOSO 4-Seri (Protocol C, 8 pipeline penuh) (Gambar 2). Data uji dievaluasi pada CLEAN serta 16 gangguan sintetis deterministik (P01–P16) [31]: pergeseran kecerahan (P01 -20, P02 +20, P08 -40, P09 +40), penskalaan kontras (P03 0,8x, P04 1,2x, P10 0,6x), derau Gaussian (P05 sigma=5, P06 sigma=10), penghalusan Gaussian (P07 sigma=1), gamma (P11 0,7, P12 1,5), gradien iluminasi (P13 +/-20), derau impuls (P14 p=0,02), downsampling 4x (P15), dan kombinasi (P16), dengan asumsi label tetap.",
+        "2.4 Representasi, Augmentasi Khusus Pelatihan, dan Arsitektur HY03. Enam representasi beku didefinisikan (Tabel 4, Gambar 3): RP00 mentah (501), RP01 pemusatan rata-rata (501), RP02 Standard Normal Variate per-profil SNV(x) = (x - mean(x)) / max(std(x, ddof=0), 1e-8) [38] (501), RP03 turunan spasial pertama (501), RP04 turunan berpenghalus Gaussian (501), dan RP05 konkatenasi [RP00(x), RP02(x)] (1.002 fitur yang mempertahankan informasi mentah bersama SNV; tanpa normalisasi L2 atau turunan). Augmentasi khusus pelatihan (PCG64, ekspansi 2x baris latih; tanpa blur) meliputi AU00 (tanpa augmentasi), AU01 (kecerahan U[-40, 40]), AU02 (kontras U[0,6, 1,4]), AU03 (derau Gaussian sigma U[0, 10]), dan AU04 (kontras -> kecerahan -> derau -> kliping [0, 255]). Cabang HY03 v1.1 (61.056 parameter) memakai tiga konvolusi paralel standar (k=3, 7, 15; 1->16; dilation=1; GELU), konkatenasi (48 kanal), Conv1d(48->64, k=5), MaxPool1d(2), Conv1d(64->64, k=3), buffer pooling ekuivalen tetap [250, 8] (256 entri 1/32, non-trainable), Flatten(512), dan Linear(512->64) (Gambar 4). E06 memakai aliran-tunggal Raw + AU04_UM01 (50 epoch tetap, 63.169 parameter); E11 memakai fusi V06 Dual Gated (100 epoch tetap, 132.481 parameter; alias tampilan historis DUAL_CONCAT).",
+        "2.5 Metrik, Reference Track, dan Bootstrap Klaster Bersyarat. Peringkat utama memakai prediksi mentah (MAE, RMSE, CCC Lin [36]), sedangkan pasca-pemrosesan non-negatif y_nn = max(0, y_raw) dilaporkan terpisah. Kolom historis tersimpan AEDwidth (RF03) dan DLMwidth (RF04) diaudit secara deskriptif; reproduksi prospektif RF03 V2 gagal (metode analitik, 295 ketidakcocokan, maks 234,156 µm) dan RF05 terblokir sebelum pelatihan karena konflik jadwal LR. Ketidakpastian bersyarat (M08C) mengevaluasi tujuh titik akhir (C1a–C6, selisih bertanda A - B dalam µm, Tabel 7) melalui 10.000 penarikan bootstrap klaster Series+Image berpasangan terstratifikasi-Seri (plus 10.000 tak terstratifikasi) [35, 37] dengan interval persentil marginal 95% dan Bonferroni 99,29% tanpa uji hipotesis formal."
+      ]
+    ],
+    [
+      "3. Hasil",
+      [
+        "3.1 Akurasi Bersih Utama dan Ketahanan Gangguan Sintetis. Pada seluruh 22 pipeline Protocol B (Tabel 3, Gambar 5), Extra Trees mentah (E01/B01) meraih MAE kondisi tanpa gangguan terendah 14,799 µm (RMSE 32,088 µm, CCC 0,9737), diikuti Random Forest (B02, 14,948 µm) dan TabICLv2 (B09, 14,959 µm), sedangkan HY03 E06 mencapai 18,941 µm. Pada P01–P16, E01 memburuk ke MAE gangguan rata-rata 39,046 µm (132,782 µm pada P10 kontras 0,6x) dan TabICLv2 B09 memburuk ke 41,685 µm (127,979 µm terburuk).",
+        "3.2 Representasi, Augmentasi, HY03, dan Batas Pareto 2D. Augmentasi kontras khusus pelatihan dengan raw+SNV (E05) memangkas MAE gangguan rata-rata sebesar 38,32% menjadi 24,084 µm (terburuk 34,218 µm), dan HY03 E06 mencapai 24,451 µm (-37,38%, terburuk 34,725 µm). SNV murni dengan augmentasi campuran (E10) meraih MAE kondisi terburuk terendah (29,770 µm) dengan biaya MAE bersih 25,571 µm, sementara HY03 Dual Gated E11 mencatat 20,287 µm bersih / 26,021 µm gangguan rata-rata. Enam pipeline membentuk batas Pareto dua dimensi (MAE bersih mentah vs MAE gangguan rata-rata mentah): E01/B01, B02, E03, E04, E06, dan E05 (Gambar 6).",
+        "3.3 Metrik Mentah vs Pasca-Pemrosesan Non-Negatif dan Rezim Lebar-Nol. Tabel 8 merinci galat lebar-nol (ZW) vs lebar-positif (PW) dan kliping non-negatif. HY03 E06 menghasilkan 9,195% prediksi negatif pada CLEAN (kliping menggeser MAE bersih 18,941 -> 18,531 µm dan gangguan rata-rata 24,451 -> 24,005 µm), E11 menghasilkan 8,833% (20,287 -> 19,934 µm), B09 TabICLv2 4,288% (14,959 -> 14,954 µm), dan B11 MultiROCKET-HYDRA 11,111% (gangguan rata-rata 50,594 -> 48,667 µm), sedangkan E01 dan E05 mempertahankan 0,00% prediksi negatif. E09 meraih MAE CLEAN ZW 8,609 µm.",
+        "3.4 Sensitivitas 5-Fold, Heterogenitas LOSO, dan Referensi Historis. Pada sensitivitas 5-fold (Tabel 5, Gambar 7), E05 menurunkan MAE gangguan rata-rata dari 39,131 µm (E01) menjadi 23,901 µm. FM03 TabICLv2 gagal pada Fold 0 di bawah gerbang G08 (0,1241 > 0,10 µm), menyisakan 4/5 fold (15.264 baris; 4.073 ZW): pada dukungan bersama 15.264 baris, selisih TabICLv2 minus Extra Trees adalah +0,4396 µm (15,5969 vs 15,1573 µm) dibanding +0,3560 µm pada 3-fold terbatas (15,5172 vs 15,1613 µm) dan +0,1596 µm pada 3-fold penuh (N=19.098). HY03 E06 mengalami lima kegagalan loader pada 5-fold. Pada LOSO 4-Seri, C2 (E06 - E07 MeanCorr) berbalik arah dari +0,2946 µm (3-fold) menjadi -0,6388 µm (LOSO pooled) dan -0,2231 µm (LOSO seimbang-Seri), sedangkan C5 seimbang-Seri adalah -3,5240 µm. Referensi historis tersimpan (Tabel 6) mencatat DLMwidth 13,855 µm dan AEDwidth 34,054 µm.",
+        "3.5 Ketidakpastian Statistik Bersyarat (C1a–C6). Pada bootstrap klaster-citra M08C (Tabel 7, Gambar 8), empat interval Bonferroni 99,29% berada sepenuhnya di satu sisi nol: C1a (+4,141 [+2,717; +5,673] µm), C1b (-14,595 [-20,475; -9,258] µm), C3 (-14,962 [-20,568; -9,772] µm), dan C5 (-2,911 [-4,413; -1,763] µm). Tiga interval mencakup nol—C2 (+0,295 [-0,740; +1,129] µm), C4 (-1,003 [-2,884; +1,315] µm), dan C6 (+0,160 [-0,396; +0,710] µm)—yang berarti bukti tersedia belum menetapkan arah perbedaan yang tegas untuk pasangan tersebut."
+      ]
+    ],
+    [
+      "4. Pembahasan",
+      [
+        "Temuan kami menunjukkan bahwa ansambel pohon konvensional (E01, B02) dan TabICLv2 (B09) sangat kompetitif pada profil krkCMd tanpa gangguan [20, 25]. Namun akurasi bersih gagal memprediksi ketahanan terhadap gangguan fotometrik sintetis karena E01 dan B09 mengalami galat terburuk >127 µm pada kontras 0,6x (P10). Penggabungan fitur raw+SNV dengan augmentasi kontras khusus pelatihan (E05) atau pelatihan HY03 aliran-tunggal dengan augmentasi campuran (E06) meningkatkan ketahanan secara substansial.",
+        "Secara mekanistik, RP05 mempertahankan intensitas mentah bersama SNV per-profil, sementara AU01–AU04 menggandakan jumlah baris pelatihan sehingga keragaman augmentasi dan paparan pelatihan terjadi bersamaan. Demikian pula, E11 (Dual Gated, 100 epoch) berbeda dari E06 (Single Raw, 50 epoch) dalam arsitektur maupun jadwal pelatihan sehingga selisihnya tidak membuktikan pemrosesan dua aliran tidak diperlukan. Pembalikan arah C2 pada LOSO dan keterbatasan provenans DLM/AED tersimpan menegaskan pentingnya evaluasi multiprotokol berkelompok."
+      ]
+    ],
+    [
+      "5. Keterbatasan",
+      [
+        "Seluruh interpretasi dibatasi oleh keterbatasan berikut: (1–5) satu dataset publik (N=19.098), hanya 4 Seri dan 36 klaster citra dengan pengulangan Gridline/Stage serta potensi dependensi antar-citra; (6–10) ketidakpastian pengukuran acuan manual MANwidth, dependensi pemilihan kandidat tingkat dataset, tumpang-tindih citra pada Protocol A historis, akses uji eksploratori terdahulu, dan tumpang-tindih set latih CV; (11–13) gangguan sintetis tingkat profil 1D (representativitas lapangan belum terukur) dengan asumsi pelestarian label; (14–17) bootstrap prediksi-tetap tanpa variabilitas pelatihan ulang, penetapan titik akhir pasca-akses deskriptif, cakupan persentil aproksimatif, dan resolusi ekor terbatas (tanpa uji signifikansi formal atau margin ekuivalensi); (18–21) ketidakpastian tumpang-tindih pra-pelatihan model fondasi, cakupan 5-fold FM03 tidak lengkap (kegagalan G08 Fold 0), ketiadaan cakupan 5-fold HY03, dan kualifikasi infrastruktur sementara; (22–27) gagalnya reproduksi RF03 AED, ketidakpastian provenans pelatihan RF04 DLM, terblokirnya RF05, ketiadaan validasi eksternal independen, ketiadaan sertifikasi keselamatan rekayasa, serta kelengkapan pengemasan dependensi historis."
+      ]
+    ],
+    [
+      "6. Kesimpulan",
+      [
+        "Pada profil intensitas spasial krkCMd, Extra Trees (E01) dan TabICLv2 (B09) memberikan estimasi kondisi bersih yang kompetitif tetapi merosot tajam di bawah gangguan fotometrik sintetis. Augmentasi khusus pelatihan dengan representasi raw+SNV (E05) atau HY03 multiskala deterministik (E06) memperbaiki MAE gangguan rata-rata secara substansial dengan interval Bonferroni 99,29% jauh dari nol pada C1b, C3, dan C5. Perbedaan objektif menghasilkan peringkat berbeda, evaluasi berkelompok alternatif menunjukkan urutan bergantung konteks, dan dataset eksternal independen dengan gangguan akuisisi fisik terukur tetap dibutuhkan pada penelitian lanjutan."
+      ]
+    ]
+  ],
+  "declarations": [
+    [
+      "Pernyataan Kontribusi Penulis (CRediT)",
+      "[Researcher Confirmation Required — konfirmasi peran CRediT sebelum pengajuan]"
+    ],
+    [
+      "Pernyataan Konflik Kepentingan",
+      "[Researcher Confirmation Required — konfirmasi pernyataan konflik kepentingan]"
+    ],
+    [
+      "Pendanaan",
+      "[Researcher Confirmation Required — cantumkan sumber pendanaan atau nyatakan tidak ada]"
+    ],
+    [
+      "Pengungkapan Penulisan Berbantuan AI",
+      "[Researcher Confirmation Required — cantumkan pengungkapan alat bantu penulisan AI]"
+    ],
+    [
+      "Ketersediaan Data dan Kode",
+      "[Researcher Confirmation Required — konfirmasi ruang lingkup rilis publik; dataset sumber krkCMd tersedia melalui [6]]"
+    ]
+  ]
+}

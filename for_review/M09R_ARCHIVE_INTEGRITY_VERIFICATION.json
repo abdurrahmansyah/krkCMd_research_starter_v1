@@ -1,0 +1,50 @@
+{
+  "run_id": "M09R_20261204_190524_DESKTOP-CQB09OU",
+  "protected_files": {
+    "n_checked": 18,
+    "n_changed": 0,
+    "all_unchanged": true
+  },
+  "archives": [
+    {
+      "zip_name": "M09R_bilingual_manuscript_package.zip",
+      "zip_size_bytes": 4037802,
+      "zip_sha256": "a76cf7f8fe210722694d662189aec508bf9d58dd1e436e69905c7d627f687a3a",
+      "n_members": 49,
+      "crc_ok": true,
+      "manifest_verified": true
+    },
+    {
+      "zip_name": "M09R_publication_assets.zip",
+      "zip_size_bytes": 1614800,
+      "zip_sha256": "8db66d0eba58e7595f63262df412f7dbeb029ec8e1aabb7edaecd37ad8eedecc",
+      "n_members": 40,
+      "crc_ok": true,
+      "manifest_verified": true
+    },
+    {
+      "zip_name": "M09R_literature_and_claim_verification.zip",
+      "zip_size_bytes": 27753,
+      "zip_sha256": "860b72e40f33a33ed9d72d67fc4b309780ec822489fd0609bdddf1a8a0671442",
+      "n_members": 10,
+      "crc_ok": true,
+      "manifest_verified": true
+    },
+    {
+      "zip_name": "M09R_reproducibility_documentation.zip",
+      "zip_size_bytes": 8376,
+      "zip_sha256": "e0dfab37a9761b4e7c8fc820574027d213bab42ceb26bfd3b1ee94748f07f316",
+      "n_members": 7,
+      "crc_ok": true,
+      "manifest_verified": true
+    },
+    {
+      "zip_name": "M09R_review_package.zip",
+      "zip_size_bytes": 28595,
+      "zip_sha256": "e6855a3df9c6e3b73e1bf42840449c1b9ad9147d5e3946115a79da02c60592f6",
+      "n_members": 21,
+      "crc_ok": true,
+      "manifest_verified": true
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "gate_status": "PASS",
+  "endpoints_verified": 7,
+  "all_seven_passed": true,
+  "endpoints": [
+    "C1a",
+    "C1b",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+  ]
+}

@@ -527,3 +527,21 @@ Append-only log. Do not rewrite old results.
   - Packaging & Protected Verification: `9/9` venvs unchanged (`0` diffs), `16/16` protected files unchanged (`0` diffs), `6/6` ZIPs in `for_review/` verified via `testzip()` + `INTERNAL_SHA256_MANIFEST.csv`, plus `M09_ARCHIVE_INTEGRITY_VERIFICATION.json` and `M09_SHA256SUMS.txt`.
   - Overall Run 34 (`M09`): `COMPLETE_WITH_DOCUMENTED_LIMITATIONS`.
 - Next: Stop cleanly (`D-032L`), deliver `for_review/result_run_34_M09.md`, and await researcher review for manual metadata confirmation (`[Researcher Confirmation Required]`) and journal submission.
+
+## EXP-032 — Milestone M09-R: Scientific Manuscript Correction, Canonical Evidence Reconciliation, and Publication Quality Review
+- Date: 2026-12-04
+- Run ID: `M09R_20261204_190524_DESKTOP-CQB09OU`
+- Parent Run: `M09_20261204_135127_DESKTOP-CQB09OU` (Agent-reported `COMPLETE_WITH_DOCUMENTED_LIMITATIONS`; Researcher reviewer disposition `PARTIAL_WITH_DOCUMENTED_LIMITATIONS`; `v1.0` classified `MAJOR_REVISION_REQUIRED`)
+- Approved Governance: `D-033A–D-033L` (`docs/DECISIONS.md`).
+- Execution Classification: `EDITORIAL_CORRECTION + SCIENTIFIC_FACT_RECONCILIATION + LITERATURE_VERIFICATION + PUBLICATION_ASSET_CORRECTION + REPRODUCIBILITY_DOCUMENTATION` (`0` fits, `0` inference, `0` new predictions, `0` bootstrap draws, `0` formal tests, `0` env mods, `0` git commits/pushes).
+- Critical & Major Corrections Completed (`16/16` in `M09R_V1_MANUSCRIPT_ERROR_INVENTORY.csv` -> `M09R_MANUSCRIPT_CORRECTION_REGISTER.csv`):
+  - `FM03 / B09` corrected from `TabPFN` to `TabICLv2` (`[25]`); `RP02` corrected to per-profile `SNV` (`[38]`); `RP05` corrected to `Raw+SNV` concatenation (`1,002` features, no L2/derivative); `AU01–AU04` and `P01–P16` reconciled to frozen implementations (no blur in `AU02/AU04`).
+  - `HY03 v1.1`: parallel standard convolutions (`k=3,7,15`, `dilation=1`), fixed `[250,8]` pooling buffer; `E06` = Single Raw `AU04_UM01` fixed `50` epochs (`63,169` params); `E11` = `V06` Dual Gated `AU04` fixed `100` epochs (`132,481` params).
+  - Dataset features corrected to `x1–x501`; permanent registry ranges corrected (`ML01–07`, `DL01–05`, `FM01–04`, `SG01–06` with `SG06 = MultiROCKET-HYDRA`, `HY01–05`, `RF01–05`); 2D Pareto frontier (`raw CLEAN MAE` vs `raw Mean Corrupted MAE`); `E06` (`9.195%` neg) & `B11 SG06` (`11.111%` neg, `50.594 -> 48.667 µm`) reconciled.
+  - All 7 `D-031H` statistical endpoints (`C1a–C6`) reconciled (`M09R_STATISTICAL_EDITORIAL_GATE.json` `PASS`); `C2` (`E06−E07` MeanCorr) LOSO reversal (`+0.2946 -> -0.6388 µm`), `FM03` 5-fold `G08` (`0.1241 > 0.10 µm`) & `15,264` common-support (`+0.4396` vs `+0.3560` vs `+0.1596 µm`), `HY03` 5-fold loader failures, `RF03` AED analytical failure, and `RF05` blocked procedure reconciled.
+- Deliverables & QA:
+  - Canonical Fact Register & Gate (`PASS`), `38` verified references (`33` local PDFs re-hashed, `5` bibliography corrections), `8` shared tables + `11` redesigned `300 dpi` PNG/SVG figures (`F1–F8` main + `SF1–SF3` supp) in `manuscript/final/v1.1/`.
+  - `manuscript/final/v1.1/krkCMd_paper_en_v1.1.docx` (`1,188,354` bytes, `4,583` words, `9` tables, `8` embedded main figures, `38` refs) and `manuscript/final/v1.1/krkCMd_paper_id_v1.1.docx` (`1,187,916` bytes, `4,377` words, `9` tables, `8` embedded main figures, `38` refs), with full-width 1-column sections for wide tables. Visual PDF rendering: `UNAVAILABLE` (`soffice`/Word COM absent).
+  - Reproducibility erratum (`Notebook 21`: `EXECUTED_WITH_PARTIAL_RECONSTRUCTION_COVERAGE`) and recursive AST source dependency register (`m09_analysis.py`, `m08c_cluster_statistics.py`, `m08c_intervals.py`).
+  - `18/18` protected files unchanged (`0` diffs); `5/5` verified ZIPs in `for_review/` (`M09R_ARCHIVE_INTEGRITY_VERIFICATION.json`, `M09R_SHA256SUMS.txt`).
+- Status: `COMPLETE_WITH_DOCUMENTED_LIMITATIONS`. Stop cleanly (`D-033L`) for final researcher review and metadata confirmation.

@@ -1,0 +1,7 @@
+artifact_group,relative_path,location_scope
+raw_dataset,data/raw/krkCMd_table.csv,Local repository
+split_manifests,reports/runs/M03_20261126_132016_DESKTOP-CQB09OU/M03_PROPOSED_SPLIT_MANIFESTS/,Local run artifact
+m08c_arrays,reports/runs/M08C_20261204_121442_DESKTOP-CQB09OU/resampling_draws/M08C_CLUSTER_MULTIPLICITY_MATRICES.npz,Local run artifact
+m09_consolidated,reports/runs/M09_20261204_135127_DESKTOP-CQB09OU/consolidated_analysis/,Local run artifact
+v1_1_manuscripts,manuscript/final/v1.1/,Local manuscript directory
+prediction_archives,"reports/runs/M08{A,AC,AFR,B1,B1R,B2}_*/predictions/","Large outer prediction archives (13,246,128 rows total)"

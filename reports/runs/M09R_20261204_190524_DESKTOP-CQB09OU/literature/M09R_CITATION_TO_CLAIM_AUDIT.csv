@@ -1,0 +1,11 @@
+audit_id,citations,claim_summary,manuscript_scope,disposition
+CITE-01,"[1-4, 7-9]",Concrete crack-width estimation importance and vision-based measurement limitations,krkCMd & civil SHM reviews,SUPPORTED
+CITE-02,"[5, 6]","krkCMd dataset (19,098 profiles, 36 images, 4 Series) and historical AED/DLM reference columns",Original dataset & metasensor papers,SUPPORTED
+CITE-03,"[15, 16]",Random Forest [15] and Extra Trees [16] ensemble regressors,Primary tabular baselines B01/B02,SUPPORTED
+CITE-04,[17-19],"Gradient-boosted decision trees: XGBoost [17], LightGBM [18], CatBoost [19]","B03, B04/E02, B05, E08",SUPPORTED
+CITE-05,[20-23],"Tabular DL vs trees [20], FT-Transformer [21], RealMLP [22], TabM [23]",DL02-DL05 baselines & E09,SUPPORTED
+CITE-06,[24-26],"Tabular foundation models: TabPFN [24] (FM01/02 context), TabICLv2 [25] (FM03/B09), TabArena [26]",B09 TabICLv2 identity,SUPPORTED
+CITE-07,[27-30],Time-series extrinsic regression [27] and adapted signal baselines ROCKET/MultiRocket/InceptionTime [28-30],SG03-SG06 adapted context,SUPPORTED_WITH_QUALIFICATION
+CITE-08,[31],Common corruption benchmarking taxonomy adapted to synthetic 1D perturbations P01-P16,Synthetic stress-test design,SUPPORTED_WITH_QUALIFICATION
+CITE-09,"[32, 33, 38]","Standard Normal Variate (SNV) normalization [38] and spectral preprocessing analogies [32, 33]",RP02 & RP05 SNV component,SUPPORTED_WITH_QUALIFICATION
+CITE-10,[34-37],"Grouped CV [34], repeated-observation agreement [35], Lin CCC [36], cluster bootstrap [37]",Protocol B/C & M08C methods,SUPPORTED
