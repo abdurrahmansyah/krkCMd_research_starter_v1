@@ -1,0 +1,5 @@
+unresolved_id,item,reason,status
+UNRES-01,"Corresponding author email, ORCID, CRediT, Competing Interests, Funding, AI disclosure, Release scope, Target journal",Pending explicit researcher confirmation (D-033K),REQUIRES_RESEARCHER_CONFIRMATION
+UNRES-02,Visual PDF/page-layout inspection of v1.2 DOCX,LibreOffice soffice & Word COM absent in environment,UNAVAILABLE
+UNRES-03,1 priority candidate PDF not in papers/ & 1 AES-encrypted PDF,Marked UNRESOLVED_NOT_IN_LOCAL_CORPUS / UNRESOLVED_READ_ERROR in PW03,QUALIFIED_OMITTED
+UNRES-04,RF03 AED prospective V2 CLEAN reproduction & RF05 primary fitting,RF03 failed (295 mismatches); RF05 blocked before fitting,DESCRIPTIVE_ONLY / OMITTED

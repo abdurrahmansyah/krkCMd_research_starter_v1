@@ -1,0 +1,14 @@
+evidence_id,description,location,milestone,status,notes
+EV-01,"Raw krkCMd dataset (N=19,098, 510 cols, x1-x501)",data/raw/krkCMd_table.csv,M00,IDENTITY_VERIFIED,Primary dataset
+EV-02,"Frozen 3-fold, 5-fold, LOSO split manifests",reports/runs/M03_20261126_132016_DESKTOP-CQB09OU/M03_PROPOSED_SPLIT_MANIFESTS/,M03,ACCEPTED_FROZEN,Grouped CV splits
+EV-03,Permanent 32-model registry,configs/model_registry.yaml,M01-M05C,ACCEPTED_FROZEN,All 32 permanent IDs
+EV-04,Frozen representations RP00-RP05,src/features/m07a_representations.py,M07A,ACCEPTED_FROZEN,Exact RP02 SNV & RP05 Raw+SNV
+EV-05,Frozen training augmentations AU00-AU04,src/features/m07b_augmentation.py,M07B,ACCEPTED_FROZEN,Exact PCG64 training-only policies
+EV-06,Frozen perturbations P01-P16,src/features/perturbations.py,M03/M06,ACCEPTED_FROZEN,16 synthetic stress tests
+EV-07,HY03 v1.1 deterministic CNN implementation,src/models/hy03_multiscale_cnn_v1_1.py,M07C-R,ACCEPTED_FROZEN,"E06 (63,169) & E11 V06 (132,481)"
+EV-08,"Primary 3-fold Protocol B (66 slots, 7,142,652 rows)",reports/runs/M09_20261204_135127_DESKTOP-CQB09OU/consolidated_analysis/M09_FINAL_PRIMARY_22_PIPELINE_RESULTS.csv,M08A-FR,ACCEPTED_VERIFIED,22 unique pipelines
+EV-09,"5-fold grouped sensitivity (54 slots, 3,506,148 rows)",reports/runs/M09_20261204_135127_DESKTOP-CQB09OU/consolidated_analysis/M09_FINAL_FIVE_FOLD_RESULTS.csv,M08B1/B1-R,ACCEPTED_PARTIAL,10 full + FM03 4/5 + no E06
+EV-10,"Protocol C 4-Series LOSO (32 slots, 2,597,328 rows)",reports/runs/M09_20261204_135127_DESKTOP-CQB09OU/consolidated_analysis/M09_FINAL_LOSO_RESULTS.csv,M08B2,ACCEPTED_VERIFIED,8 full pipelines
+EV-11,Historical Reference Track (stored AED & DLM),reports/runs/M09_20261204_135127_DESKTOP-CQB09OU/consolidated_analysis/M09_FINAL_HISTORICAL_REFERENCE_RESULTS.csv,M08R-A/B,DESCRIPTIVE_ONLY,RF03 repro failed; RF05 blocked
+EV-12,"M08C 7-endpoint cluster bootstrap (20,000 saved draws)",reports/runs/M08C_20261204_121442_DESKTOP-CQB09OU/,M08C,ACCEPTED_WITH_ERRATA,D-032A-C errata applied in M09
+EV-13,M09-R Canonical Fact Gate & 7-Endpoint Audit,reports/runs/M09R_20261204_190524_DESKTOP-CQB09OU/,M09-R,PENDING_RESEARCHER_REVIEW,Corrected v1.1 editorial baseline

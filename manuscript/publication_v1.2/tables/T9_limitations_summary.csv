@@ -1,0 +1,8 @@
+lim_id,category,summary
+L1,Data Scope,"Single public dataset (krkCMd, N=19,098, 4 Series, 36 images); no external dataset validation."
+L2,Input Modality,"1D spatial brightness profiles (x1-x501, 6,400 dpi); does not validate arbitrary 2D field cameras."
+L3,Degradation Model,"16 frozen synthetic profile perturbations assuming label preservation, not physical re-imaging."
+L4,Cross-Validation,Overlapping CV training folds; dataset-level candidate-selection dependence remains.
+L5,Partial Coverage,"FM03 5-fold Fold 0 failed G08 (N=15,264 common support); HY03 absent from 5-fold (loader failures)."
+L6,Uncertainty Scope,Conditional fixed-prediction bootstrap intervals specified post-descriptively; no formal p-values or equivalence margins.
+L7,Reference Track,Stored AEDwidth/DLMwidth only; RF03 V2 reproduction failed; RF05 blocked; no corruption runs.

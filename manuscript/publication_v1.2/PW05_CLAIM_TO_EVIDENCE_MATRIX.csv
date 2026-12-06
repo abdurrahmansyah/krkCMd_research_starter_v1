@@ -1,0 +1,13 @@
+claim_id,claim_text,evidence_source,disposition
+CLM-01,"Clean accuracy leader: E01 (14.799 um), B02 (14.948 um), TabICLv2 B09 (14.959 um)",T3_primary_22_pipeline_results.csv,SUPPORTED
+CLM-02,Perturbation degradation: E01 degrades to 39.046 um mean corrupted and 132.782 um under P10,T3_primary_22_pipeline_results.csv,SUPPORTED
+CLM-03,E05 (Raw+SNV + AU02 contrast) cuts mean corrupted MAE by 38.32% to 24.084 um,T3_primary_22_pipeline_results.csv,SUPPORTED
+CLM-04,"E06 (HY03 Single Raw AU04_UM01 fixed50, 63,169 params) reaches 24.451 um (-37.38%)",T3 & m07c_hy03_persistence_v1_1.py,SUPPORTED
+CLM-05,E10 (SNV + AU04) achieves lowest worst-condition MAE (29.770 um) at 25.571 um clean cost,T3_primary_22_pipeline_results.csv,SUPPORTED
+CLM-06,"E11 (V06 Dual Gated AU04 fixed100, 132,481 params) achieves 20.287 clean / 26.021 mean corr",T3 & hy03_multiscale_cnn_v1_1.py,SUPPORTED_WITH_QUALIFICATION
+CLM-07,"2D Pareto frontier (raw CLEAN vs Mean Corrupted MAE): E01/B01, B02, E03, E04, E06, E05",M09_FINAL_PARETO_REGISTER.csv,SUPPORTED
+CLM-08,Raw vs Nonnegative: E06 clean neg 9.195% (18.941->18.531); B11 SG06 clean neg 11.111% (50.594->48.667 corr),T8_raw_vs_nonneg_and_zw_pw.csv,SUPPORTED
+CLM-09,"5-fold sensitivity: FM03 Fold 0 FAILED_G08 (0.1241 > 0.10 um); matched N=15,264 diff +0.4396 vs 3F +0.3560",T5_five_fold_and_loso.csv & D-032B,SUPPORTED_WITH_QUALIFICATION
+CLM-10,LOSO: C2 (E06-E07 MeanCorr) reverses direction (+0.2946 -> -0.6388 obs / -0.2231 SB),T6_cross_protocol_effects.csv & D-032A,SUPPORTED_WITH_QUALIFICATION
+CLM-11,"M08C 7 endpoints: C1a, C1b, C3, C5 Bonferroni 99.29% CIs exclude zero; C2, C4, C6 include zero",T7_statistical_7endpoints.csv,SUPPORTED_WITH_QUALIFICATION
+CLM-12,"Historical Reference Track: DLMwidth 13.855 um, AEDwidth 34.054 um (RF03 repro failed, RF05 blocked)",T6_historical_references.csv,DESCRIPTIVE_ONLY
