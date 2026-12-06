@@ -1,0 +1,6 @@
+dataset_or_domain,modality,compatibility_level,technical_rationale,status
+krkCMd Raw Images (Zenodo 14568863),"Concrete crack images (6,400 dpi, ~38.6 GB)",Retraining / physical re-extraction,Same study source; 501-px profile extraction,NOT_EXECUTED (deferred)
+Carrasco et al. (2021) crack_width,Concrete crack images,Conceptual literature comparison only,Different acquisition/calibration; resizing to 501 pts does NOT establish compatibility,LITERATURE_ONLY
+"Concrete Crack Segmentation Datasets (e.g., Crack500 / DeepCrack)",Pixel-level segmentation masks,No direct 501-pt profile inference,"Lacks calibrated 6,400 dpi spatial brightness profiles & MANwidth",INCOMPATIBLE_WITHOUT_REEXTRACTION
+"Time-Series Extrinsic Regression (Tan et al., 2021)",1D continuous target signals,Conceptual / architecture comparator only,Different physical domains (not optical crack width),CONCEPTUAL_ONLY
+NIR / Spectroscopy Calibration Transfer,1D spectral intensity curves,Conceptual SNV preprocessing analogy only,Wavelength spectra != spatial pixel brightness,CONCEPTUAL_ONLY

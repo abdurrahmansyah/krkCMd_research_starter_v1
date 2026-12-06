@@ -1,0 +1,11 @@
+asset_id,type,placement,description
+T1,Table,Main,"Dataset hierarchy (4 Series, 36 Images, ZW/PW)"
+T2,Table,Main,32-model registry participation
+T3,Table,Main,Complete 22-pipeline primary Protocol B metrics (raw MAE/RMSE/CCC/Worst)
+T4,Table,Main,"Canonical RP00-05, AU00-04 & HY03 E06/E11 specs"
+T5,Table,Main,5-fold (incl. FM03 common support) & LOSO sensitivity
+T6,Table,Main,Qualified historical Reference Track (RF03/RF04)
+T7,Table,Main,Exact 7 statistical endpoints (M08C 95% & 99.29% CIs)
+T8,Table,Main/Supp,Raw vs nonnegative clipping & ZW/PW decomposition
+F1-F8,Figures,Main,"8 redesigned v1.1 main figures (profiles, framework, schema, HY03, benchmark, Pareto, cross-protocol, forest plot)"
+SF1-SF3,Figures,Supplement,"Supplementary raw/nn, ZW/PW, and LOSO per-Series C4/C5 plots"

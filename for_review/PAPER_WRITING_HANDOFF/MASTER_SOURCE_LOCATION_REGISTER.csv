@@ -1,0 +1,10 @@
+resource_key,relative_location,contents
+raw_dataset,data/raw/krkCMd_table.csv,"19,098 rows x 510 cols"
+prediction_archives_3fold,"reports/runs/M08{A,AC,AFR}_*/predictions/","66 slots, 7,142,652 rows (not duplicated)"
+prediction_archives_5fold,"reports/runs/M08{B1,B1R}_*/predictions/","54 slots, 3,506,148 rows (not duplicated)"
+prediction_archives_loso,reports/runs/M08B2_*/predictions/,"32 slots, 2,597,328 rows (not duplicated)"
+m08c_saved_draws,reports/runs/M08C_20261204_121442_DESKTOP-CQB09OU/resampling_draws/M08C_CLUSTER_MULTIPLICITY_MATRICES.npz,"20,000 saved cluster multiplicity draws"
+m09_consolidated_tables,reports/runs/M09_20261204_135127_DESKTOP-CQB09OU/consolidated_analysis/,"Primary, 5-fold, LOSO, Pareto, Subgroup, Reference CSVs"
+m09r_canonical_facts_and_qa,reports/runs/M09R_20261204_190524_DESKTOP-CQB09OU/,"Canonical YAML, Error Inventory, Audits, QA"
+v1_1_manuscript_assets,manuscript/final/v1.1/,"EN & ID v1.1 DOCX, tables, 300-dpi figures, refs"
+papers_library,papers/,145 PDFs + 1 non-PDF file

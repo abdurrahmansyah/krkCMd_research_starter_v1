@@ -1,0 +1,6 @@
+positioning_id,positioning_theme,supporting_evidence,claim_boundaries
+POS-A,Robust concrete crack-width measurement,Strong domain fit; krkCMd [6] + DLM [5]; synthetic P01-P16 stress tests,Supported within krkCMd; synthetic corruptions != physical re-imaging
+POS-B,Accuracy-robustness trade-offs in spatial intensity-profile regression,Directly grounded in 22-pipeline 2D Pareto frontier & P01-P16 sensitivity,Strongest empirical positioning; domain remains concrete crack-width
+POS-C,AI quantitative measurement under visual degradation (concrete domain),Frames problem as reliable quantitative measurement under degraded observations,Do not claim cross-domain validation beyond krkCMd
+POS-D,Multi-paradigm robustness benchmarking,"Spans Classical ML, Tabular DL, TabICLv2, Spatial Signal (SG04/SG06), and custom HY03",Do not claim 'first-ever' benchmark solely due to model roster
+POS-E,Controlled representation & training-only augmentation,RP00-RP05 & AU00-AU04 with PCG64 deterministic expansion,Diversity and 2x exposure co-occur; E06 vs E11 differ in epochs

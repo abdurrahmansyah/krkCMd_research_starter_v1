@@ -1,0 +1,9 @@
+gap_id,missing_evidence,cause,manuscript_handling
+MISS-01,FM03 TabICLv2 5-fold Fold 0 predictions,FAILED_G08 (context discrepancy 0.124099731 > 0.10 um),"Use 4/5 common-support sensitivity (N=15,264)"
+MISS-02,HY03 E06 5-fold predictions,5 original loader failures + schema recovery failure,Absent from 5-fold C1a/C1b/C2
+MISS-03,RF03 AED prospective V2 CLEAN reproduction,"FAILED (295 mismatches, 78 unsupported, max 234.15625 um)",Report stored AEDwidth descriptively only
+MISS-04,RF04 DLMwidth corrupted-condition evaluations & training provenance,Historical stored column only; no native corruption runs,Do not compare robustness against Protocol B
+MISS-05,RF05 retrained DLM Protocol B,BLOCKED_PROCEDURE_IDENTITY (unresolved LR schedule conflict),Omitted from primary grouped evaluation
+MISS-06,Visual PDF rendering of v1.0 / v1.1 DOCX,UNAVAILABLE (LibreOffice soffice & Word COM/docx2pdf absent),Researcher must inspect DOCX visually in Word/LibreOffice
+MISS-07,Independent external dataset evaluation,Deferred (Idea 4 out of scope),Report as key limitation and future work
+MISS-08,Formal hypothesis tests / p-values / equivalence margins,Not authorized (conditional bootstrap percentile CIs only),Avoid significance/equivalence wording

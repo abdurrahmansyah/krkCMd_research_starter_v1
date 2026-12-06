@@ -1,0 +1,5 @@
+manuscript_section,citations,supported_narrative_points
+1. Introduction,"[1-9, 15-31, 34-37]","Crack-width motivation, krkCMd origin, visual degradation risk, multi-paradigm & grouped CV motivation"
+2. Materials & Methods,"[5, 6, 15-38]","krkCMd dataset [6], 32-ID families [15-30], SNV [38], corruptions [31], grouped CV [34], CCC [36], cluster bootstrap [35, 37]"
+3. Results,"[5, 6, 25]","krkCMd benchmark, TabICLv2 B09 [25], historical AED/DLM [5, 6]"
+4. Discussion,"[5, 6, 20, 22, 25, 31, 34, 38]","Tree vs TabICLv2 competitiveness [20, 25], SNV & augmentation trade-offs [38], grouped/LOSO sensitivity [34]"

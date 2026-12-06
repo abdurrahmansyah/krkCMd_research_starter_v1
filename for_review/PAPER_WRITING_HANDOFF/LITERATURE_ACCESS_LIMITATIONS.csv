@@ -1,0 +1,5 @@
+relative_path,issue,text_extracted
+papers/.gitkeep,Non-PDF file (),False
+papers/2022 CONSIDERATION OF CRACK WIDTH MEASUREMENT OF REINFORCED CONCRETE STRUCTURES BY USING PLURAL DEEP LEARNING MODELS.pdf,pypdf read error: cryptography>=3.1 is required for AES algorithm,False
+papers/2025 Crack Width Behaviour in a Concrete Retaining Wall Using Deep Learning and Image Processing Technique.pdf,pypdf read error: cryptography>=3.1 is required for AES algorithm,False
+papers/2026 RC部材の地震損傷画像からのひび割れセグメントの自動抽出とデータの構造化手法の提案.pdf,pypdf read error: cryptography>=3.1 is required for AES algorithm,False
