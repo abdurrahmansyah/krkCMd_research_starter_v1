@@ -1,0 +1,23 @@
+pipeline_id,approved_role,readable_name,is_pareto_c_integrated
+ML01__RP00__AU00,B01 / E01,E01/B01: Extra Trees Raw,True
+ML02__RP00__AU00,B02,B02: Random Forest Raw,True
+FM03__RP00__AU00,B09,B09: TabICLv2 Raw,False
+ML04__RP00__AU00,B03,B03: XGBoost Raw,False
+ML01__RP05__AU03,E03,E03: ET Raw+SNV Noise,True
+ML05__RP00__AU00,B04 / E02,E02/B04: LightGBM Raw,False
+ML06__RP00__AU00,B05,B05: CatBoost Raw,False
+DL03__RP05__AU03,E09,E09: RealMLP Raw+SNV Noise,False
+DL03__RP00__AU00,B06,B06: RealMLP Raw,False
+ML01__RP05__AU01,E04,E04: ET Raw+SNV Bright,True
+HY03_SINGLE_RAW__RP00__AU04_UM01,E06,E06: HY03 Single Raw Mix50,True
+ML01__RP05__AU02,E05,E05: ET Raw+SNV Contrast,True
+HY03_DUAL_CONCAT__RP05__AU04,E11,E11: HY03 Dual Gated Mix100,False
+ML01__RP05__AU04,E07,E07: ET Raw+SNV Mixed,False
+ML05__RP05__AU04,E08,E08: LGBM Raw+SNV Mixed,False
+SG06__RP00__AU00,B11,B11: MultiROCKET-HYDRA Raw,False
+DL05__RP00__AU00,B08,B08: TabM Raw,False
+DL04__RP00__AU00,B07,B07: TabR Raw,False
+ML01__RP02__AU04,E10,E10: ET SNV Mixed,False
+SG04__RP00__AU00,B10,B10: LITETime Raw,False
+RF02__RP00__AU00,B13,B13: Linear Regression,False
+RF01__RP00__AU00,B12,B12: Dummy Mean,False

@@ -1,0 +1,33 @@
+permanent_id,category,name,status_registry,in_primary_3fold,in_5fold_sensitivity,in_loso,reference_track
+ML01,classical_boosting,Extra Trees,SMOKE_TEST_PASS,True,True,True,False
+ML02,classical_boosting,Random Forest,SMOKE_TEST_PASS,True,True,False,False
+ML03,classical_boosting,HistGradientBoosting,SMOKE_TEST_PASS,False,False,False,False
+ML04,classical_boosting,XGBoost,STATIC_REVIEW,True,False,False,False
+ML05,classical_boosting,LightGBM,STATIC_REVIEW,True,True,False,False
+ML06,classical_boosting,CatBoost,STATIC_REVIEW,True,False,False,False
+ML07,classical_boosting,SVR RBF,SMOKE_TEST_PASS,False,False,False,False
+DL01,tabular_deep_learning,MLP,SMOKE_TEST_PASS_PROTOTYPE,False,False,False,False
+DL02,tabular_deep_learning,FT-Transformer,CONDITIONAL,False,False,False,False
+DL03,tabular_deep_learning,RealMLP,STATIC_REVIEW,True,True,True,False
+DL04,tabular_deep_learning,TabR,CONDITIONAL,True,False,False,False
+DL05,tabular_deep_learning,TabM,STATIC_REVIEW,True,False,False,False
+FM01,tabular_foundation_models,TabPFN-3.5,CONDITIONAL,False,False,False,False
+FM02,tabular_foundation_models,TabPFN-3.5-Fast,CONDITIONAL,False,False,False,False
+FM03,tabular_foundation_models,TabICLv2,CONDITIONAL,True,True,True,False
+FM04,tabular_foundation_models,TabDPT,CONDITIONAL,False,False,False,False
+SG01,spatial_signal_regression,Vanilla 1D-CNN,STATIC_REVIEW,False,False,False,False
+SG02,spatial_signal_regression,ResNet-1D,STATIC_REVIEW,False,False,False,False
+SG03,spatial_signal_regression,InceptionTime Regression,STATIC_REVIEW,False,False,False,False
+SG04,spatial_signal_regression,LITETime Regression,STATIC_REVIEW,True,False,False,False
+SG05,spatial_signal_regression,ROCKET Regression,STATIC_REVIEW,False,False,False,False
+SG06,spatial_signal_regression,MultiROCKET-HYDRA Regression,BLOCKED,True,True,True,False
+HY01,custom_hybrid_approaches,SNV + CatBoost,DESIGN_REQUIRED,False,False,False,False
+HY02,custom_hybrid_approaches,Derivative + Extra Trees,DESIGN_REQUIRED,False,False,False,False
+HY03,custom_hybrid_approaches,Dual-stream multiscale CNN,DESIGN_REQUIRED,True,False,True,False
+HY04,custom_hybrid_approaches,CNN + CatBoost,DESIGN_REQUIRED,False,False,False,False
+HY05,custom_hybrid_approaches,Robust stacking ensemble,DESIGN_REQUIRED,False,False,False,False
+RF01,reference_benchmarks,Dummy Mean,SMOKE_TEST_PASS,True,False,False,False
+RF02,reference_benchmarks,Linear Regression,SMOKE_TEST_PASS,True,False,False,False
+RF03,reference_benchmarks,AED original,CONDITIONAL,False,False,False,True
+RF04,reference_benchmarks,DLM pretrained,CONDITIONAL,False,False,False,True
+RF05,reference_benchmarks,DLM retrained,STATIC_REVIEW,False,False,False,True

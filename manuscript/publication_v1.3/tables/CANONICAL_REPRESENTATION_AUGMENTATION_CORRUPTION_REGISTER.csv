@@ -1,0 +1,31 @@
+code,category,dim,definition
+RP00,Representation,501,"Raw spatial brightness profile (x1..x501, 0-255)"
+RP01,Representation,501,Per-profile mean centering: x_i - mean(x)
+RP02,Representation,501,"Per-profile SNV: (x_i - mean(x)) / max(std(x, ddof=0), 1e-8)"
+RP03,Representation,501,"First spatial derivative via np.gradient(x, 1.0, edge_order=1)"
+RP04,Representation,501,"Gaussian smoothing (sigma=1, nearest, truncate=4) + derivative"
+RP05,Representation,1002,"Concatenation [RP00(x), RP02(x)] (raw + SNV, 501+501)"
+AU00,Augmentation,1x,No augmentation (original fitting rows only)
+AU01,Augmentation,2x,"Training-only brightness offset U[-40, 40] + clip [0,255]"
+AU02,Augmentation,2x,"Training-only contrast scale U[0.6, 1.4] around profile mean + clip"
+AU03,Augmentation,2x,"Training-only Gaussian noise sigma U[0, 10] + clip"
+AU04,Augmentation,2x,"Mixed: contrast U[0.6,1.4] -> brightness U[-40,40] -> noise sigma U[0,10] -> single clip (no blur)"
+E06,HY03_v1.1,"63,169 params","HY03 Single Raw + AU04_UM01, fixed 50 epochs, AdamW lr=1e-3, bs=128, seed=42"
+E11,HY03_v1.1,"132,481 params","HY03 V06 Dual Gated (Raw+SNV) + AU04, fixed 100 epochs (display alias DUAL_CONCAT)"
+CLEAN,Test_Condition,None,Original unperturbed profile
+P01_bright_m20,Test_Condition,-20,"Additive brightness shift -20, clip [0,255]"
+P02_bright_p20,Test_Condition,+20,"Additive brightness shift +20, clip [0,255]"
+P03_contrast_08,Test_Condition,0.8,Contrast scale 0.8 around profile mean
+P04_contrast_12,Test_Condition,1.2,Contrast scale 1.2 around profile mean
+P05_gnoise_5,Test_Condition,sigma=5,"Gaussian noise sigma=5, seed=42"
+P06_gnoise_10,Test_Condition,sigma=10,"Gaussian noise sigma=10, seed=42"
+P07_gsmooth_1,Test_Condition,sigma=1,"Gaussian smoothing sigma=1, mode='nearest'"
+P08_bright_m40,Test_Condition,-40,"Additive brightness shift -40, clip [0,255]"
+P09_bright_p40,Test_Condition,+40,"Additive brightness shift +40, clip [0,255]"
+P10_contrast_06,Test_Condition,0.6,Contrast scale 0.6 around profile mean
+P11_gamma_07,Test_Condition,gamma=0.7,"Gamma 0.7 on normalized [0,1] profile"
+P12_gamma_15,Test_Condition,gamma=1.5,"Gamma 1.5 on normalized [0,1] profile"
+P13_illum_grad_20,Test_Condition,"[-20,+20]",Linear illumination gradient -20 to +20
+P14_impulse_002,Test_Condition,p=0.02,Salt-and-pepper impulse noise p=0.02
+P15_downsample_4,Test_Condition,factor=4,4x spatial downsampling + linear interp
+P16_combined,Test_Condition,-15/0.85/5,Contrast 0.85 -> brightness -15 -> gnoise 5

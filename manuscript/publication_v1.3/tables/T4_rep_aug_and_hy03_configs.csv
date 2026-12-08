@@ -1,0 +1,14 @@
+code,category,dim,definition
+RP00,Representation,501,"Raw spatial brightness profile (x1..x501, 0-255)"
+RP01,Representation,501,Per-profile mean centering: x_i - mean(x)
+RP02,Representation,501,"Per-profile SNV: (x_i - mean(x)) / max(std(x, ddof=0), 1e-8)"
+RP03,Representation,501,"First spatial derivative via np.gradient(x, 1.0, edge_order=1)"
+RP04,Representation,501,"Gaussian smoothing (sigma=1, nearest, truncate=4) + derivative"
+RP05,Representation,1002,"Concatenation [RP00(x), RP02(x)] (raw + SNV, 501+501)"
+AU00,Augmentation,1x,No augmentation (original fitting rows only)
+AU01,Augmentation,2x,"Training-only brightness offset U[-40, 40] + clip [0,255]"
+AU02,Augmentation,2x,"Training-only contrast scale U[0.6, 1.4] around profile mean + clip"
+AU03,Augmentation,2x,"Training-only Gaussian noise sigma U[0, 10] + clip"
+AU04,Augmentation,2x,"Mixed: contrast U[0.6,1.4] -> brightness U[-40,40] -> noise sigma U[0,10] -> single clip (no blur)"
+E06,HY03_v1.1,"63,169 params","HY03 Single Raw + AU04_UM01, fixed 50 epochs, AdamW lr=1e-3, bs=128, seed=42"
+E11,HY03_v1.1,"132,481 params","HY03 V06 Dual Gated (Raw+SNV) + AU04, fixed 100 epochs (display alias DUAL_CONCAT)"

@@ -1,0 +1,12 @@
+asset,source,scope
+F01_measurement_concept,"Conceptual schematic, generated illustration","No empirical specimens, no actual perturbation curves."
+F02_actual_profiles,F1_dataset_spatial_profiles_data.csv,Two supplied representative traces; No=1 and No=6 per audit visual register.
+F03_workflow,CANONICAL_METHODS_FOR_PAPER.md; CANONICAL_PIPELINE_REGISTER.csv,"Schematic; 3-fold 22, 5-fold 10/12 complete, LOSO 8."
+F04_hy03,CANONICAL_METHODS_FOR_PAPER.md; T4_rep_aug_and_hy03_configs.csv,"Schematic; E06 single, E11 gated; not executed dual concat."
+F05_condition_heatmap,M09_FINAL_PRIMARY_CONDITION_METRICS.csv,22 x 17 = 374 conditions; raw MAE; P10 outlined.
+F06_pareto,T3_primary_22_pipeline_results.csv,All 22 plus zoom; frontier minimizes clean and mean corrupted MAE.
+F07_three_objectives,T3_primary_22_pipeline_results.csv,"E01, E05, E10 selected; separate panel scales."
+F08_controls,M07D_CONTROLLED_COMPARISON_TABLE.csv,Inner development CV; A and B contrasts for five eligible families.
+F09_cross_protocol,M09_CROSS_PROTOCOL_EXACT_PAIRED_EFFECTS.csv,"C3 only; 3-fold, 5-fold, LOSO pooled and Series-balanced."
+F10_intervals,T7_statistical_7endpoints.csv,All seven original endpoints; fixed-prediction conditional intervals.
+graphical_abstract,T3_primary_22_pipeline_results.csv,Primary observed leaders; no new scientific evaluation.

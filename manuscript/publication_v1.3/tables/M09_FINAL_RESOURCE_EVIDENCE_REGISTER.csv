@@ -1,0 +1,5 @@
+milestone,recorded_sec,note
+M05C HPO,17858.169,"95 slots, 92 completed"
+M08B1 5-Fold,20053.23,54/60 slots finalized
+M08B2 LOSO,15168.004,32/32 slots finalized
+M08C Bootstrap,9.094,Bootstrap-verification cycle only
