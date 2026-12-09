@@ -1,0 +1,159 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Figure_03_Research_Framework_v1.4">
+    <mxGraphModel dx="1100" dy="900" grid="1" gridSize="10" page="1" pageWidth="1100" pageHeight="792" background="#ffffff">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="edge0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#607785;strokeWidth=2;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=0;fontFamily=Georgia;" edge="1" parent="1" source="data" target="dev">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#607785;strokeWidth=2;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=0;fontFamily=Georgia;" edge="1" parent="1" source="dev" target="a">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="550" y="191"/>
+              <mxPoint x="280" y="191"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#607785;strokeWidth=2;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=0;fontFamily=Georgia;" edge="1" parent="1" source="dev" target="b">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="550" y="191"/>
+              <mxPoint x="820" y="191"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#607785;strokeWidth=2;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=0;fontFamily=Georgia;" edge="1" parent="1" source="a" target="pool">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="293"/>
+              <mxPoint x="550" y="293"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#607785;strokeWidth=2;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=0;fontFamily=Georgia;" edge="1" parent="1" source="b" target="pool">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="820" y="293"/>
+              <mxPoint x="550" y="293"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#607785;strokeWidth=2;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=0;fontFamily=Georgia;" edge="1" parent="1" source="pool" target="split">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#607785;strokeWidth=2;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=0;fontFamily=Georgia;" edge="1" parent="1" source="split" target="train">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="550" y="441"/>
+              <mxPoint x="270" y="441"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#607785;strokeWidth=2;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=0;fontFamily=Georgia;" edge="1" parent="1" source="split" target="test">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="550" y="441"/>
+              <mxPoint x="830" y="441"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#607785;strokeWidth=2;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;dashed=0;fontFamily=Georgia;" edge="1" parent="1" source="train" target="test">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#607785;strokeWidth=2;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=0;fontFamily=Georgia;" edge="1" parent="1" source="test" target="p3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="830" y="545"/>
+              <mxPoint x="15" y="545"/>
+              <mxPoint x="15" y="590"/>
+              <mxPoint x="195" y="590"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#607785;strokeWidth=2;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=0;fontFamily=Georgia;" edge="1" parent="1" source="test" target="p5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="830" y="545"/>
+              <mxPoint x="550" y="545"/>
+              <mxPoint x="550" y="550"/>
+              <mxPoint x="550" y="585"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#607785;strokeWidth=2;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=0;fontFamily=Georgia;" edge="1" parent="1" source="test" target="loso">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="830" y="545"/>
+              <mxPoint x="905" y="545"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#607785;strokeWidth=2;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=0;fontFamily=Georgia;" edge="1" parent="1" source="p3" target="out">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="195.0" y="689"/>
+              <mxPoint x="550" y="689"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#607785;strokeWidth=2;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=0;fontFamily=Georgia;" edge="1" parent="1" source="p5" target="out">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="550.0" y="689"/>
+              <mxPoint x="550" y="689"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#607785;strokeWidth=2;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=0;fontFamily=Georgia;" edge="1" parent="1" source="loso" target="out">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="905.0" y="689"/>
+              <mxPoint x="550" y="689"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="data" value="krkCMd: 19,098 reference-paired profiles&#10;501 spatial intensity values; manual width (µm)" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#243b4a;strokeColor=#243b4a;strokeWidth=1.6;fontFamily=Georgia;fontSize=20;fontColor=#ffffff;fontStyle=1;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="220" y="15" width="660" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="dev" value="Development: 23 screened candidates&#10;Grouped inner CV; frozen configurations (32-ID registry)" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#aab8c1;strokeWidth=1.6;fontFamily=Georgia;fontSize=19;fontColor=#253b48;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="220" y="108" width="660" height="66" as="geometry"/>
+        </mxCell>
+        <mxCell id="a" value="A | Model comparison&#10;13 baseline roles across model paradigms" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#eaf1f5;strokeColor=#7893a5;strokeWidth=1.6;fontFamily=Georgia;fontSize=20;fontColor=#253b48;fontStyle=1;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="30" y="208" width="500" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="b" value="B | Robustness enhancement&#10;11 enhancement roles; selected strategies" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#e8f0eb;strokeColor=#789788;strokeWidth=1.6;fontFamily=Georgia;fontSize=19;fontColor=#253b48;fontStyle=1;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="570" y="208" width="500" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="pool" value="22 unique pipelines (two overlapping roles)" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#243b4a;strokeColor=#243b4a;strokeWidth=1.6;fontFamily=Georgia;fontSize=20;fontColor=#ffffff;fontStyle=1;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="255" y="309" width="590" height="47" as="geometry"/>
+        </mxCell>
+        <mxCell id="split" value="Group-based partitioning within each protocol" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#aab8c1;strokeWidth=1.6;fontFamily=Georgia;fontSize=20;fontColor=#253b48;fontStyle=1;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="255" y="381" width="590" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="train" value="Training groups&#10;Augment fitting rows only → represent → fit" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#e8f0eb;strokeColor=#789788;strokeWidth=1.6;fontFamily=Georgia;fontSize=19;fontColor=#253b48;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="30" y="456" width="480" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="test" value="Held-out groups&#10;CLEAN + 16 perturbations → represent → predict" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#eaf1f5;strokeColor=#7893a5;strokeWidth=1.6;fontFamily=Georgia;fontSize=18;fontColor=#253b48;fontStyle=0;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="590" y="456" width="480" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="cov" value="Evaluation coverage" style="text;rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.6;fontFamily=Georgia;fontSize=17;fontColor=#253b48;fontStyle=1;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="30" y="562" width="330" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="p3" value="Primary: grouped 3-fold&#10;22/22 complete" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#eaf1f5;strokeColor=#7893a5;strokeWidth=1.6;fontFamily=Georgia;fontSize=19;fontColor=#253b48;fontStyle=1;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="30" y="604" width="330" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="p5" value="Selected: grouped 5-fold&#10;10/12 complete; 1 partial; 1 absent" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#aab8c1;strokeWidth=1.6;fontFamily=Georgia;fontSize=15;fontColor=#253b48;fontStyle=1;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="385" y="604" width="330" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="loso" value="Selected: LOSO&#10;8/8 complete; four Series" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#aab8c1;strokeWidth=1.6;fontFamily=Georgia;fontSize=19;fontColor=#253b48;fontStyle=1;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="740" y="604" width="330" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="out" value="Clean MAE · Mean corrupted MAE · Worst-condition MAE&#10;Primary: Pareto analysis and conditional paired uncertainty" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#f4eee3;strokeColor=#b69d73;strokeWidth=1.6;fontFamily=Georgia;fontSize=20;fontColor=#253b48;fontStyle=1;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="30" y="711" width="1040" height="65" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
