@@ -1,0 +1,59 @@
+# PW08D — Rencana perluasan sitasi v1.4
+
+29 sitasi v1.3 + 42 kandidat dari korpus lokal + 3 sumber metodologis online = 74 kandidat unik berdasarkan judul. Target final minimal 60 jika seluruh klaim relevan dan pedoman jurnal mengizinkan. Ini bukan daftar sitasi final.
+
+A = tinjau dahulu; B = cadangan relevan. Review halaman awal tidak setara dengan review Methods/Results/Discussion. Metadata lokal mengikuti inventaris Codex dan belum diverifikasi ulang satu per satu. Tahun online/issue dan DOI perlu diperiksa.
+
+## Kandidat tambahan
+- **LIT-020 (B)** — Addressing the need for standardization of test methods for self-healing concrete: an inter-laboratory study on concrete with macrocapsules (2020). https://doi.org/10.1080/14686996.2020.1814117. Intro / Discussion: Standardisasi prosedur pengukuran self-healing dan konteks acuan.
+- **LIT-021 (A)** — Automated crack detection and measurement based on digital image correlation (2020). https://doi.org/10.1016/j.conbuildmat.2020.119383. Intro: Digital image correlation sebagai jalur pengukuran alternatif.
+- **LIT-022 (B)** — Strategy for Crack Width Measurement of Multiple Crack Patterns in Civil Engineering Material Testing Using a Monocular Image Sequence Analysis (2020). https://doi.org/10.1007/s41064-020-00103-2. Intro / Discussion: Urutan citra dan perpindahan untuk banyak pola retak.
+- **LIT-029 (A)** — A Crack Width Measurement Method of UAV Images Using High-Resolution Algorithms (2023). https://doi.org/10.3390/su15010478. Intro / Discussion: Resolusi citra UAV dan keterbatasan pengukuran jarak jauh.
+- **LIT-031 (B)** — Consideration of Crack Width Measurement of Reinforced Concrete Structures by Using Plural Deep Learning Models (2022). https://doi.org/10.3130/aijt.28.673. Intro: Studi komparatif pembelajaran lebar retak; verifikasi teks Jepang dahulu.
+- **LIT-032 (A)** — Intelligent Crack Detection and Quantification in the Concrete Bridge: A Deep Learning‐Assisted Image Processing Approach (2022). https://doi.org/10.1155/2022/1813821. Intro: Deteksi dan kuantifikasi retak jembatan berbasis citra.
+- **LIT-033 (A)** — Machine learning based computational approach for crack width detection of self-healing concrete (2022). https://doi.org/10.1016/j.cscm.2022.e01610. Intro / Discussion: ML untuk lebar retak self-healing; cek modalitas input agar tidak disamakan dengan profil.
+- **LIT-034 (A)** — Novel visual crack width measurement based on backbone double-scale features for improved detection automation (2023). https://doi.org/10.1016/j.engstruct.2022.115158. Intro: Fitur visual dua skala untuk pengukuran lebar.
+- **LIT-041 (A)** — Computer vision-based statistical crack quantification for concrete structures (2023). https://doi.org/10.1016/j.measurement.2023.112632. Intro / Discussion: Kuantifikasi retak berbasis statistik visual.
+- **LIT-042 (A)** — Concrete Crack Width Measurement Using a Laser Beam and Image Processing Algorithms (2023). https://doi.org/10.3390/app13084981. Intro / Discussion: Skala fisik melalui laser dan pemrosesan citra.
+- **LIT-043 (B)** — Deep CNN-based concrete cracks identification and quantification using image processing techniques (2023). https://doi.org/10.1007/s42107-022-00526-9. Intro: Identifikasi dan kuantifikasi retak berbasis CNN.
+- **LIT-045 (B)** — Semi-automatic 3D crack map generation and width evaluation for structural monitoring of reinforced concrete structures (2023). https://doi.org/10.36680/j.itcon.2023.040. Discussion: Pemetaan 3D dan pengukuran lebar; beda tahap pengukuran.
+- **LIT-048 (A)** — A Subpixel Concrete Crack Measurement Method Based on the Partial Area Effect (2024). https://doi.org/10.3390/buildings14010151. Intro: Pengukuran subpiksel dengan partial area effect.
+- **LIT-054 (A)** — Concrete crack classification based on fourier image enhancement and convolutional neural network (2024). https://doi.org/10.1007/s44290-024-00107-6. Intro / Discussion: Enhancement Fourier untuk klasifikasi retak; bukan regresi lebar.
+- **LIT-055 (A)** — Crack width and crack spacing in reinforced and prestressed concrete elements: Data description and acquisition (2024). https://doi.org/10.1016/j.dib.2024.110305. Discussion: Dataset ukuran lebar dan jarak retak; kompatibilitas eksternal belum terbukti.
+- **LIT-056 (A)** — Crack width and spacing measurement using deep learning and damage assessment for reinforced concrete non-structural wall (2024). https://doi.org/10.1016/j.cscm.2024.e03779. Intro / Discussion: Pengukuran lebar dan jarak retak pada dinding nonstruktural.
+- **LIT-058 (A)** — Deep Learning for Concrete Crack Detection and Measurement (2024). https://doi.org/10.3390/metrology4010005. Intro: Pemisahan tugas deteksi dan pengukuran dimensi.
+- **LIT-067 (B)** — Utilizing pretrained convolutional neural networks for crack detection and geometric feature recognition in concrete surface images (2024). https://doi.org/10.1016/j.jobe.2024.111386. Intro: Pengenalan fitur geometris melalui CNN pretrained.
+- **LIT-068 (A)** — A deep learning framework for real-time multi-task recognition and measurement of concrete cracks (2025). https://doi.org/10.1016/j.aei.2025.103127. Intro / Discussion: Pendekatan multitask pengenalan dan pengukuran.
+- **LIT-071 (A)** — Accurate predictions on small data with a tabular foundation model (2025). https://doi.org/10.1038/s41586-024-08328-6. Methods / Discussion: Konteks model fondasi tabular; bukan TabICLv2.
+- **LIT-073 (A)** — An Image-Based Concrete-Crack-Width Measurement Method Using Skeleton Pruning and the Edge-OrthoBoundary Algorithm (2025). https://doi.org/10.3390/buildings15142489. Intro / Discussion: Skeleton pruning dan edge-OrthoBoundary sebagai pembanding konsep.
+- **LIT-074 (B)** — Automated Crack Width Measurement in 3D Models: A Photogrammetric Approach with Image Selection (2025). https://doi.org/10.3390/info16060448. Discussion: Fotogrametri 3D untuk pengukuran; bukan validasi profil.
+- **LIT-075 (A)** — Automated vision-based concrete crack measurement system (2025). https://doi.org/10.1016/j.measurement.2024.115858. Intro / Discussion: Sistem pengukuran lebar retak berbasis visi.
+- **LIT-076 (B)** — Automatic tiny crack positioning and width measurement with parallel laser line‐camera system (2025). https://doi.org/10.1111/mice.13420. Discussion: Laser paralel dan kamera untuk retak kecil.
+- **LIT-078 (B)** — Crack Width Behaviour in a Concrete Retaining Wall Using Deep Learning and Image Processing Technique (2025). https://doi.org/10.11532/jsceiiai.6.1_117. Discussion: Pengukuran perubahan lebar pada dinding penahan beton.
+- **LIT-083 (A)** — Directional Lighting-Based Deep Learning Models for Crack and Spalling Classification (2025). https://doi.org/10.3390/jimaging11090288. Intro / Discussion: Pencahayaan terarah dalam klasifikasi cacat; konteks saja.
+- **LIT-089 (A)** — Intelligent Multitasking Framework for Boundary-Preserving Semantic Segmentation, Width Estimation, and Propagation Modeling of Concrete Cracks (2025). https://doi.org/10.1061/JITSE4.ISENG-2574. Intro / Discussion: Segmentasi, pengukuran lebar dan propagasi multitask.
+- **LIT-090 (A)** — Optimised denoising-based deep learning classification for evaluating concrete surface cracks (2025). https://doi.org/10.36680/j.itcon.2025.064. Intro / Discussion: Denoising sebagai strategi kualitas input klasifikasi.
+- **LIT-093 (A)** — TabArena: A living benchmark for machine learning on tabular data (2025). https://doi.org/10.52202/085713-0519. Methods / Discussion: Praktik benchmark tabular dan versi model; tidak menyamakan protokol.
+- **LIT-098 (A)** — A focused review of recent advances in deep learning and computer vision for concrete crack detection and measurement (2026). https://doi.org/10.1007/s44290-026-00618-4. Intro: Review mutakhir deteksi dan pengukuran retak.
+- **LIT-099 (A)** — A Geometry‐Aware Crack Width Quantification Model for Concrete Structures Based on Attention‐ResNet‐UNet Segmentation (2026). https://doi.org/10.1155/stc/5802814. Intro / Discussion: Kuantifikasi geometri downstream dari segmentasi.
+- **LIT-101 (A)** — Adaptive conditional diffusion-based data augmentation for NIR spectroscopy quantitative analysis under limited labeled samples (2026). https://doi.org/10.1016/j.saa.2026.128647. Discussion: Augmentasi spektroskopi kuantitatif; analogi bukan hasil transfer.
+- **LIT-102 (A)** — Adaptive deep learning framework for crack contour recognition and dimensional measurement in concrete structures (2026). https://doi.org/10.1016/j.conbuildmat.2026.145400. Intro / Discussion: Pengenalan kontur dan pengukuran dimensi.
+- **LIT-106 (A)** — An Exploratory Study on Imaging Resolution, Operational Parameters, and Measurement Uncertainty in UAV-Based Crack Inspection (2026). https://doi.org/10.3390/s26031031. Intro / Discussion: Trade-off resolusi, operasi, dan uncertainty inspeksi UAV.
+- **LIT-109 (B)** — Automated Crack Segmentation and Width Quantification Using Deep Learning for Structural Health Monitoring of Reinforced Concrete Structures (2026). https://doi.org/10.4038/engineer.v59i3.7760. Intro / Discussion: Segmentasi dan kuantifikasi lebar pada beton bertulang.
+- **LIT-110 (A)** — Automated low-cost framework for crack measurements in RC structures using deep learning approach (2026). https://doi.org/10.1038/s41598-026-50880-w. Intro / Discussion: Framework biaya rendah untuk pengukuran retak RC.
+- **LIT-124 (B)** — Hybrid image-based crack characteristic extraction in reinforced concrete experiments (2026). https://doi.org/10.1016/j.cacaie.2026.100184. Discussion: Ekstraksi karakteristik retak dari citra eksperimen beton bertulang.
+- **LIT-132 (A)** — Multimodal dataset for the detection and quantification of cracks in concrete using image and spatial data (2026). https://doi.org/10.1038/s41597-026-08662-6. Discussion: Dataset multimodal kandidat validasi eksternal; tidak diuji.
+- **LIT-144 (B)** — UAV-Based Data Acquisition Strategy for 0.2 mm Crack Detection in Bridge Inspection (2026). https://doi.org/10.58286/33964. Intro / Discussion: Strategi akuisisi untuk inspeksi UAV; bukan batas toleransi penelitian ini.
+- **LIT-018 (A)** — Towards calibration-invariant spectroscopy using deep learning (2019). https://doi.org/10.1038/s41598-019-38482-1. Discussion: Invariansi kalibrasi spektroskopi melalui bentuk sinyal; tugas klasifikasi.
+- **LIT-013 (A)** — InceptionTime: Finding AlexNet for time series classification (2020). https://doi.org/10.1007/s10618-020-00710-y. Methods: Preseden CNN multiskala pada klasifikasi deret; bukan arsitektur identik.
+- **LIT-016 (A)** — ROCKET: exceptionally fast and accurate time series classification using random convolutional kernels (2020). https://doi.org/10.1007/s10618-020-00701-z. Methods: Dasar random convolutional kernels; bukan hasil regresi langsung.
+- **WEB-01 (A)** — Standard Normal Variate Transformation and De-Trending of Near-Infrared Diffuse Reflectance Spectra (1989). https://doi.org/10.1366/0003702894202201. Methods 2.4: Primary SNV reference, not crack-specific evidence.
+- **WEB-02 (A)** — Optuna: A Next-generation Hyperparameter Optimization Framework (2019). https://doi.org/10.1145/3292500.3330701. Methods 2.3: Primary reference for optimization framework.
+- **WEB-03 (A)** — Bootstrapping clustered data (2007). https://doi.org/10.1111/j.1467-9868.2007.00593.x. Methods 2.9: Cluster bootstrap theory; does not establish validity of our particular post-selection design.
+
+## Gate integrasi
+1. Baca Methods, Results dan limitations untuk setiap sumber yang dipakai.
+2. Tulis klaim yang didukung serta lokasi halaman; jangan memakai hasil antarprotokol sebagai perbandingan setara.
+3. Verifikasi identitas, status penerbitan, metadata dan duplikasi.
+4. Integrasikan sitasi dengan argumen, bukan menumpuk nomor referensi.
+5. Renumber seluruh sitasi EN/ID dan cek pasangan sitasi–daftar pustaka.
